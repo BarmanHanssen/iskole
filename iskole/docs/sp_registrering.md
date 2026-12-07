@@ -32,10 +32,11 @@ For å søke må du ha norsk fødselsnummer eller D-nummer.
 Første gang du logger inn med ID-porten, finnes det ingen søkerkonto på
 deg. Da åpnes **Fullfør registreringen**:
 
-- **Søkerens fornavn** og **Søkerens etternavn** (obligatorisk). Navnet er
-  hentet fra ID-porten. Sjekk at det står slik som i passet ditt, med alle
-  fornavn og mellomnavn skrevet fullt ut. Mellomnavn skrives sammen med
-  fornavnet.
+- **Søkerens fornavn** og **Søkerens etternavn** (obligatorisk). Logger du
+  inn med BankID, er navnet fylt ut fra ID-porten. Med MinID er feltene
+  tomme, og du skriver navnet selv. Sjekk at navnet står slik som i passet
+  ditt, med alle fornavn og mellomnavn skrevet fullt ut. Mellomnavn skrives
+  sammen med fornavnet.
 - **Landkode** og **Telefon** (valgfritt).
 - **Søkerens e-postadresse** (obligatorisk).
 
