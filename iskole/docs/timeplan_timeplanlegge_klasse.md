@@ -37,6 +37,19 @@ timeplanlagte uketimer; oransje tall betyr at linjen mangler timer, og
 et gult merke viser timer som står uten lærer. Fag med gjesteklasse har
 gjestene som merkelapp på raden.
 
+Rett etter navnet på hver fag- og lærerrad står en chip, for eksempel
+**117,50 / 140 t**. Det første tallet er klokketimene som er timeplanlagt i
+hele skoleåret, og det andre er klokketimene faget skal ha: fagets omfang,
+eller årstimene fra _Grunnlagsdata>Fag_ når fagkoden ikke har omfang. På en
+lærerrad gjelder tallene læreren, målt mot lærerens del av fagets timer.
+Chipen er grønn når faget har fått timene sine, oransje når det er
+timeplanlagt mer enn 5 % over, og ellers grå. Telleren til høyre gjelder
+bare valgt uke. Hold musepekeren over chipen for å se hvor tallene kommer
+fra. Mer om chipene står i
+[Årstimer på fag- og lærerradene](/docs/timeplanlegging#årstimer-på-radene).
+
+![Faglisten med chiper for årstimer](/img/timeplanlegging_aarstimer.png 'Faglisten med chiper for årstimer')
+
 Klikk på en rad for å velge fag eller lærer. Da fremheves fagets timer
 i rosa i kalenderen (rød kant = valgt lærer står på timen, oransje kant
 = timen mangler lærer), ledige felt vises i grønt, og handlingslinjen

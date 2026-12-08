@@ -17,7 +17,7 @@ Tenker man på alle varianter av elevsammensetninger, hvordan undervisningen kan
 Tekst som refererer til noe i iSkole, er skrevet i _kursiv_. Eksempelvis: Fyll inn feltet _Navn_. Menyvalg skrives med modul og menyvalg adskilt med et større-enn-tegn, for eksempel _Timeplan > Klasser_. Har menyvalget en egen side i dokumentasjonen, er teksten også en lenke dit. Innholdsfortegnelsen for denne siden står i høyre marg, og hovedmenyen for dokumentasjonen i venstre marg.
 
 ### Skjermbildene
-Skjermbildene er tatt fra iSkole høsten 2026 og viser data fra en videregående skole. Alle personnavn er byttet ut med norrøne navn, lærerinitialene er byttet ut med oppdiktede initialer, og eventuelle fødselsnumre er gjort uleselige. Klasser, fag og rom er som hos skolen. Skjermbildene i iSkole utvikles fortløpende, så det kan forekomme små forskjeller mellom bildene her og det du ser på skjermen.
+Skjermbildene er tatt fra iSkole høsten 2026 og viser data fra en videregående skole. Alle personnavn er byttet ut med norrøne navn, lærerinitialene er byttet ut med oppdiktede initialer, og eventuelle fødselsnumre er gjort uleselige. Klasser, fag og rom er som hos skolen. Bildene av _Timeplan > Klasser_ og _Timeplan > Grupper_ er tegnede eksempler fra en oppdiktet skole med klassene ST1A og ST1B, slik at de også viser det nyeste i disse skjermbildene. Skjermbildene i iSkole utvikles fortløpende, så det kan forekomme små forskjeller mellom bildene her og det du ser på skjermen.
 
 ### Rettigheter
 iSkole er registrert varemerke i Norge og kan ikke benyttes til andre formål enn å referere til produktet iSkole. Alle som ønsker det, kan kopiere fra denne veiledningen og benytte materialet fritt i opplæringsøyemed. For alle andre produkter referert her gjelder de rettigheter og forbehold som eierne av produktene har definert.
@@ -40,6 +40,7 @@ Timeplanen i iSkole er ukebasert. Hver uke kan ha sin egen timeplan, og både an
 - Skolen kan ha flere _tidskjemaer_, for eksempel ett for vanlige uker og ett for prøveuker.
 - Kopiering av timeplanen flytter fravær som alt er ført i ukene det kopieres til, over på de nye timene i stedet for å slette det.
 - Vikarer og reservasjoner kan registreres på flere timer samtidig ved å markere timene med Skift-tasten.
+- Fag- og lærerradene i _Klasser_ og _Grupper_ har fått en chip som viser hvor mange klokketimer som er timeplanlagt i hele skoleåret, og hvor mange faget skal ha. Chipen blir grønn når faget har fått timene sine, og oransje når det er timeplanlagt mer enn 5 % for mye (se [Årstimer på fag- og lærerradene](#årstimer-på-radene)).
 
 :::
 
@@ -129,7 +130,7 @@ Tre tall går igjen i timeplanarbeidet:
 - **Omfang** er fagets årstimetall i klokketimer, gitt av fagkoden.
 - **Timeplanlagt** er summen av klokketimene som faktisk er lagt på timeplanen gjennom året, beregnet ut fra hver times lengde.
 
-Timeplanleggeren må påse at det som er timeplanlagt for hele skoleåret, er i samsvar med fagets omfang. Rapporten [_Timeplan > Rapporter > Sum undervisning_](/docs/timeplan_rapporter#sum-undervisning) gir denne kontrollen (se [Kontroll av timeplanen](#kontroll-av-timeplanen)).
+Timeplanleggeren må påse at det som er timeplanlagt for hele skoleåret, er i samsvar med fagets omfang. I _Timeplan > Klasser_ og _Timeplan > Grupper_ står de to tallene på hver rad, som _timeplanlagt / timer i faget_, og fargen viser om faget har fått timene sine (se [Årstimer på fag- og lærerradene](#årstimer-på-radene)). Rapporten [_Timeplan > Rapporter > Sum undervisning_](/docs/timeplan_rapporter#sum-undervisning) gir kontrollen samlet for alle fag (se [Kontroll av timeplanen](#kontroll-av-timeplanen)).
 
 ### Kollisjoner {#kollisjoner}
 En kollisjon betyr at en elev, en lærer eller et rom får to aktiviteter på samme tid. iSkole kontrollerer dette hver gang en time lagres:
@@ -170,7 +171,7 @@ I denne modulen legges lærerne inn i undervisningsgruppene, fra [_Time- og fagf
 
 For hver lærer i faget angis ressurs, årstimer og _uketimer_. Uketimene har ikke noe tidsbegrep knyttet til seg, de er antall økter læreren skal ha i faget en vanlig uke. Et fag kan ha flere lærere som deler timene, eller som er sammen i noen av dem. Den første som legges til, blir _fagansvarlig_. Fagansvarlig kan alltid føre karakter i faget, og andre lærere kan gis karaktertilgang.
 
-Ved å klikke på blyanten ved lærerens uketimer får man en tabell med alle ukene i skoleåret. Der kan uketimene justeres for hver uke. Tabellen har også to valg for de ukene man markerer: _Slett timeplanen valgte uker_ og _Bytt lærer for valgte uker_ (se [Bytte av lærer i et fag](#bytte-av-lærer-i-fag)).
+Ved å klikke på blyanten ved lærerens uketimer får man en tabell med alle ukene i skoleåret. Der kan uketimene justeres for hver uke. Tabellen har også to valg for de ukene man markerer: _Slett timeplanen for de valgte ukene_ og _Bytt lærer for valgte uker_ (se [Bytte av lærer i et fag](#bytte-av-lærer-i-fag)).
 
 [_Time- og fagfordeling > Andre ressurser_](/docs/tf_andre_ressurser) brukes til ressurser som ikke er undervisning, og [_Time- og fagfordeling > Stillingsstørrelser_](/docs/tf_stillingsstorrelser) viser for hver ansatt summen av undervisning og andre ressurser sammenlignet med stillingsprosenten.
 
@@ -275,7 +276,7 @@ En god rekkefølge er:
 1. Timeplanlegg gruppefagene ([_Grupper_](#timeplanlegge-gruppefag)), siden de har elever på tvers av klassene.
 1. Timeplanlegg klassefagene i moderklassene, deretter de øvrige klassene ([_Klasser_](#timeplanlegge-klassefag)).
 1. Kontroller med rapportene, og kopier uken fremover i skoleåret ([_Kopiering_](#kopiering-av-skolens-timeplan)).
-1. Juster de ukene som avviker. Har andre halvår en annen timeplan, kopierer man bare frem til halvårsskillet og legger andre halvår på samme måte.
+1. Juster de ukene som avviker. Chipene på fag- og lærerradene viser hvilke fag som har fått for få eller for mange timer i skoleåret (se [Årstimer på fag- og lærerradene](#årstimer-på-radene)). Har andre halvår en annen timeplan, kopierer man bare frem til halvårsskillet og legger andre halvår på samme måte.
 
 Utfordringen er å få en så kompakt timeplan som mulig med best mulig utnyttelse av lærerkreftene. Det er timeplanleggerens ansvar å fordele enkelt- og dobbelttimer fornuftig og spre timene over uken på en pedagogisk forsvarlig måte. Rekkefølgen er likevel timeplanleggerens valg. iSkole avdekker kollisjoner uansett.
 
@@ -323,11 +324,11 @@ Blokkenes tider er en mal for timeplanleggingen av gruppefagene. Endres malen, p
 :::
 
 ### Timeplanlegge gruppefag {#timeplanlegge-gruppefag}
-[_Timeplan > Grupper_](/docs/timeplan_blokknr_gruppefag) viser alle gruppefagene i én _ukematrise_: hvert gruppefag er en rad med lærerne sine på egne rader under seg (↳), og ukens dager og timer går bortover. Fagene hentes fra [_Time- og fagfordeling > Gruppefag_](/docs/tf_gruppefag). Telleren til høyre på raden viser fremdriften, for eksempel _2 av 5_ timeplanlagte uketimer. Oransje tall betyr at linjen mangler timer.
+[_Timeplan > Grupper_](/docs/timeplan_blokknr_gruppefag) viser alle gruppefagene i én _ukematrise_: hvert gruppefag er en rad med lærerne sine på egne rader under seg (↳), og ukens dager og timer går bortover. Fagene hentes fra [_Time- og fagfordeling > Gruppefag_](/docs/tf_gruppefag). Telleren til høyre på raden viser fremdriften, for eksempel _2 av 4_ timeplanlagte uketimer. Oransje tall betyr at linjen mangler timer. Chipen rett etter navnet viser klokketimene for hele skoleåret (se [Årstimer på fag- og lærerradene](#årstimer-på-radene)).
 
 ![Timeplan > Grupper](/img/timeplanlegging_grupper.png)
 
-_Timeplan > Grupper: alle gruppefagene med lærere i én ukematrise._
+_Timeplan > Grupper: alle gruppefagene med lærere i én ukematrise. Bildet er fra en uke i november, når timeplanen er kopiert ut skoleåret. Gruppen i tysk (TY1) mangler to timer denne uken._
 
 #### Fargene {#fargene-grupper}
 
@@ -354,7 +355,7 @@ Klikk på et ledig felt, og timen legges rett inn med rommet fra romvelgeren. De
 
 ![Et valgt gruppefag i Grupper](/img/timeplanlegging_grupper_valgt.png)
 
-_Et valgt gruppefag med ledige timer som grønne, stiplede felt og handlingsraden over matrisen._
+_Et valgt gruppefag med ledige timer som grønne, stiplede felt og handlingsraden over matrisen. Ingenting er timeplanlagt ennå, så chipene viser 0 timer._
 
 #### Blokkid: alle timene i én operasjon
 Har faget blokkid, og er blokken timeplanlagt, åpner _Blokk_ en planlegger med blokkens tider for uken. Timer som alt er planlagt, har hake, kollisjoner er merket per tid, og kollisjonsfrie tider er forhåndsvalgt opp til fagets kvote. Velg rom, kryss av og planlegg alle med ett klikk. Resultatet vises, for eksempel «4 av 5 planlagt», med forklaring på det som eventuelt stoppet. Fag uten blokkid kan få en direkte i samme dialog.
@@ -382,7 +383,7 @@ Kopieringsknappen i verktøylinjen kopierer ett eller flere fag til andre uker. 
 
 ![Timeplan > Klasser med et valgt klassefag](/img/timeplanlegging_klasser.png)
 
-_Timeplan > Klasser med et valgt klassefag. Fagets timer er rosa, og ledige timer er grønne._
+_Timeplan > Klasser med et valgt klassefag i skoleårets første uke. Fagets timer er rosa, og ledige timer er grønne._
 
 #### Fargene {#fargene-klasser}
 
@@ -396,7 +397,7 @@ _Timeplan > Klasser med et valgt klassefag. Fagets timer er rosa, og ledige time
 Timer uten lærer har oransje kant. Når en lærer er valgt, har valgt lærers timer rød kant, og fagets timer der læreren er opptatt med annen undervisning, er skravert. Grå felt viser presist hva som er opptatt: _Lærer opptatt_, _Rom opptatt_ eller _Elever opptatt_.
 
 #### Faglisten
-Telleren på hver rad viser fremdriften, for eksempel _5 av 6_ timeplanlagte uketimer. Oransje tall betyr at linjen mangler timer, og et gult merke viser timer som står uten lærer. Fag med gjesteklasse har gjestene som merkelapp på raden. Øyeknappen i verktøylinjen viser eller skjuler lærere som har 0 timer i valgt uke.
+Telleren på hver rad viser fremdriften, for eksempel _5 av 6_ timeplanlagte uketimer. Oransje tall betyr at linjen mangler timer, og et gult merke viser timer som står uten lærer. Chipen rett etter navnet viser klokketimene for hele skoleåret (se [Årstimer på fag- og lærerradene](#årstimer-på-radene)). Fag med gjesteklasse har gjestene som merkelapp på raden. Øyeknappen i verktøylinjen viser eller skjuler lærere som har 0 timer i valgt uke.
 
 #### Timeplanlegge
 Klikk på en rad for å velge fag eller lærer. Fagets timer fremheves i rosa, ledige felt vises i grønt, og handlingsraden vises over timeplanen: _Juster timetall_, _Bytt rom_, _Legg til lærer_, _Kopier_ og _Tøm uke_ for et fag, og _Legg på fagets timer_, _Juster timetall_ og _Fjern_ for en lærer. Klikk på et grønt felt, og timen legges rett inn. Rommet hentes fra romvelgeren, som er forhåndsstilt til klassens rom fra [_Grunnlagsdata > Klasser_](/docs/gd_klasse). Velger man et annet rom, viser timeplanen med en gang når rommet er opptatt. Planlegger man fra en lærerlinje, legges timen på faget og læreren samtidig.
@@ -406,7 +407,7 @@ Med en lærer valgt legger ett klikk på en av fagets timer læreren rett på ti
 
 ![En valgt lærer i Klasser](/img/timeplanlegging_klasser_laerer.png)
 
-_En valgt lærer i Klasser. Lærerens fulle timeplan vises nederst._
+_En valgt lærer i Klasser. Timene der læreren underviser i en annen klasse, står som Lærer opptatt, og lærerens fulle timeplan vises nederst._
 
 #### Vis timeplanen for disse ansatte
 Kalenderen nederst viser den valgte lærerens fulle timeplan, med alle fag, vikartimer og reservasjoner. Flere ansatte kan legges til i velgeren, og skillet mellom øvre og nedre kalender justeres med håndtaket. Slik får man oversikt over flere lærere samtidig.
@@ -431,8 +432,39 @@ _Kopiering av klassens timeplan til andre uker._
 #### Tøm uke
 _Tøm uke_ på fagraden sletter fagets timer i valgt uke, og lærerne følger timene. Søppelbøtten i verktøylinjen tømmer hele klassens timeplan for uken. Begge bekrefter med antall timer først og kan ikke angres.
 
+### Årstimer på fag- og lærerradene {#årstimer-på-radene}
+I både _Grupper_ og _Klasser_ står det en chip rett etter navnet på hver fag- og lærerrad, for eksempel _117,50 / 140 t_. Det første tallet er klokketimene som er timeplanlagt i hele skoleåret, og det andre er klokketimene faget skal ha. Telleren til høyre på raden gjelder bare den valgte uken. Chipen viser dermed fortløpende om faget får timene sine, uten at man må ta ut en rapport.
+
+![Faglisten i Klasser med chiper for årstimer](/img/timeplanlegging_aarstimer.png)
+
+_Faglisten i Klasser når timeplanen er kopiert ut skoleåret. Chipen viser timeplanlagte klokketimer i skoleåret og timene faget skal ha._
+
+#### Tallene i chipen
+- **Timeplanlagt** er summen av alle timene faget har på timeplanen i skoleåret, regnet om til klokketimer ut fra hver times lengde. Fem timer på 45 minutter gir 3,75 klokketimer.
+- **Timer i faget** er fagets omfang, som følger av fagkoden. Har fagkoden ikke omfang, for eksempel et fag med fagkode «999999», brukes fagets _Årstimer_ fra [_Grunnlagsdata > Fag_](/docs/gd_fag), regnet om til klokketimer med _Timelengde årstimer og årsramme_. Mangler også årstimene, står det en strek i stedet for tallet.
+- På en **lærerrad** er det første tallet timene læreren står på, og det andre lærerens del av fagets timer. Delen følger av lærerens _Årstimer_ i [_Time- og fagfordeling_](/docs/tf_klassefag): Har læreren 112 av fagets 140 årstimer, skal læreren ha 112 av fagets 140 klokketimer. Har læreren ikke årstimer i faget, står det en strek.
+
+Hele tall vises uten desimaler, andre tall med to desimaler.
+
+#### Fargene {#fargene-årstimer}
+
+- <span style="display: inline-block; font-size: 0.8em; line-height: 1.5; padding: 0 0.6em; margin-right: 0.3em; border-radius: 0.9em; border: 1px solid #d9d9d6; background: #f1f1f1; color: #6b7280; white-space: nowrap">55,50 / 56 t</span> **Grå:** Det er timeplanlagt færre timer enn faget skal ha, eller det mangler et tall for hva faget skal ha.
+- <span style="display: inline-block; font-size: 0.8em; line-height: 1.5; padding: 0 0.6em; margin-right: 0.3em; border-radius: 0.9em; border: 1px solid #c9e5d1; background: #f1f8f3; color: #4a7c59; white-space: nowrap">141,75 / 140 t</span> **Grønn:** Faget har fått timene sine. Det er timeplanlagt minst så mange timer som faget skal ha, og ikke mer enn 5 % over.
+- <span style="display: inline-block; font-size: 0.8em; line-height: 1.5; padding: 0 0.6em; margin-right: 0.3em; border-radius: 0.9em; border: 1px solid #efd6bb; background: #fcf5ed; color: #a3622f; white-space: nowrap">60 / 56 t</span> **Oransje:** Det er timeplanlagt mer enn 5 % over. Skal faget ha 140 timer, går grensen ved 147.
+
+På lærerradene måles fargen mot lærerens egne timer. Hold musepekeren over chipen for å se tallene i klartekst, hvor timene i faget er hentet fra (omfang fra Udir eller årstimer), og eventuelt hvor grensen på 5 % går.
+
+#### Slik brukes chipene
+Mens den første uken legges, teller chipen bare timene i den uken. Er fire norsktimer på 45 minutter lagt, viser den _3 / 113 t_. Når uken er kopiert ut skoleåret, viser chipen summen for hele året, og da ser man raskt hvilke fag som har fått for få eller for mange timer. Fridagene i skoleruten treffer ukedagene ulikt, så to fag med like mange uketimer kan ende med ulikt antall klokketimer. I bildet over mangler geografi en halv klokketime fordi begge timene ligger på onsdag, som har færrest skoledager dette skoleåret, mens kroppsøving har fått to timer ekstra og ligger mer enn 5 % over.
+
+Avvikene rettes i de ukene det passer: Øk eller senk timetallet for uken med _Juster timetall_, og legg til eller slett timer. Chipene følger med etter hvert som timer legges til og slettes.
+
+:::tip Merk
+Chipen teller alle timene som ligger på timeplanen. Gjøres en skoledag om til fridag etter at timeplanen er lagt, telles timene den dagen fortsatt med i chipen, mens rapporten [_Sum undervisning_](/docs/timeplan_rapporter#sum-undervisning) holder dem utenfor. Rapporten trekker også fra avlyste timer og fradrag som faglæreren fører i løpet av året.
+:::
+
 ## Kontroll av timeplanen {#kontroll-av-timeplanen}
-Rapportene i [_Timeplan > Rapporter_](/docs/timeplan_rapporter) henter data fra det som er timeplanlagt og fra elevenes valg av gruppefag. Alle kan tas ut som PDF, og noen også som regneark. Regneark er best om man vil sortere eller bearbeide resultatet selv.
+Rapportene i [_Timeplan > Rapporter_](/docs/timeplan_rapporter) henter data fra det som er timeplanlagt og fra elevenes valg av gruppefag. Alle kan tas ut som PDF, og noen også som regneark. Regneark er best om man vil sortere eller bearbeide resultatet selv. Underveis i arbeidet viser chipene på fag- og lærerradene i _Klasser_ og _Grupper_ om hvert fag får timene sine i skoleåret (se [Årstimer på fag- og lærerradene](#årstimer-på-radene)).
 
 - **Blokktimer klasse** viser dager og timer der noen av klassens elever har gruppefag, med antall elever i parentes (se [Planlegging av neste skoleår](#planlegging-av-neste-skoleår)).
 - **Matrise gruppefag** viser hvor mange elever som har valgt hvert par av gruppefag.
@@ -484,11 +516,14 @@ Vikartimen vises straks på timeplanen til klassen, faglæreren, vikaren og elev
 ### Bytte av lærer i et fag {#bytte-av-lærer-i-fag}
 Skal en ny lærer overta et fag for resten av skoleåret, gjøres det fra time- og fagfordelingen:
 
-1. Legg til den nye læreren i faget ([_Time- og fagfordeling > Klassefag_](/docs/tf_klassefag) eller [_Gruppefag_](/docs/tf_gruppefag)). Ikke slett læreren som slutter, siden timene hans eller hennes tidligere i skoleåret skal stå. Juster ressursen til de to lærerne.
-1. Klikk på blyanten ved uketimene til læreren som slutter, og kryss av for ukene den nye læreren overtar.
-1. Velg den nye læreren og trykk _Bytt lærer for valgte uker_.
+1. Finn faget i [_Time- og fagfordeling > Klassefag_](/docs/tf_klassefag) eller [_Gruppefag_](/docs/tf_gruppefag), og klikk på blyanten ved uketimene til læreren som slutter.
+1. Kryss av for ukene den nye læreren overtar.
+1. Velg den nye læreren i listen _Lærer_, og trykk _Bytt lærer for valgte uker_.
+1. Juster årstimer og ressurs for begge lærerne (blyanten foran navnet), slik at summen stemmer med fagets. Flytt eventuelt fagansvaret til den nye læreren.
 
-iSkole kontrollerer om den nye læreren kan overta. Er det mulig, gjennomføres byttet. Hvis ikke, vises kollisjonene som hindrer det. Den nye læreren får uketimene som var timeplanlagt for den forrige, og uketimene til den forrige settes til 0 i de valgte ukene.
+Ikke legg til den nye læreren i faget først. Listen viser bare lærere som ikke allerede står i faget, og læreren legges til i faget når byttet gjennomføres. Ikke slett læreren som slutter. Da fjernes læreren fra alle fagets timer i hele skoleåret, også ukene som er gått.
+
+iSkole kontrollerer om den nye læreren kan overta. Er det mulig, gjennomføres byttet. Hvis ikke, vises kollisjonene som hindrer det, og ingen av ukene byttes. Den nye læreren legges til i faget med samme årstimer og ressurs som den forrige, og får uketimene som var timeplanlagt for den forrige. Uketimene til den forrige settes til 0 i de valgte ukene.
 
 Enkeltuker kan også endres direkte i _Klasser_ og _Grupper_, med _Legg på fagets timer_ og _Fjern_ på lærerlinjene.
 

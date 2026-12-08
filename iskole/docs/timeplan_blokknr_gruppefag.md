@@ -13,6 +13,16 @@ viser fremdriften, for eksempel **2 av 5** timeplanlagte uketimer; oransje
 tall betyr at linjen mangler timer. Pilen foran fagnavnet bretter
 lærerlinjene inn og ut; innbrettingen står seg mens du jobber.
 
+Rett etter navnet på hver fag- og lærerrad står en chip, for eksempel
+**117,50 / 140 t**. Det første tallet er klokketimene som er timeplanlagt i
+hele skoleåret, og det andre er klokketimene faget skal ha: fagets omfang,
+eller årstimene fra _Grunnlagsdata>Fag_ når fagkoden ikke har omfang. På en
+lærerrad gjelder tallene læreren, målt mot lærerens del av fagets timer.
+Chipen er grønn når faget har fått timene sine, oransje når det er
+timeplanlagt mer enn 5 % over, og ellers grå. Hold musepekeren over chipen
+for å se hvor tallene kommer fra. Mer om chipene står i
+[Årstimer på fag- og lærerradene](/docs/timeplanlegging#årstimer-på-radene).
+
 Fagene hentes fra _Time- og fagfordeling>Gruppefag_. Allerede timeplanlagte
 timer vises med romnummer. En time i faget uten lærer vises oransje.
 Forstørrelsesglassene i verktøylinjen zoomer matrisen i fem nivåer — på de

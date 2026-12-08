@@ -35,7 +35,9 @@ STAMP="$(date '+%Y_%m_%d_%H%M')_${GIT_SHA}${GIT_DIRTY}"
 
 UT="$(mktemp -d)/site"
 echo "── bygger ($STAMP) → $UT"
-( cd "$SITE" && ./node_modules/.bin/docusaurus build --config docusaurus.dev.config.js --out-dir "$UT" 2>&1 ) \
+# NO_UPDATE_NOTIFIER=1: uten den spør Docusaurus etter «yarn --version» når det finnes en nyere versjon,
+# og bygget stopper på «spawn yarn ENOENT» (yarn er ikke installert).
+( cd "$SITE" && NO_UPDATE_NOTIFIER=1 ./node_modules/.bin/docusaurus build --config docusaurus.dev.config.js --out-dir "$UT" 2>&1 ) \
   | grep -v -i 'browserslist\|update-db\|regularly' | tail -5
 [[ -f "$UT/index.html" ]] || { echo "Bygget ga ingen index.html — avbryter." >&2; exit 1; }
 
