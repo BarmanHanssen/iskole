@@ -4,7 +4,13 @@ title: Dokumenter
 sidebar_label: Dokumenter
 ---
 
-Menyvalget _Dokumenter_ har tre undermenyer: _Mine dokumenter_ (ditt eget arkiv), _Felles dokumenter_ (for alle ansatte ved skolen) og _Delte dokumenter_ (dokumenter som er delt med fagene dine).
+Menyvalget _Dokumenter_ åpner en side med tre faner:
+
+- _Mine dokumenter_ – ditt eget arkiv.
+- _Felles dokumenter_ – mapper og filer for alle ansatte ved skolen.
+- _Delte dokumenter_ – dokumenter som er delt med fagene du underviser i.
+
+Siden åpner fanen du brukte sist i samme nettleserfane, ellers _Mine dokumenter_. Informasjonsikonet til høyre for fanene viser hjelp for fanen du står i. På mobil ligger fanene nederst på skjermen.
 
 ## Mine dokumenter {#mine-dokumenter}
 I arkivet kan du legge dokumenter du ønsker å ta vare på. Du kan opprette mapper for lettere oversikt over hvor ting er lagret. Øverste mappe har navnet ditt. Tabellen viser når filen ble lastet opp, filstørrelse og om dokumentet er delt.
@@ -28,7 +34,7 @@ Man kan opprette egne mapper for hvert enkelt fag, f.eks. mappe for matematikk o
 For å laste opp en fil, klikk på ... på den mappen du vil legge filen og velg _Last opp fil_ og velg filen. Alternativt kan du dra og slippe filen(e) rett i ønsket mappe. Finnes det allerede en fil med samme navn i mappen, blir du spurt om den skal overskrives. Filer og mapper kan også flyttes ved å dra dem til en annen mappe i tabellen.
 
 ### Deling
-Du kan dele dokumenter i arkivet ditt med elever og lærere i dine fag. Klikk på ... på dokumentet du ønsker å dele og velg _Del_. Oppgi når dokumentet skal være synlig og hvilke fag dokumentet skal være synlig for. Dokumentet vises for elevene i faget under menyvalget _Dokumenter_, og for lærerne i faget under _Delte dokumenter_. Er dokumentet allerede delt, ser du i dialogen hvilke fag det er delt med.
+Du kan dele dokumenter i arkivet ditt med elever og lærere i dine fag. Klikk på ... på dokumentet du ønsker å dele og velg _Del_. Oppgi når dokumentet skal være synlig og hvilke fag dokumentet skal være synlig for. Dokumentet vises for elevene i faget under menyvalget _Dokumenter_, og for lærerne i faget i fanen _Delte dokumenter_. Er dokumentet allerede delt, ser du i dialogen hvilke fag det er delt med.
 
 :::info Merk
 Dokumentet vil bare være delt innenfor skoleåret, selv om du oppgir en dato lenger frem i tid.
@@ -43,6 +49,6 @@ Her kan alle ansatte opprette mapper og laste opp filer som skal være tilgjenge
 
 ## Delte dokumenter {#delte-dokumenter}
 
-Her vises dokumentene som er delt med fagene du underviser i, også fag der du er vikar. Dokumentene deles fra _Mine dokumenter_ som beskrevet over. Tabellen viser filnavn, fag og perioden dokumentet er synlig for elevene.
+Her vises dokumentene som er delt med fagene du underviser i, også fag der du er vikar. Dokumentene deles fra fanen _Mine dokumenter_ som beskrevet over. Tabellen viser filnavn, fag og perioden dokumentet er synlig for elevene.
 
 Klikk på ... bak et dokument for å laste det ned, endre perioden (_Endre_) eller fjerne delingen (_Fjern deling_). Dette kan alle lærere i faget gjøre, ikke bare den som delte dokumentet. _Fjern deling_ skjer uten at du blir bedt om å bekrefte, men selve dokumentet blir liggende i arkivet til den som delte det.
