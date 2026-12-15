@@ -57,9 +57,9 @@ Det er mulig å allerede nå velge hvilke timer blokkene skal ha, men det er ikk
 ## Søkerportal
 
 Det er mulig å la søkere til skolen velge programfag. Grunnlaget er det samme som beskrevet over, men steg 2 vil ikke være påkrevd. Det som skal gjøres tilgjengelig for søkere defineres under
-*Grunnlagsdata > Søkerportal > Tilbud* 
+*Grunnlagsdata > Søkerportal > Tilbud*.
 
-1. Klikk på programområde som skal tildeles fag
+1. Klikk på programområdet som skal tildeles fag.
 1. I oversikten *Programfag til valg* klikk på *Legg til fag...*
 1. Klikk *Legg til* på de fagene som skal gjøres tilgjengelig for programmet.
 
