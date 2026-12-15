@@ -54,6 +54,19 @@ Hvis skolen skal ha nye fag dette skoleåret, legg dem inn via:
 Det er mulig å allerede nå velge hvilke timer blokkene skal ha, men det er ikke påkrevet for gjennomføring av fagvalget.
 :::
 
+## Søkerportal
+
+Det er mulig å la søkere til skolen velge programfag. Grunnlaget er det samme som beskrevet over, men steg 2 vil ikke være påkrevd. Det som skal gjøres tilgjengelig for søkere defineres under
+*Grunnlagsdata > Søkerportal > Tilbud* 
+
+1. Klikk på programområde som skal tildeles fag
+1. I oversikten *Programfag til valg* klikk på *Legg til fag...*
+1. Klikk *Legg til* på de fagene som skal gjøres tilgjengelig for programmet.
+
+:::info Merk
+For at fagene skal kunne legges til må de være tildelt blokkid og den må være tildelt programmets trinn.
+:::
+
 ## Oppsummering
 
 Etter å ha fulgt disse stegene skal:

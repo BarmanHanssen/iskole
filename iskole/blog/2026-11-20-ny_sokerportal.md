@@ -27,8 +27,8 @@ og passord brukes ikke lenger.
 
 
 - **Første gang** oppretter søkeren en konto. Fødselsnummeret er bekreftet av
-  ID-porten, og navnet hentes derfra. Søkeren ser over navnet og legger inn
-  e-post og telefon.
+  ID-porten, og med BankID hentes navnet derfra. Med MinID skriver søkeren
+  navnet selv. Søkeren ser over navnet og legger inn e-post og telefon.
 - Søkeren må ha **norsk fødselsnummer eller D-nummer**.
 - **Har søkeren ikke ID-porten,** registrerer skolen søkeren med **Legg til ›
   Ny søker…** i Elevadmin. Søkeren logger da inn med en **innloggingslenke på
