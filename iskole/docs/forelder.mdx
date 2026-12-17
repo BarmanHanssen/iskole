@@ -13,7 +13,9 @@ sidebar_label: iSkole forelder
     />
   </div>
 </div>
-iSkole er skolens digitale portal — ett sted hvor du har full oversikt over skolehverdagen til eleven. Gjennom iSkole får du tilgang til elevens timeplan, kan følge med på fravær og karakterer og kommunisere med lærere. Foreldre til elever under 18 år har automatisk tilgang. Myndige elever kan velge å utvide denne tilgangen, dette gjør eleven fra menyvalget _Personalia_.
+iSkole er skolens digitale portal — ett sted hvor du har full oversikt over skolehverdagen til barnet ditt. Gjennom iSkole for foreldre ser du barnets timeplan, fravær, prøver og karakterer, du kan melde fravær, svare på samtykker, søke om permisjon og sende meldinger til lærerne. Foreldre til elever under 18 år har automatisk tilgang. Myndige elever kan selv velge å gi foreldrene tilgang videre, se [Tilgang til iSkole](#tilgang).
+
+Denne siden beskriver alt foreldre har tilgang til. Mange skjermbilder er de samme som eleven har, og noen steder viser vi til [brukerveiledningen for elever](/docs/elev) for flere detaljer. Skjermbildene på denne siden er eksempler med oppdiktede navn.
 
 :::tip tips
 iSkole kan installeres som en «Progressive Web App», iSkole legger seg da sammen med andre apper på hjemskjermen. 
@@ -23,54 +25,323 @@ Android: Brukeren blir automatisk spurt om de ønsker å legge til iSkole som en
 Åpne Chrome → Åpne [iSkole for foreldre](https://iskole.net/forelder) → Trykk på ... → _Legg til på startskjermen_ eller _Install app_
 :::
 
-## Dokumentasjon av iSkole for elever
-Funksjonene på iSkole for foreldre er lik som for elevene, men med noe færre funksjoner. Innsynet vil begrenses etter hvert som eleven blir eldre, eksempelvis årsak til fravær. Denne dokumentasjonen omhandler kun foreldres registreringsprosess, for øvrig funksjonalitet viser vi til elevens dokumentasjon.
-<div className="row">
-  <div className="col col--6">
-    <ActionCard
-      icon={<i className="fa-duotone fa-light fa-screen-users fa-2x" style={{"--fa-primary-color": "rgb(46, 84, 152)", "--fa-secondary-color": "rgb(29, 154, 57)"}}></i>}
-      title="Elev"
-      description="iSkole for elever"
-      to="/docs/elev"
-    />
-  </div>
-</div>
+## Tilgang til iSkole {#tilgang}
+Du får tilgang til iSkole når skolen har registrert deg som forelder til en elev som går på skolen dette skoleåret. Tilgangen gjelder til barnet fyller 18 år. Etter det bestemmer eleven selv om du fortsatt skal ha tilgang, med bryteren _Tilgang etter myndig_ under _Personalia_ i iSkole for elever. Skolen kan også ha stengt tilgangen for en forelder. Når barnet slutter på skolen, forsvinner det fra iSkole for foreldre.
 
+### Innsyn når barnet blir eldre {#innsyn}
+Skolen kan bestemme at foreldre ikke lenger skal se enkelte opplysninger når eleven har nådd en viss alder. Det gjelder:
 
-## Pålogging for foreldre
-Foreldre gis tilgang iSkole når de har barn som ikke har fylt 18 år, og som er elev ved skolen, i inneværende skoleår. Myndige elever kan selv velge å gi foreldrene tilgang til iSkole.
+- anmerkninger i orden og oppførsel
+- innholdet i elevsamtaler og fagsamtaler
+- merknader og meldinger ved fravær
+- elevmappen
+- enkeltvurderinger
 
-### Innledning 
-Foreldre kan logge på iSkole straks skolen har registrert dem. Skolen kan sende et informasjonsbrev som opplyser om pålogging og bruk av iSkole. Dersom du ikke er registrert med fødselsnummer vil brevet inneholde en kode som må benyttes for å opprette foreldrekontoen. Brevet sendes som e-post til foreldrene.
+Aldersgrensen kan være forskjellig for hver av disse, og den er 18 år hvis skolen ikke har satt noe annet. Har eleven gitt deg tilgang etter fylte 18 år, ser du alt. Skolen kan dessuten skjule enkeltdokumenter i elevmappen for foreldre.
 
 ### Informasjonsbrev fra skolen
-Informasjonsbrevet fra skolen inneholder informasjon om iSkole og en kode som benyttes til å registrere seg. Dersom skolen allerede har registrert ditt fødelsnummer er iSkole klar til bruk uten videre registrering.
+Skolen kan sende et informasjonsbrev om iSkole. Brevet inneholder en forelderkode som du bruker for å koble kontoen din til barnet. Har skolen allerede registrert fødselsnummeret ditt, er iSkole klar til bruk uten videre registrering, og du trenger ikke koden.
 
 :::warning Merk
-Foreldrekoden er unik for kombinasjonen forelder og elev. Har du flere barn får du flere brev. Den andre forelderen må benytte sin egen kode.
+Forelderkoden er unik for kombinasjonen forelder og elev. Har du flere barn, får du flere brev. Den andre forelderen må bruke sin egen kode.
 :::
 
-### Pålogging
-Vi anbefaler å benytte ID-porten ved første pålogging, dette vil automatisk gi deg tilgang til registreringen, dersom dette ikke allerede er gjort. For videre bruk av iSkole anbefaler vi å legge til en passordnøkkel, dette gjør innloggingensprosessen raskere. 
-Du blir spurt om dette ved innlogging, eventuelt kan det opprettes senere ved å klikke på navnet ditt øverst til høyre og velge _Innstillinger_.
+### Innlogging {#innlogging}
+Du logger inn på [iskole.net/forelder](https://iskole.net/forelder), eller med knappen _Innlogging for foreldre_ øverst på denne siden. Innloggingssiden har tre valg:
 
-### Registrering på iSkole
-For å registrere foreldrekonto på iSkole må man først ha fått et informasjonsbrev fra skolen med en kode som skal benyttes til registreringen. Hvis du er usikker på om du er registrert, kan du forsøke å logge inn med ID-porten.
-Hvis du ikke er registrert blir du bedt om å oppgi foreldrekoden. Det går fint å gjenta dette steget når du senere mottar brevet med koden.
+- **ID-porten**: med MinID, BankID eller en annen elektronisk ID. iSkole finner deg på fødselsnummeret ditt. Vi anbefaler ID-porten første gang du logger inn.
+- **Passnøkkel**: med fingeravtrykk, ansiktsgjenkjenning eller koden du låser opp telefonen eller PC-en med. Du må først ha lagret en passnøkkel i iSkole, se [Passnøkkel](#passnøkkel).
+- **Få innloggingslenke på e-post**: iSkole sender en lenke til e-postadressen skolen har registrert på deg.
+
+Foreldre logger ikke inn med Feide.
+
+<img src="/img/iskole_forelder_innlogging.png" alt="Innloggingssiden for foreldre" title="Innlogging" width="380" />
+
+#### Innloggingslenke på e-post {#innloggingslenke}
+1. Trykk _Få innloggingslenke på e-post_ på innloggingssiden.
+2. Skriv e-postadressen din og trykk _Send innloggingslenke_.
+3. Åpne e-posten og trykk på lenken.
+
+Lenken er gyldig i 15 minutter. Får du ingen e-post, sjekk søppelposten, og sjekk at du brukte adressen skolen har registrert på deg. Du får samme svar uansett om adressen er registrert eller ikke. iSkole forteller ikke hvilke adresser som finnes. Åpne lenken på telefonen eller PC-en du vil logge inn på.
+
+### Registrering første gang {#registrering}
+Logger du inn med ID-porten og kontoen din ikke er koblet til et barn ennå, kommer du til siden _Registrering_:
+
+1. Skriv forelderkoden fra informasjonsbrevet i feltet _Forelderkode_.
+2. Skriv barnets fødselsnummer (11 siffer) i feltet _Elevens fødselsnummer_.
+3. Trykk _Registrer_.
+
+Er du usikker på om du er registrert, kan du bare logge inn med ID-porten. Det går fint å logge inn igjen og registrere deg senere, når du har fått brevet med koden.
 
 ### Har du ikke ID-porten?
-Ta kontakt med skolen for registrering av fødselsnummer eller D-nummer og e-postadresse. Når dette er registrert kan du logge inn med lenken _Logg inn med e-post_. Du får da tilsendt en innlogginslenke til iSkole som er gyldig i 15 minutter.
+Ta kontakt med skolen for registrering av fødselsnummer eller D-nummer og e-postadresse. Når dette er registrert, kan du logge inn med [innloggingslenke på e-post](#innloggingslenke).
 
-### Flere barn ved skolen
-Hvis du har flere barn på skolen, må du velge hvilket barn du ønsker å se. Du kan når som helst bytte barn ved å velge _Barn_ i hovedmenyen. Har du barn som ikke er i listen kan du legge til disse her ved bruk av tilsendt foreldrekoden.
+### Passnøkkel {#passnøkkel}
+Med en passnøkkel logger du inn uten brukernavn eller e-post. Slik lagrer du den:
 
-## Timeplan
+1. Logg inn med ID-porten eller innloggingslenke.
+2. Trykk på navnet ditt øverst til høyre (på mobil: profilikonet) og velg _Innstillinger_.
+3. Trykk _Lagre passnøkkel..._ under _Passnøkler_, og følg instruksjonene på telefonen eller PC-en.
 
-### iCal-synkronisering
-Du kan abonnere på barnets timeplan i din egen kalenderapp ved hjelp av en iCal-lenke. Lenken er din egen (ikke barnets), og den gjelder ett barn ved én skole — har du flere barn, henter du én lenke per barn. For å hente lenken, velg barnet, gå til _Timeplan_ og velg _Last ned_ > _iCal synkronisering_.
+Neste gang trykker du _Passnøkkel_ på innloggingssiden og bekrefter med fingeravtrykk, ansikt eller kode. Les mer om passnøkler i [brukerveiledningen for elever](/docs/elev#passnøkkel).
 
-Fremgangsmåten i kalenderappen er den samme som for elever, se [iCal-synkronisering for elever](/docs/elev#ical-synkronisering).
+### Logge ut
+Trykk på navnet ditt (på mobil: profilikonet) og velg _Logg ut_. Bruker du en PC som andre også bruker, bør du alltid logge ut.
+
+## Barn {#barn}
+Under menyvalget _Barn_ står barna dine, med bilde, navn, klasse og skole. Trykk på barnet du vil se. Alt annet i iSkole gjelder barnet du har valgt, og menyen viser bare valgene som er aktuelle for det barnet. Du bytter barn ved å gå tilbake til _Barn_.
+
+Går barnet på to skoler, står det én gang for hver skole.
+
+![Barn](/img/iskole_forelder_barn.png 'Barn')
+
+Har du fått en forelderkode for et barn som ikke står i listen, legger du det til slik:
+
+1. Trykk _Legg til barn_.
+2. Fyll inn _Forelderkode_ fra brevet, _Elevens fødselsdato_ og _Elevens personnummer_ (de 5 siste sifrene i fødselsnummeret).
+3. Trykk _Legg til_.
+
+## Skjermbildet og menyen {#menyen}
+Hovedmenyen vises når du trykker på «burgerikonet» oppe til venstre. Øverst til høyre står navnet ditt (på mobil et profilikon) med valgene _Innstillinger_ og _Logg ut_. Mange skjermbilder har faner. På PC står fanene øverst. På mobil er de samlet i en flytende «pille» nederst på skjermen.
+
+Noen menyvalg er samlet i undermenyen _Vurderinger_. Trykk på den for å folde den ut eller inn. Et tall i en rød boble ved menyvalget viser uleste meldinger, ubesvarte samtykker og brev du ikke har åpnet.
+
+<img src="/img/iskole_forelder_meny.png" alt="Menyen for foreldre" title="Meny" width="300" />
+
+### Menyvalgene {#menyvalgene}
+Menyvalg som ikke er aktuelle for barnet, vises ikke.
+
+| Menyvalg | Innhold | Vises |
+|---|---|---|
+| [Info](#info) | Snarveier og tilbakemelding til utviklerne | Alltid |
+| [Barn](#barn) | Velg barn, legg til barn | Alltid |
+| [Startsiden](#startsiden) | Dagens timeplan og en oversikt over det som venter | Alltid |
+| [Timeplan](#timeplan) | Timeplan, ukeplan, fag og lærere | Alltid |
+| [Fravær](#fravær) | Meld fravær, egenmeldinger, oversikt og alt fravær | Alltid |
+| [Vurderinger](#vurderinger) | Prøver, enkeltvurderinger, karakterer, orden/oppførsel og eksamen | _Karakterer_, _Orden/oppførsel_ og _Eksamen_ vises for 8.–10. trinn og videregående |
+| [Meldinger](#meldinger) | Meldinger til og fra skolen | Alltid |
+| [Brev](#brev) | Brev fra skolen | Alltid |
+| [Oppslagstavle](#oppslagstavle) | Felles oppslag fra skolen | Alltid |
+| [Elevmappe](#elevmappe) | Dokumenter i barnets elevmappe | Alltid |
+| [Personalia](#personalia) | Opplysninger om barnet og om deg | Alltid |
+| [Samtykke](#samtykke) | Samtykker fra skolen | Når skolen har laget et samtykkeskjema |
+| [Permisjon](#permisjon) | Søknad om permisjon | Når skolen har åpnet for permisjonssøknader i iSkole |
+| [IOP](#iop) | Individuell opplæringsplan | Når barnet har IOP dette skoleåret |
+| [Internat](#internat) | Kost og losji på internatet | Når barnet bor på internat og skolen bruker internatmodulen |
+| [Skolerute](#skolerute) | Skole- og fridager | Alltid |
+| [Års-/ukeplan](#årsplan) | Lærernes års- og ukeplaner | Alltid |
+| [Elevsamtaler](#elevsamtaler) | Oppsummeringer fra elevsamtaler | Alltid |
+| [Fagsamtaler](#fagsamtaler) | Oppsummeringer fra fagsamtaler | Alltid |
+
+:::info Dette har bare eleven
+Egenvurderinger, søknad om tilrettelagt eksamen, _Mine dokumenter_ og _Delt med meg_, utlån, bibliotek, valg av programfag, søkerportalen og registrering av oppmøte finnes bare i iSkole for elever.
+:::
+
+### Innstillinger {#innstillinger}
+Trykk på navnet ditt (på mobil: profilikonet) og velg _Innstillinger_. Her finner du:
+
+- **Passnøkler**: _Lagre passnøkkel..._, se [Passnøkkel](#passnøkkel).
+- **Varslinger**: Få varsel når du får en ny melding i iSkole, også når iSkole ikke er åpent. Trykk _Se status_ for å se om varsler er tillatt og aktivert, og deretter _Aktiver pushvarslinger_ (eller _Deaktiver push-varslinger_). Valget gjelder enheten og nettleseren du bruker. På iPhone må iSkole først være lagt til på Hjem-skjermen. Siden har også en veiledning for hvordan du tillater eller blokkerer varslinger i de vanligste nettleserne.
+
+## Startsiden {#startsiden}
+_Startsiden_ viser dagens timeplan for barnet. Pek eller trykk på en time for å se dato, rom, fag, lærer og eventuelt fravær, dokumentasjon, merknad og egenmelding. Knappen _Registrer egenmelding_ åpner [Fravær](#fravær).
+
+Ved siden av timeplanen (på mobil under) står _Min oversikt_ med kort for _Meldinger_, _Brev_, _Samtykke_, _Elevsamtaler_, _Fagsamtaler_ og _Fravær_. Tallet på kortet viser hvor mye som venter, og et trykk på kortet åpner menyvalget. Med blyanten (_Endre_) velger du hvilke kort som skal vises: trykk pluss for å legge til og minus for å fjerne, og haken når du er ferdig. Valget lagres i nettleseren du bruker.
+
+![Startsiden](/img/iskole_forelder_startside.png 'Startsiden')
+
+## Timeplan {#timeplan}
+Her ser du barnets timeplan, med prøver og fraværet som er ført. Skjermbildet har fire faner: barnets navn (på mobil _Timeplan_), _Ukeplan_, _Fag_ og _Lærere_. Timeplanen fungerer som for eleven, se [Min timeplan](/docs/elev#min-timeplan) i brukerveiledningen for elever.
+
+- **På PC og nettbrett** velger du _Uke_, _Dag_ eller _Måned_ og blar med pilene. _Last ned_ har valgene _PDF_ og _iCal synkronisering_.
+- **På mobil** vises én dag om gangen.
+
+Hver time viser fag, tid, rom og lærer. Er det ført fravær, har timen en brikke: _Udokumentert_, _Helse – egenmeldt_, _Helse – dokumentert_, _Dokumentert § 6-8_ eller _Sent_. _Egenmelding venter_ betyr at det er sendt en egenmelding som ikke er behandlet ennå.
+
+### Detaljer om timen {#detaljer-om-timen}
+Trykk på en time for å se detaljene: tid, rom, fag og lærer, fraværet i timen og hva det betyr, merknad fra læreren, ukeplanen for faget og eventuelt prøven. Nederst er knappene for det du kan gjøre:
+
+- _Meld fravær for timen_: for en time i dag eller senere der det ikke er ført fravær.
+- _Send egenmelding for timen_ (eller _for dagen_ ved dagfravær): når det er ført udokumentert fravær uten egenmelding. Skriv grunnen, svar på _Har du dokumentasjon?_ og trykk _Send egenmelding_.
+- _Klag på føringen_: når du mener timefraværet eller «sent» er ført feil. Du kan klage på fravær fra de siste 14 dagene. Velg hva som er riktig under _Hva er riktig?_, skriv eventuelt en melding til læreren (høyst 256 tegn) og trykk _Send klage_. Klagen går til faglæreren, som kan rette føringen.
+
+### Ukeplan, Fag og Lærere
+- _Ukeplan_: ukeplanene for alle barnets fag den valgte uken.
+- _Fag_: barnets fag, med fagkode, klasse eller gruppe og lærer.
+- _Lærere_: søk opp en ansatt i feltet _Ansatt_ og se timeplanen til den ansatte.
+
+### iCal-synkronisering {#ical-synkronisering}
+Du kan abonnere på barnets timeplan i din egen kalenderapp med en iCal-lenke. Lenken er din egen (ikke barnets), og den gjelder ett barn ved én skole. Har du flere barn, henter du én lenke per barn.
+
+For å hente lenken velger du barnet, går til _Timeplan_ og trykker _Last ned_ → _iCal synkronisering_. Trykk _Kopier lenke_ i vinduet som åpnes. _Last ned_ finnes bare på PC og nettbrett, ikke i mobilvisningen. Hvordan du legger lenken inn i kalenderappen, står under [iCal-synkronisering for elever](/docs/elev#ical-synkronisering).
 
 :::info Merk
-Lenken virker bare så lenge du har tilgang til barnet i iSkole. Når barnet fyller 18 år, stopper kalenderen (den blir tom) med mindre barnet har gitt deg innsyn videre. Lenken gir bare lesetilgang til timeplanen, og den skal ikke deles med andre.
+Lenken virker bare så lenge du har tilgang til barnet i iSkole. Når barnet fyller 18 år, stopper kalenderen (den blir tom) med mindre barnet har gitt deg tilgang videre. Lenken gir bare lesetilgang til timeplanen, og den skal ikke deles med andre.
 :::
+
+## Fravær {#fravær}
+Her ser du fraværet som er ført på barnet, og her melder du fravær. Skjermbildet har tre faner: _Egenmelding_, _Oversikt_ og _Alt_. På mobil ligger fanene i pillen nederst. Fraværet vises med de samme brikkene og fargene som i timeplanen.
+
+### Egenmelding {#egenmelding}
+Med en egenmelding sier du fra om at barnet er eller har vært borte, og hvorfor. En egenmelding for hele dagen går til kontaktlæreren, og en egenmelding for enkeltøkter går til faglæreren. Lærerne ser egenmeldingen med en gang. Det er skolen som avgjør om fraværet regnes som dokumentert. Har du sendt egenmelding for hele dagen, skal du ikke sende egenmelding for timene samme dag.
+
+Fanen _Egenmelding_ viser egenmeldingene for barnet. _Venter_ viser dem som ikke er behandlet ennå, og _Alle_ viser alle egenmeldingene dette skoleåret. En egenmelding som ikke er behandlet, kan du trekke tilbake med _Trekk tilbake_.
+
+:::info Merk
+Mange skoler gir ordensanmerkning hvis det ikke er sendt egenmelding. Se skolens ordensreglement eller spør kontaktlæreren.
+:::
+
+#### Meld fravær {#meld-fravær}
+Trykk _Meld fravær_. Skjemaet åpnes til høyre på PC og glir opp nedenfra på mobil.
+
+1. **Hva gjelder det?** Velg _Hele dagen_ eller _Enkeltøkter_.
+2. **Dag**: _I dag_, _I går_ eller _Annen dag_ (velg dato). Du kan melde fravær både bakover og fremover i tid innenfor skoleåret, men ikke på fridager.
+3. **Hvilke økter?** (bare for _Enkeltøkter_): kryss av for øktene. Velger du alle øktene, gjelder egenmeldingen hele dagen.
+4. **Grunn**: skriv kort hvorfor barnet er borte (høyst 500 tegn).
+5. **Har du dokumentasjon?**
+   - _Nei_.
+   - _Ja, jeg har vist den til skolen_: Har du levert dokumentasjon med en egenmelding før, kan du velge den i listen, så kobles egenmeldingen til samme dokument.
+   - _Ja, jeg laster den opp_: Velg en PDF eller et bilde, eller ta bilde med telefonen. Dokumentasjonen legges i barnets elevmappe.
+6. Trykk _Send egenmelding_.
+
+Mer om valgene for dokumentasjon står under [Registrere egenmelding](/docs/elev#registrere-egenmelding) i brukerveiledningen for elever.
+
+### Klage på føring {#klage-på-føring}
+Under egenmeldingene står barnets timefravær fra de siste 14 dagene, også «sent». Mener du at noe er ført feil:
+
+1. Trykk _Klag på føringen_ på kortet.
+2. Velg hva som er riktig under _Elev hevder_: _Fravær_, _Tilstede_, _Organisert studiearbeid_ eller _Sent_.
+3. Skriv en melding til læreren (høyst 256 tegn) og trykk _OK_.
+
+Klagen går til faglæreren, som kan rette føringen. Etterpå står klagen på kortet, og knappen heter _Endre klagen_. Dagfravær kan du ikke klage på her. Ta kontakt med kontaktlæreren.
+
+### Oversikt {#oversikt}
+Fanen _Oversikt_ viser fraværet dette skoleåret. Øverst er fire fliser:
+
+- **Over 10 %-grensen**: fagene der fraværet er over 10 %.
+- **Må dokumenteres**: økter som må dokumenteres fordi faget er over 10 %. Over grensen gjelder ikke egenmelding lenger.
+- **Nær grensen (8–10 %)**: fag som nærmer seg grensen.
+- **På vitnemål og kompetansebevis**: dagene og timene som føres på vitnemålet eller kompetansebeviset.
+
+Under flisene er det ett kort per fag, med fraværsprosenten og en måler med en strek ved 10 %. _Totalt_ er alt timefravær i faget. _Mot fraværsgrensen_ er udokumentert, egenmeldt og helsedokumentert fravær, og det er dette som er fraværsprosenten. _Herav egenmeldt og udokumentert_ brukes når rektor vurderer om eleven kan få karakter selv om eleven er over 10 %. Er faget over 10 %, kan du trykke _Send dokumentasjon_ ved en økt som må dokumenteres. Fag som ikke teller i fraværsprosenten, står under _Teller ikke i fraværsprosenten_.
+
+Se [Oversikt](/docs/elev#oversikt) i brukerveiledningen for elever for en fullstendig forklaring av tallene.
+
+:::important Fraværsregler
+For utfyllende informasjon om fravær og fraværsregler se [Forskrift til privatskolelova §6-8](https://lovdata.no/dokument/SF/forskrift/2024-06-03-901/KAPITTEL_3-2-1#%C2%A76-8) og [UDIR sitt rundskriv om fraværsgrensen](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rundskriv-om-fravarsgrensen/)
+:::
+
+### Alt fravær {#alt-fravær}
+Fanen _Alt_ viser alt fraværet dette skoleåret, ett kort per dag og nyest først. Filtrer med knappene øverst: _Alle_, _Sent_, _Udokumentert_, _Helse – egenmeldt_, _Helse – dokumentert_ og _Dokumentert § 6-8_. Udokumentert fravær uten egenmelding har knappen _Send egenmelding_. På PC kan du velge _Kalender_ i stedet for _Liste_.
+
+Bokstavene i kalendervisningen betyr: F = timefravær, D = dagfravær, S = sent, O = organisert studiearbeid, A = annen organisert opplæring og I = dagfravær som ikke teller på vitnemålet.
+
+## Vurderinger {#vurderinger}
+Undermenyen _Vurderinger_ samler prøver, enkeltvurderinger, karakterer, orden/oppførsel og eksamen. På barnetrinnet (1.–7. trinn) vises bare _Prøver_ og _Enkeltvurderinger_.
+
+### Prøver
+Listen _Prøver med resultat_ viser prøvene der faglæreren har gitt en vurdering i form av en karakter og/eller en kommentar. Listen _Prøver til behandling_ viser prøver som ikke er avholdt eller ikke er vurdert ennå, med dato, fag, prøvebeskrivelse og innleveringsfrist. Trykk på en prøve for å se detaljene, blant annet lærerens vurdering og innleveringene. Øverst kan du velge hvilke fag som skal vises. Nederst i _Prøver med resultat_ står snittkarakteren, regnet ut fra resultatene som er tallkarakterer.
+
+Det er eleven som leverer innleveringer. Foreldre kan se dem, men ikke laste opp. Med knappen _Prøveoversikt_ laster du ned en oversikt over prøvene som PDF.
+
+### Enkeltvurderinger
+Her samles enkeltvurderingene lærerne har gjort, for eksempel av en muntlig fremføring. Hver vurdering vises med fag, fagkode og dato, og med lærerens vurdering. Den nyeste står øverst.
+
+### Karakterer
+Tabellen _Karakterer alle år_ viser barnets karakterer for alle skoleår: halvårsvurderinger, standpunkt og eksamen. Under tabellen står _Vurdering av halvårskarakter_ og _Datoer for publisering av karakterer inneværende skoleår_. Karakterene blir synlige fra datoene skolen har satt. Mer om tabellen står under [Karakterer](/docs/elev#karakterer) i brukerveiledningen for elever.
+
+### Orden/oppførsel {#ordenatferd}
+Her ser du karakterene i orden og oppførsel for 1. halvår og for 2. halvår eller standpunkt, kontaktlærerens begrunnelse for halvårskarakteren (_Begrunnelse 1. halvårskarakter_) og _Årsmerknad_. Under _Anmerkninger_ står anmerkningene som er ført på barnet.
+
+### Eksamen
+Her ser du eksamenene barnet er meldt opp til, med ett kort for hver eksamen: fag, eksamensform, dato og klokkeslett, rom og sted. Har faget forberedelse, står forberedelsesdagen på kortet. Når sensuren er klar, vises karakteren under _Sensur_. Innvilget tilrettelegging vises nederst på kortet.
+
+:::info Når vises eksamenen?
+Eksamensoppmeldingene publiseres i henhold til regelverket fra Utdanningsdirektoratet, og vises derfor ikke nødvendigvis med en gang barnet er meldt opp. På videregående skole vises eksamenene samtidig med at trekket til skriftlig eksamen blir kjent. På ungdomsskolen vises muntlige og praktiske eksamener to skoledager før eksamensdagen.
+:::
+
+## Meldinger {#meldinger}
+iSkole har et internt meldingssystem. Med fanene øverst på siden (nederst på mobil) bytter du mellom _Innboks_, _Ny melding_, _Sendte_ og _Utkast_.
+
+Du kan sende meldinger til den andre forelderen (hvis den har tilgang til iSkole), kontaktlæreren og eventuell vikar, faglærerne, rådgiveren, rektor og rektors stedfortreder. Har du flere barn, velger du hvilket barn meldingen gjelder i feltet _Gjelder barn_.
+
+Innboksen, nye meldinger, svar, videresending, utkast og sletting fungerer som for elevene:
+
+- I innboksen er samtaler med uleste meldinger merket med fet skrift og et rødt tall. Du kan søke, vise bare uleste, og med _Velg_ merke flere samtaler som lest eller slette dem.
+- _Svar_ går til avsenderen og de andre mottakerne. _Svar kun avsender_ går bare til avsenderen. _Videresend_ sender meldingen videre.
+- I _Ny melding_ velger du mottakere i _Til (mottakere)_. _Skjult mottaker_ bruker du når noen skal få meldingen uten at de andre ser det. Skriv emne og melding, legg eventuelt ved filer og trykk _Send melding_. Med _Lagre utkast_ kan du fortsette senere.
+- Under _Sendte_ ser du meldingene du har sendt, og hvem som har lest dem.
+
+![Ny melding](/img/iskole_forelder_melding_ny.png 'Ny melding')
+
+Mer om meldinger står under [Meldinger](/docs/elev#meldinger) i brukerveiledningen for elever.
+
+## Brev {#brev}
+Her finner du brev som skolen har sendt, for eksempel varsel om fravær eller vurderingsgrunnlag. Listen viser skoleår, når brevet ble sendt, tittel og når det ble åpnet. Trykk _Last ned_ for å åpne brevet.
+
+## Oppslagstavle {#oppslagstavle}
+Her legger skolen ut felles oppslag. Hvert oppslag viser overskrift, emne, hvem som har skrevet det, og hvor lenge det er publisert. Det nyeste står øverst.
+
+## Elevmappe {#elevmappe}
+Her ser du dokumentene skolen har lagt i barnets elevmappe, bortsett fra dokumenter skolen har skjult for foreldre (se [Innsyn når barnet blir eldre](#innsyn)). Dokumentasjon som du eller barnet laster opp med en egenmelding, havner også her. Listen viser når dokumentet sist ble endret, og du åpner et dokument med _Last ned_.
+
+## Personalia {#personalia}
+Her ser du opplysningene skolen har registrert. Opplysningene er delt i kort:
+
+- **Portrettbilde**: barnets bilde.
+- **Elev**: navn, fødselsdato, elevnummer, mobil, e-post, brukernavn og målform. Med _Endre_ kan du endre barnets mobilnummer, e-postadresse og målform. Trykk _Lagre_ når du er ferdig.
+- **Tilknytning til skolen**: klasse, program, kontaktlærer, rettstype, når barnet startet og slutter, daglig skyss og eventuelt internat og internatrom.
+- **Allergier**: Trykk _Endre_ for å velge matallergier fra listen eller skrive inn andre allergier. Allergiene deles med skolen og eleven, som også kan endre dem.
+- **Forelder 1 og Forelder 2**: kontaktopplysningene til foreldrene. Du kan endre ditt eget kort, men ikke den andre forelderens: navn, adresse, postnummer, telefon (privat og arbeid), mobil, e-post og om du vil ha elektronisk varsel. Kortet viser også om eleven har gitt deg tilgang etter fylte 18 år (_Tilgang etter myndig_), hvem som ga den og når.
+- **Søsken**: søsken som er registrert i iSkole.
+
+## Samtykke {#samtykke}
+Hvis skolen har laget et samtykkeskjema, svarer du på samtykkene her. Under _Om samtykkene fra skolen_ står skolens informasjon om samtykkene. Skolen kan sette en aldersgrense for når eleven svarer selv, så samtykkene er delt i to grupper:
+
+- _Du svarer for_ barnet: samtykker der barnet er under aldersgrensen. Trykk _Ja, jeg samtykker_ eller _Nei_. Svaret lagres med en gang, og du kan endre det når som helst. Merket på kortet viser _Ikke svart_, _Samtykket_ eller _Ikke samtykket_.
+- Barnet _svarer selv_: samtykker der barnet har nådd aldersgrensen. Her ser du hva barnet har svart.
+
+Svaret gjelder barnet. Har begge foreldrene tilgang, ser dere det samme svaret, og det er det siste svaret som gjelder. Når du har svart, kan du skrive en merknad til skolen med _Legg til merknad_ (høyst 1000 tegn) og trykke _Lagre merknad_. Hvis skolen endrer teksten i et samtykke, blir svaret trukket, og det står _Ikke svart_ igjen.
+
+![Samtykke](/img/iskole_forelder_samtykke.png 'Samtykke')
+
+## Permisjon {#permisjon}
+Hvis skolen har åpnet for det, søker du om permisjon for barnet her.
+
+1. Trykk _Ny søknad_.
+2. Velg periode i feltene _Fra_ og _Til_. Under datofeltene ser du hvor mange skoledager perioden omfatter. Du kan ikke søke om permisjon for mer enn 10 skoledager i én søknad.
+3. Skriv en begrunnelse (høyst 500 tegn).
+4. Kryss av for at du har ansvar for å følge opp at eleven holder samme faglige progresjon som resten av klassen i perioden.
+5. Trykk _Send søknad_.
+
+Søknader som venter på svar, står under _Ubehandlede søknader_. Behandlede søknader står under _Behandlede søknader_ med vedtak, svar og saksbehandler. Har skolen satt vilkår for permisjonen, leser du avtalen med _Se avtale_ og godtar den med _Godta avtale_.
+
+## IOP {#iop}
+Har barnet en individuell opplæringsplan, ser du søknaden og dokumentene her. Siden har tre deler:
+
+- _IOP-søknad_: hvor langt søknaden har kommet. Når søknaden er registrert og barnet er under 15 år, godkjenner du den: Les søknaden med _Vis søknad_, slå på bryteren for at søknaden kan sendes til kommunen eller fylkeskommunen, og trykk _Godkjenn_. Har barnet fylt 15 år, godkjenner eleven søknaden selv i iSkole for elever.
+- _IOP-dokumenter_: søknaden, IOP del 1 og andre dokumenter, som du kan laste ned med _Last ned dokument_.
+- _IOP del 2 – Fag_: fagene som har individuell opplæringsplan. Trykk på et fag for å se omfang, organisering, innhold, kompetansemål og læringsmål, og vurderingene underveis og ved slutten av året.
+
+## Internat {#internat}
+Bor barnet på internat, ser du her en kalender for kost og losji, med visningene _Måned_ og _Dag_. Fargen på dagen viser om eleven har registrert middag og overnatting. Det er eleven som registrerer dette.
+
+## Skolerute {#skolerute}
+Skoleruten viser skole- og fridager i skoleåret: skoledager, aktivitetsdager, planleggingsdager, fridager og halvårsskillet. Hver måned vises som en kalender med ukenummer. Øverst står eventuell informasjon fra skolen om skoleåret, og antall skoledager i 1. halvår, 2. halvår og totalt.
+
+## Års-/ukeplan {#årsplan}
+Faglærerne kan legge ut planer for året og for hver uke. Siden har to faner:
+
+- _Årsplan_: årsplanen for hvert av barnets fag. Står det _Ingen plan_, har læreren ikke lagt inn noen årsplan for faget.
+- _Ukeplan_: ukeplanene fra lærerne. Med _Fag_ velger du hvilke fag som skal vises, med _Tidspunkt_ om du vil se tidligere eller fremtidige uker, og med _Sortér på_ hvordan listen skal sorteres.
+
+## Elevsamtaler {#elevsamtaler}
+Kontaktlæreren kan legge inn en oppsummering etter en elevsamtale. Hver samtale vises med dato, hvem som skrev oppsummeringen, og om eleven har markert den som lest (_Markert lest av elev_). Det er eleven som markerer samtalen som lest.
+
+## Fagsamtaler {#fagsamtaler}
+Faglæreren kan legge inn en oppsummering etter en fagsamtale. Siden fungerer som _Elevsamtaler_, men hver samtale viser i tillegg hvilket fag den gjelder.
+
+## Info {#info}
+Menyvalget _Info_ har snarveier til _Fravær_, _Timeplan_, _Meldinger_ og _Prøver_, og en kort forklaring på hvordan du legger iSkole på hjemskjermen på mobilen.
+
+Under _Tilbakemelding til utviklerne av iSkole_ kan du melde fra om feil i iSkole. Trykk _Opprett ny sak_, skriv en tittel og beskriv problemet så nøyaktig du kan: hvilket menyvalg du var i, hva du trykket på, og hva som skjedde. Du kan følge sakene dine og skrive nye meldinger i dem. Nederst står _Kjente feil_: feil som allerede er kjent, med en beskrivelse og eventuelt en midlertidig løsning (_Workaround_).
