@@ -69,6 +69,12 @@ export default {
     },
     {
       type: 'category',
+      label: 'Arkiv',
+      items: ['ark_oversikt','ark_ta_i_bruk','ark_elevarkiv','ark_saker','ark_sok','ark_tilarkivering','ark_fra_elevmappe','ark_tilgang'
+          ,'ark_forvalte','ark_administrasjon'],
+    },
+    {
+      type: 'category',
       label: 'Emner',
       items: ['timeplanlegging','plagiatkontroll','valg_programfag'],
     },
