@@ -48,7 +48,7 @@ Her vises kodene som benyttes for de enkelte vurderingsalternativ som er definer
 
 ## Fagmerknader
 
-Udir har en gruppe merknader som skal kunne brukes ved utskrift av kompetansebevis/vitnemål. Disse FAM-kodene skal benyttes på elevnivå, se _Elevadmin>Karakterdokumentasjon_ og _Elevadmin>Karakterer/FAM_. Utgåtte fagmerknader vises også.
+Udir har en gruppe merknader som skal kunne brukes ved utskrift av kompetansebevis/vitnemål. Disse FAM-kodene skal benyttes på elevnivå, se _Elevadmin>Karakterdokumentasjon_ og _Elevadmin>Karakterer_. Utgåtte fagmerknader vises også.
 
 ## Ekskluderende fag
 
