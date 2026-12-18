@@ -49,7 +49,8 @@ Tilbyr skolen elevplass deler av et skoleår, vises **Startdato** og
 
 Under **Dokumenter** laster du opp dokumentasjon til skolen, for eksempel
 karakterutskrift, vitnemål eller dokumentasjon på tilrettelegging. Les
-**Informasjon fra skolen** om hvilke dokumenter skolen ber om.
+**Informasjon fra skolen** øverst i kortet om hvilke dokumenter skolen ber
+om.
 
 ### Dokumenter du må levere
 
@@ -104,7 +105,9 @@ Under **Andre dokumenter** laster du opp dokumenter skolen ikke krever:
    gangen).
 
 Krever ikke skolen noen dokumenter, bruker du knappen **Legg til dokument**
-i stedet: velg dokumenttype, last opp filene og klikk **Ferdig**.
+i stedet: velg dokumenttype og last opp filene. Dokumentene du har lagt til,
+står under **Lagt til nå** i dialogen. Klikk **Ferdig** når du har lastet opp
+alt.
 
 **Portrettbilde** må være et bilde (for eksempel jpg eller png).
 
@@ -120,13 +123,15 @@ bildet likevel, ser skolen på det, og skolen kan be deg bytte det.
 ### Opplastede dokumenter
 
 Listen nederst viser filnavn, dokumenttype og når dokumentet sist ble
-endret. Du kan **laste ned** og **slette** dokumenter. Dokumenter kan lastes
-opp også etter at søknaden er sendt, men ikke slettes.
+endret. De nyeste står øverst, og dokumenter du nettopp har lastet opp, er
+merket **Nytt**. Du kan **laste ned** og **slette** dokumenter. Dokumenter kan
+lastes opp også etter at søknaden er sendt, men ikke slettes.
 
 ## Programfag
 
 Har skolen programfag å velge mellom, vises **Programfag**. Velg ett fag i
-hver blokk og klikk **Lagre programfag**.
+hver blokk. Valget lagres med en gang, og blokka viser **Programfag valgt for
+blokk 1** når det er lagret. Velg **Ikke valgt** for å fjerne valget.
 
 ## Opplysninger
 

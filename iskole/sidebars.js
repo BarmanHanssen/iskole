@@ -28,7 +28,7 @@ export default {
       type: 'category',
       label: 'Grunnlagsdata',
       items: ['gd_skole','gd_rom','gd_planperiode','gd_skolerute','gd_utdanningsprogram','gd_fag','gd_klasse','gd_fagklasse','gd_grupper'
-      ,'gd_ressurs_kontaktlaerer','gd_sokerportal','gd_samtykkeskjema','gd_oppslagsdata'],
+      ,'gd_ressurs_kontaktlaerer','gd_sokerportal','gd_samtykkeskjema','gd_soknader','gd_oppslagsdata'],
     },
     {
       type: 'category',
@@ -76,7 +76,7 @@ export default {
     {
       type: 'category',
       label: 'Emner',
-      items: ['timeplanlegging','plagiatkontroll','valg_programfag'],
+      items: ['timeplanlegging','soknader','plagiatkontroll','valg_programfag'],
     },
   ],
 };
