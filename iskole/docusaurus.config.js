@@ -27,12 +27,7 @@ export default {
           label: 'Dokumentasjon',
           position: 'left',
         },
-        { to: 'blog', label: 'Blog', position: 'left' },
-        {
-          href: 'https://github.com/facebook/docusaurus',
-          label: 'GitHub',
-          position: 'right',
-        },
+        { to: 'blog', label: 'Nyheter', position: 'left' },
       ],
     },
     footer: {
@@ -56,10 +51,10 @@ export default {
           ],
         },
         {
-          title: 'Social',
+          title: 'Mer',
           items: [
             {
-              label: 'Blog',
+              label: 'Nyheter',
               to: 'blog',
             },
             {

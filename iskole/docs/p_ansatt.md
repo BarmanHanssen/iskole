@@ -3,7 +3,7 @@ id: p_ansatt
 title: Ansatt
 sidebar_label: Ansatt
 ---
-Her er menyvalget for dem som har tilgang personaldelen av iSkole:
+Her er menyvalget for dem som har tilgang til personaldelen av iSkole:
 
 <img width="1229" height="535" alt="image" src="https://github.com/user-attachments/assets/98c5b331-5f51-4862-b23a-069304dc3cd2" />
 
@@ -23,7 +23,7 @@ Her må alt fylles ut for å få lagret dataene.
 - _Personnr_: Her kontrolleres at det er et riktig norsk personnummer. Dersom vedkommende mangler personnummer, kan en midlertidig registrere et femsifret nummer som starter med tallet 9. Det anbefales å få registrert riktig personnummer så raskt som mulig. Etterregistrering kan i noen tilfeller medføre komplikasjoner.
 
 :::info Merk
-Når fødselsdato og personnummer er inntastet, vil systemet sjekke om det finns en registrering med dette fødselsnummer i vår database. Dersom personen har vært elev, eller ansatt, ved en skole som bruker iSkole, vil for- og etternavn hentes frem og automatisk fylles inn. 
+Når fødselsdato og personnummer er inntastet, vil systemet sjekke om det finnes en registrering med dette fødselsnummer i vår database. Dersom personen har vært elev, eller ansatt, ved en skole som bruker iSkole, vil for- og etternavn hentes frem og automatisk fylles inn. 
 :::
  
 - _Fornavn/Etternavn_ må registreres, og kan endres.

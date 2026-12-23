@@ -39,7 +39,7 @@ Grupper med øye-ikon tildeles automatisk, og medlemmene kan bare vises. Grupper
 
 _Ansatt_: Listen inneholder alle nåværende ansatte, altså alle hvor dagens dato ligger i intervallet mellom _Begynte_ og _Sluttet_.
 
-For ansatte hvor det er avhuket med _Pedagogisk ansatt_ tildeles noen rettigheter automatisk utfra pålagte oppgaver. Eksempelvis: Tildeles undervisning (fra _Time- og fagfordeling_) fås rettigheter til _Faglærer_ og _Fraværsfører_. I de fleste tilfeller skal pedagogisk ansatte ikke ha flere rettigheter. 
+For ansatte hvor det er avhuket med _Pedagogisk ansatt_ tildeles noen rettigheter automatisk ut fra pålagte oppgaver. Eksempelvis: Tildeles undervisning (fra _Time- og fagfordeling_) fås rettigheter til _Faglærer_ og _Fraværsfører_. I de fleste tilfeller skal pedagogisk ansatte ikke ha flere rettigheter. 
 
 _Kontor - elevadministrasjon_: Denne gruppen gis tilgang til utvalgte deler av menyvalget _Elevadmin._ Tilsvarende gir _Kontor - personaladministrasjon_ tilgang til utvalgte deler av _Personal_. Kan stå som eksempel på en brukergruppe som ingen får automatisk tilgang til. Tilgangen må gis av rektor eller rektors stedfortreder.
 

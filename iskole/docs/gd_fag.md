@@ -84,7 +84,7 @@ Elever som tas inn i en klasse, får fagkoden knyttet til fagene i klassen, tils
 ## Endre et fag
 Marker faget i tabellen og klikk på _Endre..._
 
-Bildet for endring er det samme som når man legger til et fag. Alt kan endres, unntatt _Utdanningsprogram,Trinn_ og _Navn (kort)_. Et fag som har komponenter, kan ikke få fagkoden 999999.
+Bildet for endring er det samme som når man legger til et fag. Alt kan endres, unntatt _Utdanningsprogram_, _Trinn_ og _Navn (kort)_. Et fag som har komponenter, kan ikke få fagkoden 999999.
 
 ## Slette et fag {#slette-et-fag}
 Marker faget i tabellen og klikk på _Slett..._

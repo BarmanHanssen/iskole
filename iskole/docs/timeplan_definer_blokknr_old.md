@@ -1,4 +1,5 @@
 ---
+draft: true
 id: timeplan_definer_blokknr_old
 title: Blokk (Gammel iSkole)
 sidebar_label: Blokk

@@ -1,4 +1,5 @@
 ---
+draft: true
 id: timeplan_reserver_old
 title: Reserver (Gammel iSkole)
 sidebar_label: Reserver

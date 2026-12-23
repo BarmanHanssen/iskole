@@ -1,4 +1,5 @@
 ---
+draft: true
 id: timeplan_timeplanlegge_klasse_old
 title: Klasser (Gammel iSkole)
 sidebar_label: Klasser

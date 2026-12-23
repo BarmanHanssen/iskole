@@ -39,7 +39,7 @@ Etter å ha valgt et parti kan man klikke _Legg til..._ i nedre del av vinduet. 
 Marker kandidaten som skal slettes og klikk _Slett_.
 
 :::caution Merk
-Hvis kandidaten er eksportert til PAS må den slettes også der. Vi planlegger å få på plass automatisk sletting fra PAS før utgangen av 2025.
+Hvis kandidaten er eksportert til PAS, må den slettes også der. iSkole sletter ikke kandidaten i PAS.
 :::
 
 ### Endre

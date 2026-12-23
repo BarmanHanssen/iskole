@@ -17,13 +17,13 @@ Summen av ressurs til undervisning og annen ressurs vises her som _Beskjeftigels
 
 Kolonnen _Avvik %_ viser beskjeftigelsesprosent minus stillingsprosent. Et positivt tall betyr at læreren har fått mer enn stillingen sin, et negativt tall at læreren har fått mindre.
 
-Her vises en oversikt over skolens lærerne: 
+Her vises en oversikt over skolens lærere:
 
 ![Stillingsstørrelser](/img/tf_stillingsstorrelser_oversikt.png 'Oversikt sortert på beskjeftigelse')
 
 Bare ansatte som har fått undervisning, vikartimer eller annen ressurs i det valgte skoleåret, er med i oversikten. Du kan filtrere på etternavn, fornavn eller avdeling, og sortere ved å klikke på kolonneoverskriftene. Siden viser bare tall. Endringer gjør du i menyvalgene over.
 
-#### Ved å velge en lærer vil man få frem beskjeftigelsens komponenter:
+Ved å velge en lærer får man frem beskjeftigelsens komponenter:
 
 ![Ressurser for én ansatt](/img/tf_stillingsstorrelser_laerer.png 'Undervisningsressurser og andre ressurser for Peder Aas')
 

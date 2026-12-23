@@ -34,7 +34,7 @@ Anta at blokkid=2 skal timeplanlegges med fem uketimer. Vi ønsker å plassere e
 - Klikker på _Blokkid_ 2 i tabellen til venstre
 - Klikk på timene på timeplanen.
 
-I bildet over er blokkid 2 valgt og har fått dobbelttimen på mandag.  Onsdag og fredag gjenstår. Blokkid 1 er allerede timeplanlagt med en dobbeltimer på tirsdag og én trippeltime på torsdag. 
+I bildet over er blokkid 2 valgt og har fått dobbelttimen på mandag.  Onsdag og fredag gjenstår. Blokkid 1 er allerede timeplanlagt med en dobbelttime på tirsdag og én trippeltime på torsdag. 
 
 Kalenderen viser én vanlig skoleuke med skolens timer; lørdag og søndag vises bare når skolen har timer der. En time uten blokkid er merket **Tildel**, og en time som er plassert i en blokk, får blokkens farge og nummer.
 
@@ -52,7 +52,7 @@ Trinn legges inn med **Rediger trinn for blokkid** over blokkid-tabellen: kryss 
 
 :::info Merk
 Dersom elevene selv skal kunne velge gruppefag for neste skoleår er fremgangsmåten slik:
-- Neste skoleår må opprettes, se _Grunnlagsdata>Skoleår_. Valgbare grupper må opprettes, gjerne med blokkid og trinn .
+- Neste skoleår må opprettes, se _Grunnlagsdata>Skoleår_. Valgbare grupper må opprettes, gjerne med blokkid og trinn.
 - Aktuelle elever i år må flyttes opp til neste skoleår, se _Elevadmin.>Oppflytting_
 - Det må åpnes for når årets elever skal kunne få velge av gruppefag for neste skoleår, se _Mine sider>Tilgang>Elevers valg av gruppefag_.
 :::

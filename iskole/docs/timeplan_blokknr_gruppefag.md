@@ -170,7 +170,7 @@ også lærerne på dem, etter at du har bekreftet.
 Er faget knyttet til en blokkid (_Time- og fagfordeling>Gruppefag_) med
 timeplanlagte blokktider (_Blokk_), åpner **Blokk**-knappen en planlegger
 med blokkens tider for uken: allerede planlagte timer har hake, kollisjoner
-er merket per tid, og kollisjonfrie tider er forhåndsvalgt opp til fagets
+er merket per tid, og kollisjonsfrie tider er forhåndsvalgt opp til fagets
 kvote. Velg rom, kryss av og planlegg alle med ett klikk — resultatet vises
 ærlig («4 av 5 planlagt») med forklaring på det som eventuelt stoppet.
 Fag uten blokkid kan tildeles en direkte i samme dialog.

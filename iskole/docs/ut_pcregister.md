@@ -19,11 +19,11 @@ Skjermbildet viser en tabell med alle skolens registrerte datamaskiner. Man kan 
 
 ### Funksjoner
 
-De funksjonene man har tilgjengelig i skjermbidet kan aktiveres ved å benytte knappene over tabellen. Knappene er lagt i to rader hvor den første raden gjelder _låneobjekter_, dvs. PCene i registeret. Andre knapperad gjelder _utlån_ av PCer til ansatte og elever.
+De funksjonene man har tilgjengelig i skjermbildet kan aktiveres ved å benytte knappene over tabellen. Knappene er lagt i to rader hvor den første raden gjelder _låneobjekter_, dvs. PCene i registeret. Andre knapperad gjelder _utlån_ av PCer til ansatte og elever.
 
 ### Låneobjekter
 
-Skulle en PC gå i stykker og derfor tas ut av registeret kan det registreres fra knappen «Tapt/kassert». PCen får da en merkelapp på seg om at den ikke er tilgjengelig for utlån lenger. Den forsvinner ikke fra registert, men er ikke synlig i tabellen. Om man ønsker det kan man inkludere tapte/kasserte PCer i utlistingen i tabellen ved å trykke på ikonet «Vis alle» lengst til venstre på den øverste knapperaden.
+Skulle en PC gå i stykker og derfor tas ut av registeret kan det registreres fra knappen «Tapt/kassert». PCen får da en merkelapp på seg om at den ikke er tilgjengelig for utlån lenger. Den forsvinner ikke fra registeret, men er ikke synlig i tabellen. Om man ønsker det kan man inkludere tapte/kasserte PCer i utlistingen i tabellen ved å trykke på ikonet «Vis alle» lengst til venstre på den øverste knapperaden.
 
 Hvis en PC som var tapt/kassert skulle bli reparert og ønsket gjort tilgjengelig for utlån igjen, så kan man markere PCen i listen og trykke på ikonet «Tilbakefør». Ikonet «Vis historikk» viser utlånshistorikken til en PC.
 
@@ -53,7 +53,7 @@ I arkfanen for oversikt kan man liste ut fire lister med informasjon om:
 
 1. Utlån av PCer til elever
 2. Utlån av PCer til ansatte
-3. Firkjøpte PCer
+3. Frikjøpte PCer
 4. Tapt/kasserte PCer
 
 Alle listene er i utgangspunktet kollapset, og man må trykke på overskriften for å få se data.

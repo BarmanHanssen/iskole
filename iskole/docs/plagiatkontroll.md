@@ -7,7 +7,7 @@ sidebar_label: Plagiatkontroll
 ## Innledning
 Det er mulig å kontrollere innleverte oppgaver for plagiat og om teksten er skrevet av kunstig intelligens. Selve kontrollen utføres av [Copyleaks](https://copyleaks.com).
 
-## Hvordan komme i gang. 
+## Hvordan komme i gang
 Skolen kan aktivere plagiatkontroll fra _Mine sider > Tilgang > Funksjoner_. Der velger man også om kontrollen skal skje automatisk når eleven leverer sin oppgave eller om kontrollen skal startes av læreren. Vi anbefaler sistnevnte, da skolen betaler for hver kontroll etter størrelsen på dokumentet.
 
 ## For faglæreren

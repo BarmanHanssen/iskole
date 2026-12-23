@@ -30,7 +30,7 @@
   width: 100%;
 }
 
-.featureImage {
-  height: 200px;
-  width: 200px;
+.featureIcon {
+  height: 7rem;
+  margin: 1.5rem 0 1rem;
 }

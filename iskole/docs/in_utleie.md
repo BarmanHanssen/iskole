@@ -4,7 +4,7 @@ title: Utleie
 sidebar_label: Utleie
 ---
 
-Her kan en legge til hvem skal bo hvor. Velg først _Internat_, da fås oversikt over alle rom i valgte boenhet, og og alle registrerte leieboere. Beboerne registreres på internatet for en periode i skoleåret. Dobbeltklikk på tidslinjen i den perioden du vil registrere eleven på rommet. Med periodiseringen av utleien er det mulig å planlegge rombytter frem i tid, men beholder også historikk for hvem som har bodd på rommet.
+Her kan en legge til hvem skal bo hvor. Velg først _Internat_, da fås oversikt over alle rom i valgte boenhet, og alle registrerte leieboere. Beboerne registreres på internatet for en periode i skoleåret. Dobbeltklikk på tidslinjen i den perioden du vil registrere eleven på rommet. Med periodiseringen av utleien er det mulig å planlegge rombytter frem i tid, men beholder også historikk for hvem som har bodd på rommet.
 
 ![bilde](/img/int_utleie.png)
 

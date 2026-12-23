@@ -7,7 +7,7 @@ sidebar_label: Elev
 For å bli definert som elev ved skolen et bestemt skoleår, må eleven være registrert med minimum fødselsnummer og navn, og være plassert i en klasse.
 
 :::info Merk
-Alle fag som skal på kompetansebevis/vitnemål til en elev må registreres på skoleåret faget tas. Dersom fag tatt ved annen skole et skoleår eleven ikke var elev her, må eleven først plasseres i klasse. Deretter kan faget knyttes til eleven, det utføres fra Elevadmin.>Karakterdokumentasjon.
+Alle fag som skal på kompetansebevis/vitnemål til en elev må registreres på skoleåret faget tas. Dersom fag tatt ved annen skole et skoleår eleven ikke var elev her, må eleven først plasseres i klasse. Deretter kan faget knyttes til eleven, det utføres fra _Elevadmin > Karakterdokumentasjon_.
 :::
 
 Alternativer for å få inn elever til nytt skoleår kan være
@@ -82,10 +82,9 @@ persondataene i fire kolonner:
 
 ### Foreldre
 
-Fram til eleven er myndig har foreldre innsyn i data om sine barn. Dersom
-forelderens fødselsnummer registreres, kan det også benyttes som
-brukernavn ved innlogging til iSkole. Data herfra brukes i skolens
-kommunikasjon med foresatte.
+Fram til eleven er myndig har foreldre innsyn i data om sine barn. Er
+forelderens fødselsnummer registrert, kan forelderen logge inn med
+ID-porten. Data herfra brukes i skolens kommunikasjon med foresatte.
 
 - **E-varsel**: varsler til eleven, for eksempel ved stort fravær, sendes
   også til foresatte på e-post.

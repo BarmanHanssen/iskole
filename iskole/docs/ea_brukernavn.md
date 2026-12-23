@@ -4,10 +4,11 @@ title: Brukernavn
 sidebar_label: Brukernavn
 ---
 
-Eleven kan alltid benytte fødselsnummer, eller e-postadressen som er
-registrert i iSkole, som brukernavn. I tillegg kan skolen generere et eget
-brukernavn til den enkelte — men det er altså ikke påkrevd. Husk at et kort
-brukernavn er lettere å huske og bruke enn et langt!
+Brukernavnet er navnet eleven har i skolens Feide-løsning. Når en elev
+logger inn med Feide, leter iSkole først etter eleven på fødselsnummeret.
+Gir ikke det treff, brukes brukernavnet som er registrert her. Elever som
+logger inn med ID-porten, innloggingslenke på e-post eller passnøkkel,
+trenger ikke brukernavn. Passord brukes ikke lenger.
 
 ![Brukernavn](/img/ea_brukernavn.png 'Sett opp sammensetningen, velg elever og generer')
 
@@ -22,7 +23,7 @@ Bildet er delt i to steg:
    dagens brukernavn.
 
 Det gjøres alltid en kontroll slik at et brukernavn bare kan vise til én
-person i databasen til iSkole.
+person ved skolen.
 
 Brukernavn kan også settes manuelt for én elev fra
 [Elev-siden](/docs/ea_elev): *Rediger* og fyll feltet *Brukernavn*.

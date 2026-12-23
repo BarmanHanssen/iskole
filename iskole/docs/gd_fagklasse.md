@@ -5,7 +5,7 @@ sidebar_label: Gjesteklasser
 ---
 Det er mulig å slå sammen to, eller flere klasser, for felles undervisning i et bestemt fag. Altså at elevene fra flere klasser har felles undervisning i en klasse.
 
-Dersom elevene skal grupperes på annen måte, altså ikke sammenslåing av hele klasser, benytter vi gruppefag. Gruppefagregistreres under menyvalget [Fag](/docs/gd_fag), og gruppene opprettes under [Grupper](/docs/gd_grupper).
+Dersom elevene skal grupperes på annen måte, altså ikke sammenslåing av hele klasser, benytter vi gruppefag. Gruppefag registreres under menyvalget [Fag](/docs/gd_fag), og gruppene opprettes under [Grupper](/docs/gd_grupper).
 
 Fellesfaget kan bare ligge i en klasse da en elev bare kan følge et bestemt fag i en gruppe/klasse. Klassen hvor undervisningen skal foregå (omtales som moderklassen) blir "eier" av faget. Klassene med de øvrige elevene kaller vi for **gjesteklasser**. 
 

@@ -1,4 +1,5 @@
 ---
+draft: true
 id: tf_andre_ressurser_old
 title: Andre ressurser (Gammel iSkole)
 sidebar_label: Andre ressurser

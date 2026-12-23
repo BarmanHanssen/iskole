@@ -1,4 +1,5 @@
 ---
+draft: true
 id: ms_ny_versjon
 title: Ny versjon av mine sider for ansatte
 sidebar_label: Ny versjon

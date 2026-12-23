@@ -22,7 +22,7 @@ export default {
       label: 'Mine sider',
       items: ['ms_startside','ms_timeplan','ms_fravaer','ms_meldinger','ms_bulleteng','ms_dokumenter','ms_vurderinger','ms_karakterer','ms_yrkesfaglig_fordypning','ms_arsplan','ms_elever',
       'ms_elevsamtaler','ms_orden_atferd','ms_elevmappe','ms_brev','ms_iop','ms_permisjon','ms_rapporter','ms_internat',
-      'ms_logg','ms_bibliotek','ms_utlaan','ms_personalia','ms_eget_fravaer','ms_tilgang','ms_skolerute','ms_planperiode'],
+      'ms_logg','ms_utlaan','ms_bibliotek','ms_personalia','ms_eget_fravaer','ms_tilgang','ms_skolerute','ms_planperiode'],
     },
     {
       type: 'category',
@@ -45,7 +45,7 @@ export default {
       type: 'category',
       label: 'Elevadmin',
       items: ['ea_oversikt','ea_sokere','ea_elev','ea_kontaktlaerer','ea_fag','ea_kardok','ea_kar_fam','ea_elevmappe','ea_vitnemaal'
-          ,'ea_kompetansebevis','ea_vigo','ea_skyss','ea_oppflytting','ea_passord_foreldre','ea_brukernavn','ea_samtykker','ea_soknader','ms_foto','ea_rapporter'],
+          ,'ea_kompetansebevis','ea_vigo','ea_skyss','ea_passord_foreldre','ms_foto','ea_samtykker','ea_soknader','ea_brukernavn','ea_oppflytting','ea_rapporter'],
     },
     {
       type: 'category',

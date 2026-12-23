@@ -15,15 +15,10 @@ igjen.
 
 ## Om oppdateringen
 
-Den nye versjonen kjører **parallelt med den eksisterende**. Selv om noen
-ting gjøres på en litt annen måte, er den underliggende arkitekturen den
-samme: dataene lagres i samme database på samme sted. Du kan derfor trygt
-veksle mellom ny og gammel versjon om hverandre — ingenting må «synkroniseres»,
-og ingenting går tapt.
-
-Menyvalgene i den nye versjonen gjøres tilgjengelige etter hvert som de er
-ferdig utviklet. Et menyvalg du ikke finner i ny versjon, gjør du inntil
-videre i den gamle.
+Den gamle versjonen av Elevadmin ble tatt ut av bruk høsten 2026, og alle
+menyvalgene ligger nå i den nye. Selv om noen ting gjøres på en litt annen
+måte, er dataene de samme: alt som var registrert i den gamle versjonen,
+finner du igjen her.
 
 ## Felles grep i den nye versjonen
 

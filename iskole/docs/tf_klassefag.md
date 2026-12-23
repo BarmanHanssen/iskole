@@ -87,7 +87,7 @@ Skal en lærer slutte eller ha permisjon, se [Når en lærer slutter](#når-en-l
 #### Uketimer
 Dette tallet er utgangspunktet for timeplanlegger. Når timeplanen legges (fra _Timeplan>Klasser_), kan timeplanlegger justere tallet på ukebasis. Blyanten foran lærerens uketimer åpner alle ukene i skoleåret, se [Endre uketimer for lærer](#endre-uketimer-for-lærer).
 
-#### Ressurs, årstimer,timeplanlagt
+#### Ressurs, årstimer, timeplanlagt
 Dersom faget har flere lærere vises summen av tildelt _Ressurs_ og _Årstimer_ for alle lærerne, og fagets timeplanlagte timer, på første linje. Verdiene for den enkelte lærer kommer bak lærerens navn. 
 
 _Ressurs_ er stillingsprosenten læreren får for faget, og den regnes med i [_Stillingsstørrelser_](/docs/tf_stillingsstorrelser). _Årstimer_ og _Timeplanlagt_ vises i klokketimer, og bare timer på skoledager telles som timeplanlagt.

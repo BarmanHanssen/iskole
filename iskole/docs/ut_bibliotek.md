@@ -3,7 +3,7 @@ id: ut_bibliotek
 title: Bibliotek
 sidebar_label: Bibliotek
 ---
-For å kunne administrere biblioteksystemt må man være  **Bibliotekar** se  _Mine sider > Tilgang>Brukergrupper_.
+For å kunne administrere biblioteksystemet må man være **Bibliotekar**, se _Mine sider > Tilgang > Brukergrupper_.
 
 Registrering av bøker kan gjøres raskt og effektivt, og det samme gjelder utlån og innleveringer. Har man en strekkodeleser vil det spare brukeren for å taste inn kodene som benyttes. Skjermbildet «Bibliotek» består av fire arkfaner:
 
@@ -29,12 +29,12 @@ oppslag mot Alma biblioteksystem hos Bibsys (https://sikt.no/tjenester/alma-bibl
 4. Oppgi antall eksemplarer av boken og trykk på knappen «Lagre».
 5. Skriv ut merkelapper og klistre dem på bøkene. Se avsnitt Utskrift av merkelapper lenger ned i teksten.
 
-Etter at data er lest fra Alma, eller man har fyllt inn informasjonen selv, gjenstår det å fylle inn antall eksamplarer man ønsker å legge inn i 
+Etter at data er lest fra Alma, eller man har fylt inn informasjonen selv, gjenstår det å fylle inn antall eksemplarer man ønsker å legge inn i 
 
 ![bilde](/img/utl_bibliotek_bokregister_legg_til_boktittel_2.png)
 
 #### Søk etter en bok
-Etterhvert som det blir mange bøker, kan det være nyttig å bruke søkefunksjonen
+Etter hvert som det blir mange bøker, kan det være nyttig å bruke søkefunksjonen
 for å finne boktittelen man er ute etter.
 1. Sett markøren i tekstfeltet over knapperaden over tabellen.
 2. Skann ISBN-nummeret eller skriv inn nummeret og trykk på entertasten.

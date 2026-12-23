@@ -1,4 +1,5 @@
 ---
+draft: true
 id: tf_gruppefag_old
 title: Gruppefag (Gammel iSkole)
 sidebar_label: Gruppefag

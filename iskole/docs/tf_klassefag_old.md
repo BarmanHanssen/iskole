@@ -1,4 +1,5 @@
 ---
+draft: true
 id: tf_klassefag_old
 title: Klassefag (Gammel iSkole)
 sidebar_label: Klassefag

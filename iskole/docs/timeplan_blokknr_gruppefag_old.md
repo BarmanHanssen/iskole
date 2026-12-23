@@ -1,4 +1,5 @@
 ---
+draft: true
 id: timeplan_blokknr_gruppefag_old
 title: Grupper (Gammel iSkole)
 sidebar_label: Grupper

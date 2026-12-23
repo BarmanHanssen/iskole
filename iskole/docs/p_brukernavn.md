@@ -4,39 +4,37 @@ title: Brukernavn
 sidebar_label: Brukernavn
 ---
 
-For å kunne få tilgang til iSkole, må den ansatte være registrert som _Ansatt_, og dagens dato må være før sluttdato på den ansatte dersom sluttdato er oppgitt.
-For å logge på, må brukeren ha et brukernavn. Hver bruker kan ha inntil tre forskjellige brukernavn, og brukeren velger selv hvilket som skal benyttes. Men brukeren har bare ett passord.
-Her er listen med de tre alternativene:
-1. Fødselsnummeret (11 siffer).
-2. Brukernavn som kan genereres herfra.
-3. epost-adressen som er lagret i iSkole.
+For å få tilgang til iSkole må den ansatte være registrert som _Ansatt_, og en eventuell sluttdato må ikke være passert.
 
-Fødselsnummer kan alltid benyttes.
-Brukernavn generert herfra må være entydig for alle som er registrert i iSkole. Dersom et foreslått brukernavn alt er i bruk, blir det avvist.
-epost-adressen kan bare benyttes dersom den bare er knyttet til en person. Dersom eksempelvis foreldre og barn (altså elev) er registrert med lik epost, kan epost-adressen ikke benyttes for innlogging.
+De ansatte logger inn med for eksempel Feide, ID-porten, lenke på e-post eller passnøkkel. Passord brukes ikke lenger.
 
+Brukernavnet er navnet den ansatte har i skolens Feide-løsning. Når en ansatt logger inn med Feide, leter iSkole først etter personen på fødselsnummeret. Gir ikke det treff, brukes brukernavnet som er registrert her. Ansatte som logger inn på andre måter, trenger ikke brukernavn.
 
-:::info Merk
-For at den enkelte kan få logget seg på første gang, må epost-adressen være registrert.  Benytt da valget _Bestill nytt passord_. 
-:::
+Skjermbildet har to arkfaner: _Ansatte uten brukernavn_ og _Alle ansatte_.
 
-### Ansatte uten brukernavn 
+## Ansatte uten brukernavn
 
-![image](https://github.com/user-attachments/assets/c3abb8da-2550-4fd0-b34f-61ebcb6bc5b2)
+![Ansatte uten brukernavn](https://github.com/user-attachments/assets/c3abb8da-2550-4fd0-b34f-61ebcb6bc5b2)
 
-De tre første bokstavene fra henholdsvis for- og etternavn foreslås. Dersom kombinasjonen ikke godkjennes er det fordi en person allerede er tildelt dette brukernavnet. Da kan en huke av for å tilføye årstall og/eller dato, alternativt endre antall bokstaver, for å finne en unik kombinasjon.
+Til venstre bestemmer du hvordan brukernavnet skal settes sammen. Til høyre står de ansatte som mangler brukernavn.
 
-_Årstall (2 siffer)_ Her benyttes de to siste sifre fra fødselsåret til den ansatte.
+1. Velg sammensetningen under _Generering av brukernavn_.
+2. Marker én eller flere ansatte i tabellen _Ansatte uten brukernavn_.
+3. Klikk _Generer brukernavn for valgte ansatte_.
 
-_Fødselsdato (2 siffer)_ Her benyttes dagen i måneden fra fødselsåret.
+Brukernavnet settes sammen i denne rekkefølgen:
 
-Brukernavn, også et som er generert, kan endres fra menyvalget _Ansatt_. Dersom den ansatte ikke har fått tildelt eget brukernavn, kan alltid fødselsnummeret eller epost benyttes ved innlogging.
+- _Prefix (valgfritt)_: inntil tre tegn som settes først.
+- _Årstall (2 siffer)_: de to siste sifrene i inneværende år.
+- _Antall bokstaver i fornavn_ og _Antall bokstaver i etternavn_: 0–7 bokstaver fra hvert navn. Forslaget er tre fra hvert.
+- _Fødselsdato (2 siffer)_: dagen i måneden fra fødselsdatoen.
 
-### Alle ansatte
+Brukernavnet får små bokstaver, og æ, ø og å byttes ut med a, o og a. Et brukernavn kan bare vise til én person ved skolen. Er brukernavnet opptatt, legger iSkole til et løpenummer bakerst.
 
-![image](https://github.com/user-attachments/assets/420becf5-9a79-41b2-800e-6d80bc9a8aac)
+Brukernavnet, også et som er generert, kan endres i feltet _Brukernavn_ fra menyvalget _Ansatt_.
 
-_Timeplannavn_ brukes på selve timeplan, og betegnes ofte som lærerens kortnavn. _Brukernavn_ kan benyttes ved innlogging. Allerede tildelte brukernavn vises her.
+## Alle ansatte
 
+![Alle ansatte](https://github.com/user-attachments/assets/420becf5-9a79-41b2-800e-6d80bc9a8aac)
 
-
+Arkfanen viser alle ansatte med _Timeplannavn_ og _Brukernavn_. _Timeplannavn_ er lærerens kortnavn, og det er dette som står på timeplanen.

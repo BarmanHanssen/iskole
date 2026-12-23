@@ -18,7 +18,7 @@ Den enkelte lærer får frem sin stillingsoversikt fra [Mine sider>Timeplan>Min 
 ## Kontaktlærer
 ![image](https://github.com/user-attachments/assets/de060319-fdfe-47e4-8def-8282b3ffa4b7)
 
-Kontaktlærere registreres fra _Elevadmin>Kontaktlærer_. Rapporten lister alle klasser hvor minst en elev i klassen har fått tildelt en kontaktlærer. Ressursen blir beregnet utfra konstantledd og eventuelt tillegg pr elev, se _Grunnlagsdata>Kontaktlærer_.
+Kontaktlærere registreres fra _Elevadmin>Kontaktlærer_. Rapporten lister alle klasser hvor minst en elev i klassen har fått tildelt en kontaktlærer. Ressursen blir beregnet ut fra konstantledd og eventuelt tillegg pr elev, se _Grunnlagsdata>Kontaktlærer_.
 
 Alternativt kan skolen legge kontaktlærerressurs direkte til den enkelte lærer inn som _Andre ressurser_. I slike tilfeller kommer ressursen ikke med her, men under _Andre ressurser_.
 

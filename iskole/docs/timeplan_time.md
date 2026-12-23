@@ -20,7 +20,7 @@ En allerede timeplanlagt time i et fag kan gis endret start- og/eller sluttid. E
 Klokkeslettene for timene som legges inn her vil følge alle fag som timeplanlegges. Dersom noen timer overlapper vil timeplanlegger varsles dersom dette vil gi kollisjon på lærers- eller elevs timeplan. Da holder det med ett tidskjema, Standard.
 
 ## For skoler som har avvikende timeoppsett
-Eksempelvis kan en skole som har både barne- og ungdomsstrinnet ha forskjellig timelengde og/eller forskjellig start-tider på noen (eller alle) timene.
+Eksempelvis kan en skole som har både barne- og ungdomstrinnet ha forskjellig timelengde og/eller forskjellig start-tider på noen (eller alle) timene.
 
 Dette løses enklest med ett tidskjema for hvert trinn. Legg barnetrinnets tider i ett tidskjema og ungdomstrinnets i et annet, og velg riktig tidskjema når du timeplanlegger klassene og gruppene på hvert trinn. Da kan begge trinnene timeplanlegges parallelt, du får bare tilbud om tidene som gjelder for trinnet, og tidene ligger klare hvis timeplanen må endres senere i skoleåret. Se [Tidskjema](#tidskjema).
 

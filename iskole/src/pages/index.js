@@ -8,7 +8,7 @@ import styles from './styles.module.css';
 const features = [
   {
     title: 'Administrativt',
-    imageUrl: 'img/undraw_docusaurus_react.svg',
+    icon: 'fa-school',
     description: (
       <ul>
         <li>Planlegging av nytt skoleår</li>
@@ -26,7 +26,7 @@ const features = [
   },
   {
     title: 'For lærere',
-    imageUrl: 'img/undraw_docusaurus_mountain.svg',
+    icon: 'fa-chalkboard-user',
     description: (
       <ul>
         <li>Fraværsføring for egne elever basert på timeplanen</li>
@@ -40,7 +40,7 @@ const features = [
   },
   {
     title: 'For elever og foreldre',
-    imageUrl: 'img/undraw_docusaurus_tree.svg',
+    icon: 'fa-people-roof',
     description: (
       <ul>
         <li>Prøveresultater</li>
@@ -54,16 +54,18 @@ const features = [
   },
 ];
 
-function Feature({imageUrl, title, description}) {
+function Feature({icon, title, description}) {
   return (
     <div className={clsx('col col--4', styles.feature)}>
-      {imageUrl && (
-        <div className="text--center">
-          <img className={styles.featureImage} src={imageUrl} alt={title} />
+      {icon && (
+        <div className={clsx('text--center', styles.featureIcon)} aria-hidden="true">
+          <i
+            className={`fa-duotone fa-light ${icon} fa-5x`}
+            style={{'--fa-primary-color': 'rgb(46, 84, 152)', '--fa-secondary-color': 'rgb(29, 154, 57)'}}></i>
         </div>
       )}
       <h3>{title}</h3>
-      <p>{description}</p>
+      {description}
     </div>
   );
 }
@@ -73,7 +75,7 @@ function Home() {
   return (
     <Layout
       title={`Dokumentasjon - ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      description="Brukerdokumentasjon for iSkole, det skoleadministrative systemet fra Barman Hanssen AS.">
       <header className={clsx('hero hero--primary', styles.heroBanner)}>
         <div className="container">
           <h1 className="hero__title">{siteConfig.title}</h1>
