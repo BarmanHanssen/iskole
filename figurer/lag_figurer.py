@@ -651,7 +651,7 @@ def fig_timeplanlegging_klasser_kopier():
          '<div class="l1">Kopier ST1A timeplan til andre uker</div>',
          '<div class="l1">Fra uke %s</div>' % ukelabel(UKE1),
          '<div class="l2">Dager som kopieres</div>',
-         '<div class="l3">Alle dager valgt = hele uka. Fjern dager for å kopiere enkeltdager.</div>',
+         '<div class="l3">Alle dager valgt = hele uken. Fjern dager for å kopiere enkeltdager.</div>',
          '<div class="dager">%s</div>' % "".join('<span>%s %s</span>' % (cb(True), dg) for dg in DAGER),
          '<div class="l2">Uker det kopieres til</div>',
          '<div class="uker"><div class="urad hode">%s<span>Uke</span></div>%s</div>' % (cb(delvis=True), rader),
@@ -890,7 +890,7 @@ def fig_timeplanlegging_grupper():
          '<span class="status">%d fag · %d planlagte timer</span>' % (len(GRUPPEFAG), antall),
          ukevelger(UKE1), '</div>',
          legende(*GR_LEGENDE),
-         '<div class="hint">%sVelg et fag eller en lærer i lista for å planlegge</div>' % ik("hand-pointer", 15, "#94a3b8"),
+         '<div class="hint">%sVelg et fag eller en lærer i listen for å planlegge</div>' % ik("hand-pointer", 15, "#94a3b8"),
          gr2_matrise(UKE1, rader)]
     return side("Grupper", GR_CSS, "".join(d), 1500)
 

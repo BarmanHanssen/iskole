@@ -64,7 +64,7 @@ søknadene — klikk igjen for å slå av. Telleren til høyre viser alltid
 ![Filtrert liste](/img/soker_filter.png 'Filtrert på status')
 
 **Søkefeltet** filtrerer mens du skriver, på navn, fødselsnummer, e-post,
-telefon og foreldre. Knappene **1. valg** og **Tilbud** avgrenser lista til
+telefon og foreldre. Knappene **1. valg** og **Tilbud** avgrenser listen til
 ett utdanningsprogram: programmet søkeren har som førstevalg, eller
 programmet i skolens tilbud.
 
@@ -136,10 +136,10 @@ Fanene øverst gir i tillegg:
 Klikk på en rad, og detaljpanelet trekkes opp fra bunnen. Alt om søkeren
 står samlet på én flate, delt i fliser: **Søker**, **Søknad**,
 **Vurdering**, **Foreldre**, **Behandling**, **Vedlegg** og
-**Spørsmål/svar**. Tallet i overskriften på flisa viser antallet (foreldre,
+**Spørsmål/svar**. Tallet i overskriften på flisen viser antallet (foreldre,
 statusendringer, vedlegg og svar).
 
-![Detaljpanelet](/img/soker_detalj.png 'Søkerlista med detaljpanelet under')
+![Detaljpanelet](/img/soker_detalj.png 'Søkerlisten med detaljpanelet under')
 
 Knappene oppe til høyre i panelet:
 
@@ -147,24 +147,24 @@ Knappene oppe til høyre i panelet:
 - **Endre status** og **Flere handlinger** — se
   [Arbeidsflyt: endre status](#arbeidsflyt-endre-status) og
   [Flere handlinger](#flere-handlinger).
-- **Vis lista til venstre** — legger søkerlista ved siden av detaljene, så
-  du kan gå fra søker til søker uten å miste oversikten. **Vis lista over**
+- **Vis listen til venstre** — legger søkerlisten ved siden av detaljene, så
+  du kan gå fra søker til søker uten å miste oversikten. **Vis listen over**
   legger den tilbake.
 - **Maksimer** — gir panelet hele flaten. **Gjenopprett** går tilbake.
 - **Lukk** — lukker panelet.
 
 Delelinjen mellom liste og panel kan dras for å endre fordelingen.
 
-![Lista til venstre](/img/soker_liste_venstre.png 'Søkerlista til venstre for detaljene')
+![Listen til venstre](/img/soker_liste_venstre.png 'Søkerlisten til venstre for detaljene')
 
 ### Søker, Søknad og Vurdering
 
 - **Søker** — portrett (bildet søkeren har lastet opp som vedlegg av typen
   «Portrettbilde»), fødselsdato og -nummer, målform, adresse, e-post, mobil
   og siste innlogging i søkerportalen. Har søkeren levert passkopi til
-  søknaden ved skolen, viser linja **Pass** passnummer, nasjonalitet og
+  søknaden ved skolen, viser linjen **Pass** passnummer, nasjonalitet og
   utløpsdato, med lenken **Vis passkopi**. Er passet gått ut, står merket
-  **Utløpt**. Venter passkopien på skolens kontroll, står det på linja, se
+  **Utløpt**. Venter passkopien på skolens kontroll, står det på linjen, se
   [Bilder til vurdering](#bilder-til-vurdering).
 - **Søknad** — programønskene i prioritert rekkefølge. Ønsket som
   tilsvarer skolens tilbud er markert med **Tilbud**-merke, og når tilbud
@@ -177,16 +177,16 @@ Delelinjen mellom liste og panel kan dras for å endre fordelingen.
   signeringen hos Posten (for eksempel «Signert», «Venter på signatur»,
   «Utløpt», «Reservert mot digital signering» eller «Avvist»).
 
-Har søkeren søsken blant søkerne eller elevene ved skolen, vises flisa
+Har søkeren søsken blant søkerne eller elevene ved skolen, vises flisen
 **Søsken** med navn, status og **Vis søknad**.
 
 ### Foreldre
 
-Flisa **Foreldre** har én linje per forelder (**forelder 1** og
+Flisen **Foreldre** har én linje per forelder (**forelder 1** og
 **forelder 2**) med navn, e-post og telefon. Et merke viser hvordan
 forelderen er knyttet til søkeren, for eksempel **ID-porten**.
 
-- **Klikk på navnet** (pila foran) for å brette ut fødselsdato, adresse, om
+- **Klikk på navnet** (pilen foran) for å brette ut fødselsdato, adresse, om
   forelderen har **e-varsel**, og knappene **Sperr**, **Opphev sperre** og
   **Slett**.
 - **Blyanten** åpner forelderen for redigering.
@@ -199,13 +199,13 @@ redigeres da på eleven.
 
 ### Behandling
 
-Flisa **Behandling** viser statushistorikken som en tidslinje, nyeste
+Flisen **Behandling** viser statushistorikken som en tidslinje, nyeste
 først: hvert steg med tidspunkt og hvem som gjorde endringen. De sju siste
 stegene vises, og **Vis alle** henter resten.
 
 Steg med pil til høyre har en melding. **Klikk på steget** for å se emne,
 mottakere, vedlegg, tekst og om e-posten ble levert til hver mottaker. Kom
-en e-post ikke fram, står det et merke på steget. Står en adresse som
+en e-post ikke frem, står det et merke på steget. Står en adresse som
 **blokkert**, kan mottakeren ikke nås på e-post (adressen har tidligere
 feilet eller blitt markert som søppelpost) — be om ny adresse eller varsle
 på annen måte.
@@ -214,14 +214,14 @@ på annen måte.
 
 ### Vedlegg
 
-Flisa **Vedlegg** lister dokumentene søkeren har lastet opp
+Flisen **Vedlegg** lister dokumentene søkeren har lastet opp
 (karakterutskrifter, vitnemål, passkopi osv.). Skolen kan **laste ned**,
 **laste opp** egne vedlegg (med dokumenttype), **slette** (med
 bekreftelse — kopier i elevmappen påvirkes ikke) og **arkivere
 enkeltvedlegg til elevmappen** når søkeren er plassert i klasse.
 
 Krever skolen vedlegg som søkeren ikke har levert, står det øverst i
-flisa: **Obligatoriske vedlegg mangler**, med navnet på vedleggene. Hvilke
+flisen: **Obligatoriske vedlegg mangler**, med navnet på vedleggene. Hvilke
 vedlegg som er obligatoriske, velger skolen under
 [Grunnlagsdata › Søkerportal › Vedleggstyper](gd_sokerportal.md#vedleggstyper).
 
@@ -240,7 +240,7 @@ ID-porten og signerer avtalen sammen med søkeren når søkeren er under 18 år.
 
 ### Merkene på forelderen
 
-På linja står et kort merke, for eksempel **ID-porten**. Når forelderen er
+På linjen står et kort merke, for eksempel **ID-porten**. Når forelderen er
 brettet ut (klikk på navnet), viser merket hvor opplysningene kommer fra:
 
 - **Grønt** (lenke-ikon) — forelderen er koblet, for eksempel «Koblet ved
@@ -304,10 +304,10 @@ adresse, og de kan velges av og på enkeltvis. Slik settes kryssene:
 - Er søkeren **under 18 år**, er **forelder 1** alltid mottaker, uansett
   e-varsel.
 - Andre foreldre er mottakere når de har krysset av for **e-varsel**.
-- En forelder **uten e-varsel** står likevel i mottakerlista, uten kryss
+- En forelder **uten e-varsel** står likevel i mottakerlisten, uten kryss
   og med merket **Har ikke krysset av for e-varsel**. Krysser du av, får
   forelderen meldingen. Da er det skolen som har valgt det.
-- En forelder som er **sperret**, står ikke i lista og får ingen meldinger.
+- En forelder som er **sperret**, står ikke i listen og får ingen meldinger.
 
 Det samme gjelder SMS, for skoler med SMS-avtale. Sender du til mange på én
 gang, velges mottakerne per rolle (søkeren, forelder 1, forelder 2), med
@@ -331,7 +331,7 @@ søker, forelder, kilde og tidspunkt. **Vis søker** åpner søkeren, og
 Portrettbilder og passkopier blir kontrollert automatisk når søkeren laster
 dem opp. Finner kontrollen noe, får søkeren beskjed og kan velge et annet
 bilde eller bruke bildet likevel. Bilder som er brukt likevel, samles under
-filterknappen **Bilder til vurdering** over søkerlista. Knappen vises bare
+filterknappen **Bilder til vurdering** over søkerlisten. Knappen vises bare
 når det finnes bilder å vurdere.
 
 ![Bilder til vurdering](/img/soker_bilder_vurdering.png 'Bilder til vurdering — fødselsdatoen i passet er ikke søkerens')
@@ -350,7 +350,7 @@ For **passkopier** gjelder i tillegg:
 - Er **fødselsdatoen i passet** en annen enn søkerens, blir passkopien
   merket. Personkortet viser da «Venter på skolens kontroll», og passet
   skrives ikke til eleven før skolen har godkjent kopien.
-- Velger du **Må byttes**, ser søkeren det på passlinja i portalen og kan
+- Velger du **Må byttes**, ser søkeren det på passlinjen i portalen og kan
   laste opp en ny passkopi.
 - Har skolen godkjent passkopien, kan ikke søkeren fjerne passet selv, bare
   bytte kopien.
@@ -495,7 +495,7 @@ melding**, som sender e-post til de valgte søkerne uten å endre status.
 
 **Avvis søkeren** kan brukes på søknader med status Under behandling,
 Søknad sendt til skolen, Søknad komplett og Venteliste. Det er nyttig når
-skolen er full og alle på ventelista skal ha avslag.
+skolen er full og alle på ventelisten skal ha avslag.
 
 Når du velger en handling, går siden i bulk-modus: listen viser bare
 **kandidatene** — søknadene som lovlig kan få handlingen — og du krysser
@@ -553,7 +553,7 @@ opp dem som ikke har søkt ennå.
 
 ### Søknader, ikke sendt
 
-Fanen viser påbegynte søknader som søkeren ikke har sendt. Lista viser
+Fanen viser påbegynte søknader som søkeren ikke har sendt. Listen viser
 søkeren, programmet, kontaktinformasjon til søkeren og foreldrene, når
 søknaden ble opprettet, når søkeren sist var innlogget, og skolens merknad.
 
@@ -574,10 +574,10 @@ Klikk på en rad for å åpne detaljpanelet, som for sendte søknader:
 
 ![Send inn for søkeren](/img/soker_send_inn.png 'Send inn for søkeren')
 
-Over lista:
+Over listen:
 
-- **Eksporter Excel** gir lista slik den står i fanen.
-- **Kopier-ikonet** på hver linje kopierer e-postadressene på linja, til
+- **Eksporter Excel** gir listen slik den står i fanen.
+- **Kopier-ikonet** på hver linje kopierer e-postadressene på linjen, til
   søkeren og foreldrene, så du kan skrive til dem fra ditt eget
   e-postprogram. En sperret forelder er ikke med.
 - **Slett søknad** sletter den valgte søknaden. Slettingen bekreftes med
@@ -586,7 +586,7 @@ Over lista:
 ### Interessenter
 
 Fanen viser personer som har meldt interesse for skolen uten å søke, og
-vises bare hvis skolen bruker interessent-funksjonen. Lista viser ønskede
+vises bare hvis skolen bruker interessent-funksjonen. Listen viser ønskede
 program, kontaktinformasjon, merknaden fra interessenten, skolens merknad,
 og om interessenten senere har registrert en søknad (grønn markering).
 
@@ -595,9 +595,9 @@ og om interessenten senere har registrert en søknad (grønn markering).
 - **Endre** — åpner **Endre interessent**, der du retter navn, e-post og
   mobil, og skriver **Skolens merknad**.
 - **Registrer som søker** — oppretter en søknad med ønskene fra
-  interessentlista, med status «Under behandling av skolen». Søkeren logger
+  interessentlisten, med status «Under behandling av skolen». Søkeren logger
   inn med ID-porten. Knappen er av når interessenten allerede har en søknad.
-- **Slett interessent** — fjerner interessenten fra lista. En søknad
+- **Slett interessent** — fjerner interessenten fra listen. En søknad
   interessenten har registrert, påvirkes ikke.
 - **Eksporter Excel** og **kopier-ikonet** virker som i Søknader, ikke
   sendt.

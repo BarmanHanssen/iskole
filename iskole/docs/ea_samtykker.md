@@ -34,7 +34,7 @@ nei eller ikke har svart, eller med alle elevene.
 ## Mangler svar {#mangler-svar}
 
 Fanen viser de aktive elevene som har minst ett ubesvart spørsmål. Du kan
-avgrense lista på klasse, på hvem som skal svare (eleven, foreldrene eller
+avgrense listen på klasse, på hvem som skal svare (eleven, foreldrene eller
 begge) og på navn.
 
 For hver elev ser du alder, hvor mange spørsmål eleven og foreldrene ikke har
@@ -49,7 +49,7 @@ ganger.
 ### Send purring {#send-purring}
 
 Kryss av for elevene du vil purre på, eller kryss av øverst for å velge alle
-i lista, og klikk _Send purring..._ Dialogen viser først hvor mange elever som
+i listen, og klikk _Send purring..._ Dialogen viser først hvor mange elever som
 purres, og hvor mange elever og foreldre som får meldingen. Den sier også fra
 hvis noen av elevene ikke kan purres fordi ingen av foreldrene får purring.
 

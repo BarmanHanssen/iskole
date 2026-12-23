@@ -99,7 +99,7 @@ Lister alle fagsamtalene elevene har hatt i det valgte faget i valgt periode.
 Denne rapporten lister alle elevene i faget, karakter for 1. halvår, 2. halvår og standpunkt. Den viser også karakterer på prøver og enkeltvurderinger.
 
 ### Karakterutskrift
-Denne rapporten er for kontaktlærer. Den gir karakterutskrift for de valgte elevene. Karakterutskriften inneholder karakterer for 1. halvår, 2. halvår, standpunkt og eksamen. Den summerer omfang, regner ut gjennomsnittskarakter, viser fravær og karakter i orden og atferd. Fraværet regnes fra det som er ført i _Fravær_ fram til i dag: dager med dagfravær (D) og timer med timefravær (F). Timer på dager med dagfravær telles ikke. Du kan velge å inkludere begrunnelse.
+Denne rapporten er for kontaktlærer. Den gir karakterutskrift for de valgte elevene. Karakterutskriften inneholder karakterer for 1. halvår, 2. halvår, standpunkt og eksamen. Den summerer omfang, regner ut gjennomsnittskarakter, viser fravær og karakter i orden og atferd. Fraværet regnes fra det som er ført i _Fravær_ frem til i dag: dager med dagfravær (D) og timer med timefravær (F). Timer på dager med dagfravær telles ikke. Du kan velge å inkludere begrunnelse.
 
 ### Eksamenskarakterer
 Rapporten lister standpunkt- og eksamenskarakterer for kontaktelevene i de fagene elevene har hatt eksamen.

@@ -1,18 +1,18 @@
 ---
 id: ark_fra_elevmappe
-title: Arkivere fra elevmappa
-sidebar_label: Arkivere fra elevmappa
+title: Arkivere fra elevmappen
+sidebar_label: Arkivere fra elevmappen
 ---
 
-Et dokument som ligger i elevmappa i Mine sider, kan arkiveres uten at du laster det opp på nytt. Arkivet tar en kopi av fila, og dokumentet blir liggende i elevmappa som før.
+Et dokument som ligger i elevmappen i Mine sider, kan arkiveres uten at du laster det opp på nytt. Arkivet tar en kopi av filen, og dokumentet blir liggende i elevmappen som før.
 
-Det som står her, gjelder skoler som har tatt arkivet i bruk. Elevmappa er beskrevet under [Elevmappe](/docs/ms_elevmappe).
+Det som står her, gjelder skoler som har tatt arkivet i bruk. Elevmappen er beskrevet under [Elevmappe](/docs/ms_elevmappe).
 
 ## Arkiver et dokument {#arkiver}
 
 1. Åpne eleven i _Mine sider > Elevmappe_ og åpne dokumentdetaljene for dokumentet.
 2. Panelet _Arkiv_ viser om dokumentet er arkivert. Står det _Ikke arkivert i elevens arkivmappe_, klikker du _Arkiver …_.
-3. Velg _Dokumenttype_. Lista viser typene du kan arkivere.
+3. Velg _Dokumenttype_. Listen viser typene du kan arkivere.
 4. Velg _Sak_. iSkole foreslår en åpen sak av riktig type hvis eleven har en, og hjelpeteksten sier hvorfor. Velg saken når dokumentet gjelder samme søknad eller vedtak, ellers _Ny sak_.
 5. For en ny sak velger du _Saken gjelder_ når dokumenttypen ikke sier det selv. Du kan gi saken en egen tittel under _Sakstittel_. Uten tittel får saken navnet som står i hjelpeteksten.
 6. Se over _Tittel_ og _Dokumentdato_.
@@ -28,14 +28,14 @@ Mangler dokumenttypen en kassasjonsfrist, kan den ikke brukes før fristen er sa
 
 ## Etter arkiveringen {#etter-arkiveringen}
 
-- Dokumentet har et arkivikon i dokumentlista. Holder du pekeren over ikonet, står det _Arkivert i skolens arkiv_.
-- Arkivkopien står uendret, også om dokumentet endres eller slettes i elevmappa.
-- Fila i elevmappa kan ikke erstattes. En ny versjon laster du opp som et nytt dokument, og arkiverer den for seg.
+- Dokumentet har et arkivikon i dokumentlisten. Holder du pekeren over ikonet, står det _Arkivert i skolens arkiv_.
+- Arkivkopien står uendret, også om dokumentet endres eller slettes i elevmappen.
+- Filen i elevmappen kan ikke erstattes. En ny versjon laster du opp som et nytt dokument, og arkiverer den for seg.
 - Feil i arkivet rettes av arkivansvarlig eller en arkivmedarbeider (se [Rette, flytte og sperre](/docs/ark_forvalte)).
 
 ## Åpne eleven i arkivet {#apne-i-arkivet}
 
-Knappen _Åpne i arkivet_ over dokumentlista åpner elevens arkivmappe i Arkiv. Den vises når du har menyvalget _Elevarkiv_ i Arkiv. Har eleven ingen arkivmappe, får du beskjed om det i arkivet. Fra arkivet kommer du tilbake med _Åpne elevmappa_.
+Knappen _Åpne i arkivet_ over dokumentlisten åpner elevens arkivmappe i Arkiv. Den vises når du har menyvalget _Elevarkiv_ i Arkiv. Har eleven ingen arkivmappe, får du beskjed om det i arkivet. Fra arkivet kommer du tilbake med _Åpne elevmappa_.
 
 ## Brev sendt fra iSkole {#brev}
 

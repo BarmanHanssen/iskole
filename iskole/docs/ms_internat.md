@@ -16,7 +16,7 @@ Fanen viser internatbeboerne som kort, med bilde av beboeren, navn, internat, ro
 
 Velg internat (eller _Alle_), skriv eventuelt navn, klasse, romnr eller mobilnummer i søkefeltet, velg dato og klikk _Søk_. Listen viser dem som bor på internatet den valgte datoen.
 
-Knappen _Eksporter kontakter_ laster ned en kontaktfil med alle beboerne på valgt internat og dato, med navn, mobilnummer, internat, rom, klasse og bilde. Åpner du fila på telefonen eller PC-en, kan beboerne legges inn i kontaktlisten.
+Knappen _Eksporter kontakter_ laster ned en kontaktfil med alle beboerne på valgt internat og dato, med navn, mobilnummer, internat, rom, klasse og bilde. Åpner du filen på telefonen eller PC-en, kan beboerne legges inn i kontaktlisten.
 
 ![Beboere på internatet](/img/ms_internat_beboere.png 'Beboere på internatet')
 

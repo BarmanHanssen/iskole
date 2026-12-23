@@ -55,13 +55,13 @@ om.
 ### Dokumenter du må levere
 
 Krever skolen bestemte dokumenter, står de under **Dokumenter du må
-levere**, med én linje for hvert dokument. Merket på linja viser om
+levere**, med én linje for hvert dokument. Merket på linjen viser om
 dokumentet **Mangler** eller er **Lastet opp**.
 
 ![Dokumenter du må levere](/img/sp_dokumenter.png 'Dokumenter du må levere')
 
-- Klikk **Last opp** på linja, eller dra filene dit. Fila lagres som
-  dokumentet på linja, så du trenger ikke velge dokumenttype.
+- Klikk **Last opp** på linjen, eller dra filene dit. Filen lagres som
+  dokumentet på linjen, så du trenger ikke velge dokumenttype.
 - Dokumentene skolen ber om i søknaden, må være lastet opp før søknaden kan
   sendes.
 - Noen dokumenter ber skolen om først når du har fått tilbud. De vises da
@@ -80,7 +80,7 @@ Krever skolen pass, har passet sin egen linje:
 
 ![Passopplysninger](/img/sp_pass_opplysninger.png 'Passopplysningene er lest fra passkopien')
 
-Linja har disse valgene:
+Linjen har disse valgene:
 
 - **Har ikke pass** – velg dette hvis søkeren ikke har pass. **Angre** tar
   valget tilbake.
@@ -91,7 +91,7 @@ Linja har disse valgene:
   søknadene dine, for eksempel hvis du lastet opp feil pass. Har skolen
   godkjent passkopien, kan du ikke fjerne passet, bare bytte kopien.
 
-Ber skolen deg bytte passkopien, står merket **Må byttes** på linja. Last
+Ber skolen deg bytte passkopien, står merket **Må byttes** på linjen. Last
 opp en ny med **Bytt passkopi**.
 
 ![Må byttes](/img/sp_pass_ma_byttes.png 'Skolen har bedt om ny passkopi')
@@ -130,7 +130,7 @@ lastes opp også etter at søknaden er sendt, men ikke slettes.
 ## Programfag
 
 Har skolen programfag å velge mellom, vises **Programfag**. Velg ett fag i
-hver blokk. Valget lagres med en gang, og blokka viser **Programfag valgt for
+hver blokk. Valget lagres med en gang, og blokken viser **Programfag valgt for
 blokk 1** når det er lagret. Velg **Ikke valgt** for å fjerne valget.
 
 ## Opplysninger

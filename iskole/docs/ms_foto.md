@@ -11,15 +11,15 @@ Inntak av bilder fra fotograf gjøres i to trinn, i fanene _Eksport_ og _Import_
 ## Eksport {#eksport}
 _Eksport_ av en datafil til fotografen slik at denne kan gi bildene riktig navn (ansattnummer eller elevnummer). 
 
-- **Ansatte** (_Personal > Foto_): Klikk _Last ned ansattliste_. Du får tekstfila _Ansattliste for fotograf.txt_ med ansattnummer, fødselsdato, etternavn og fornavn for hver ansatt.
-- **Elever** (_Elevadmin > Foto_): Velg klasser (alle er valgt på forhånd), og huk eventuelt av for _Kun elever uten bilde_. Velg så hvilke kolonner fila skal ha. _Standard_ gir klasse, elevnummer, navn og om eleven har bilde fra før, som er det fotografen trenger. Ber fotografen om mer, for eksempel telefon og e-post til foresatte, huker du av for det. Valget huskes til neste gang. Klikk _Last ned elevliste_ for å få fila _Elevliste for fotograf.csv_.
+- **Ansatte** (_Personal > Foto_): Klikk _Last ned ansattliste_. Du får tekstfilen _Ansattliste for fotograf.txt_ med ansattnummer, fødselsdato, etternavn og fornavn for hver ansatt.
+- **Elever** (_Elevadmin > Foto_): Velg klasser (alle er valgt på forhånd), og huk eventuelt av for _Kun elever uten bilde_. Velg så hvilke kolonner filen skal ha. _Standard_ gir klasse, elevnummer, navn og om eleven har bilde fra før, som er det fotografen trenger. Ber fotografen om mer, for eksempel telefon og e-post til foresatte, huker du av for det. Valget huskes til neste gang. Klikk _Last ned elevliste_ for å få filen _Elevliste for fotograf.csv_.
 
 ![Eksport til fotograf](/img/ms_foto_eksport.png 'Elevlister til fotograf')
 
 ## Import {#import}
-Fotografen må gi Peder Aas sitt bilde navnet 20022134 osv. Filnavnet (uten .jpg eller .png) skal altså være ansattnummeret eller elevnummeret, slik det står i fila fra eksporten. Dersom man har mange bilder som under ett skal legges inn, er dette en grei fremgangsmåte. Når bildefilen er klar, kan alle bildene importeres samlet. 
+Fotografen må gi Peder Aas sitt bilde navnet 20022134 osv. Filnavnet (uten .jpg eller .png) skal altså være ansattnummeret eller elevnummeret, slik det står i filen fra eksporten. Dersom man har mange bilder som under ett skal legges inn, er dette en grei fremgangsmåte. Når bildefilen er klar, kan alle bildene importeres samlet. 
 
-Gå til fanen _Import_, og velg eller slipp fila i feltet _Velg fil_. Ett enkelt bilde (JPG eller PNG) lastes opp med _Last opp bilde_. Flere bilder pakkes i én zip-fil og lastes opp med _Last opp fil_. Bruker du WinZip, må bildene pakkes til .zip, ikke .zipx.
+Gå til fanen _Import_, og velg eller slipp filen i feltet _Velg fil_. Ett enkelt bilde (JPG eller PNG) lastes opp med _Last opp bilde_. Flere bilder pakkes i én zip-fil og lastes opp med _Last opp fil_. Bruker du WinZip, må bildene pakkes til .zip, ikke .zipx.
 
 Når opplastingen er ferdig, vises en logg over filene. Bilder merket grønt er lagret. Bilder merket rødt ble ikke lagret, som oftest fordi filnavnet ikke stemmer med et ansatt- eller elevnummer. Rett navnene, pakk disse bildene i en ny zip-fil og last opp på nytt. De grønne trenger du ikke ta med.
 

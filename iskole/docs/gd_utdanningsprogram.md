@@ -7,10 +7,10 @@ sidebar_label: Utdanning
 ## Skolens struktur
 Under utdanning legges strukturen for hvilke utdanningsprogram og trinn skolen gir undervisning. Deretter kan man fra menyvalget _Klasser_ opprette en eller flere klasser for hvert program og trinn og videre spesifisere hvilke klassefag den enkelte klasse skal ha. Strukturen gjelder skoleåret som er valgt øverst på siden.
 
-Tabellen viser hvert utdanningsprogram med _Kode_, _Klassetrinn_, _Internnavn_ og _Utdanningsprogram_. Ikonene i kolonnen _Valg_ brukes til å endre (blyanten) og slette (søppelbøtta).
+Tabellen viser hvert utdanningsprogram med _Kode_, _Klassetrinn_, _Internnavn_ og _Utdanningsprogram_. Ikonene i kolonnen _Valg_ brukes til å endre (blyanten) og slette (søppelbøtten).
 
 ## Legg til utdanningsprogram {#legg-til-utdanningsprogram}
-Klikker man på _Legg til program_, kommer en ny rad øverst i tabellen der du fyller inn programmet. Lagre med diskett-ikonet i kolonnen _Valg_, eller angre med pila ved siden av.
+Klikker man på _Legg til program_, kommer en ny rad øverst i tabellen der du fyller inn programmet. Lagre med diskett-ikonet i kolonnen _Valg_, eller angre med pilen ved siden av.
 
 ![Tabellen etter Legg til program: den nye raden øverst med fe](/img/gd_utdanningsprogram_legg_til.png 'Tabellen etter Legg til program: den nye raden øverst med fe')
 
@@ -27,7 +27,7 @@ Fra menyvalget _Klasser_ opprettes klassene og tildeles sine spesifikke fag. Da 
 :::
 
 ## Endre og fjerne klassetrinn {#endre-og-fjerne-klassetrinn}
-Klikk blyanten i kolonnen _Valg_ for å endre et program. Du kan endre klassetrinnene, internnavnet og utdanningsprogrammet, men ikke koden. Lagre med diskett-ikonet, eller angre med pila.
+Klikk blyanten i kolonnen _Valg_ for å endre et program. Du kan endre klassetrinnene, internnavnet og utdanningsprogrammet, men ikke koden. Lagre med diskett-ikonet, eller angre med pilen.
 
 Fjerner du avkrysningen for et klassetrinn som er lagret, får du en advarsel før noe lagres: alle klassene, klassefagene og gruppefagene på trinnet forsvinner. Skriv koden til utdanningsprogrammet i feltet (med store bokstaver) og trykk _Ja_ for å fortsette. Slettingen kan ikke avbrytes når den er startet.
 
@@ -40,7 +40,7 @@ Du får da en melding om dette, og trinnet blir stående.
 
 ## Slette
 Det er kun data knyttet til valgte skoleår som slettes.
-Man kan endre eller slette innholdet i tabellen ved å velge ikonene under kolonnen _Valg_. For å slette en registrering må _Kode_ oppgis på nytt for å bekrefte at man virkelig ønsker å slette utdanningsprogrammet. Klikk søppelbøtta, skriv koden (med store bokstaver) i feltet og trykk _Ja_.
+Man kan endre eller slette innholdet i tabellen ved å velge ikonene under kolonnen _Valg_. For å slette en registrering må _Kode_ oppgis på nytt for å bekrefte at man virkelig ønsker å slette utdanningsprogrammet. Klikk søppelbøtten, skriv koden (med store bokstaver) i feltet og trykk _Ja_.
 
 :::danger Viktig
 Å slette en utdanning som alt er etablert har store konsekvenser, derfor vises dette skjermbildet:

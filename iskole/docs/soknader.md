@@ -78,8 +78,8 @@ For særskilt tilrettelagt eksamen velger skolen mellom tre måter å spørre p�
 | Valget | Passer når | For saksbehandleren |
 |---|---|---|
 | Søkeren krysser av fra skolens liste | skolen vil at søkeren skal velge selv | Vedtaket får forslag til linjer ut fra kryssene. |
-| Lista vises som opplysning | søkeren skal vite hva som finnes, men skolen vurderer hva som passer | Saksbehandleren legger inn linjene. |
-| Lista vises ikke | skolen vil at søkeren bare beskriver behovet | Saksbehandleren legger inn linjene. |
+| Listen vises som opplysning | søkeren skal vite hva som finnes, men skolen vurderer hva som passer | Saksbehandleren legger inn linjene. |
+| Listen vises ikke | skolen vil at søkeren bare beskriver behovet | Saksbehandleren legger inn linjene. |
 
 ### Bekreftelse fra en foresatt {#bekreftelse}
 
@@ -103,7 +103,7 @@ Søknader som venter på en foresatt, finner skolen under statusen _Venter på f
 
 ## Skolen behandler søknaden {#skolen-behandler}
 
-Nye søknader står med statusen _Ny_ under _Elevadmin > Søknader_. Saksbehandlerne får ikke varsel om nye søknader, så avtal hvem som følger med på lista.
+Nye søknader står med statusen _Ny_ under _Elevadmin > Søknader_. Saksbehandlerne får ikke varsel om nye søknader, så avtal hvem som følger med på listen.
 
 1. **Ta søknaden.** Åpne den og klikk _Ta til behandling_. Søkeren ser at den er under behandling.
 2. **Vurder om dere har det dere trenger.** Mangler noe, klikker du _Send tilbake til søkeren …_, skriver hva dere trenger, og setter en svarfrist om du vil.
@@ -132,7 +132,7 @@ Dette skjer av seg selv:
 - **iSkole fører vedtaket**: innvilget fritak føres i karakterføringen, og innvilget tilrettelegging på elevens eksamensoppmeldinger (se [Det iSkole fører for deg](/docs/ea_soknader#registrering)).
 - **Arkivet** får søknaden, vedleggene og vedtaket, når skolen bruker iSkole Arkiv.
 
-Klagefristen er tre uker, og begynner når varselet er kommet fram til alle som skal ha det. Følg derfor med på statusen _Varsel ikke fram_ i lista. Der retter dere adressen og sender varselet på nytt, eller registrerer at mottakeren har fått vedtaket på annen måte (se [Når varselet ikke kommer fram](/docs/ea_soknader#varsel-ikke-fram)).
+Klagefristen er tre uker, og begynner når varselet er kommet frem til alle som skal ha det. Følg derfor med på statusen _Varsel ikke frem_ i listen. Der retter dere adressen og sender varselet på nytt, eller registrerer at mottakeren har fått vedtaket på annen måte (se [Når varselet ikke kommer frem](/docs/ea_soknader#varsel-ikke-fram)).
 
 En klage sender søkeren til skolen. Den registreres ikke i iSkole.
 
@@ -143,6 +143,6 @@ En klage sender søkeren til skolen. Den registreres ikke i iSkole.
 | Eleven finner ikke søknaden | Se at søknadstypen er _I bruk_. Elever på 1.–9. trinn har ikke menyvalget, så der må en foresatt søke. |
 | Eleven får ikke startet søknaden | Grunnen står på kortet. Den kommer fra alderen, perioden og hvem som kan søke, under _Om søknadstypen_. |
 | Skolen har ikke fått en søknad eleven sier er sendt | Se under _Venter på foresatt_. En foresatt må bekrefte den først. |
-| Søkeren får ikke lagt ved fila | Den er større enn _Største vedlegg_ under _Innstillinger_, eller fila er tom eller ødelagt. |
+| Søkeren får ikke lagt ved filen | Den er større enn _Største vedlegg_ under _Innstillinger_, eller filen er tom eller ødelagt. |
 | Vedtaket kan ikke fattes | Dialogen viser hva som mangler, for eksempel begrunnelse eller et felt i malen. |
 | Vedtaket er fattet med feil | Vedtaket kan ikke endres. Ta kontakt med iSkole brukerstøtte. |

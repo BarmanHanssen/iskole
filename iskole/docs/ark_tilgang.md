@@ -61,10 +61,10 @@ Saksansvarlig, arkivmedarbeideren i arkivdelen, arkivansvarlig og rektor kan gi 
 3. Klikk _Gi tilgang_ og velg den eller de ansatte i tabellen. Skriv i søkefeltet for å filtrere. Du kan velge flere.
 4. Velg hva _Tilgangen gjelder_: _Hele saken, også dokumenter som kommer til senere_, eller _Bare dokumentene jeg velger_.
 5. Skriv hvorfor tilgangen gis.
-6. Sett _Gjelder til og med_. Datoen kan være høyst tolv måneder fram i tid.
+6. Sett _Gjelder til og med_. Datoen kan være høyst tolv måneder frem i tid.
 7. Klikk _Gi tilgang_ nederst i skjemaet. Har du valgt flere, står antallet på knappen.
 
-Den som har fått tilgang, finner saken i Arkiv, under _Elevarkiv_ eller _Sak og øvrige_. Lista viser bare elevene og sakene tilgangen gjelder. Har personen fått ett dokument, vises saken med offentlig tittel og bare de delte dokumentene. Vedleggene følger dokumentet.
+Den som har fått tilgang, finner saken i Arkiv, under _Elevarkiv_ eller _Sak og øvrige_. Listen viser bare elevene og sakene tilgangen gjelder. Har personen fått ett dokument, vises saken med offentlig tittel og bare de delte dokumentene. Vedleggene følger dokumentet.
 
 - **Forny** forlenger en tilgang som snart går ut.
 - **Trekk** avslutter tilgangen med en gang.
@@ -78,6 +78,6 @@ I Skolens saker kan en sak også deles med alle ansatte (se [Del saken med alle 
 
 ## Skjermet innhold {#skjermet}
 
-Dokumenttypen avgjør om et dokument er skjermet. Sakene i elevarkivet er skjermet. Den som bare har lesetilgang, ser da den offentlige tittelen, og fila kan ikke åpnes.
+Dokumenttypen avgjør om et dokument er skjermet. Sakene i elevarkivet er skjermet. Den som bare har lesetilgang, ser da den offentlige tittelen, og filen kan ikke åpnes.
 
 En sak i Skolens saker som ikke er skjermet, kan skjermes med _Skjerm saken_ (se [Skjerm saken](/docs/ark_forvalte#skjerm-saken)).

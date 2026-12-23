@@ -18,11 +18,11 @@ Denne siden beskriver skjermbildene. Emnet [Søknader fra elever og foresatte](/
 
 Rektor, rektors stedfortreder og ansatte i brukergruppen _Kontor - elevadministrasjon_ har full tilgang automatisk. Elevinspektør har lesetilgang, og ser søknadene uten å kunne behandle dem. Andre ansatte får menyvalget av rektor under _Ekstra menyvalg_: _Elevadmin > Søknader - lese_ eller _- full_ (se [Brukere](/docs/ms_tilgang#brukere)).
 
-## Lista over søknader {#lista}
+## Listen over søknader {#lista}
 
 ![Søknadene som er under arbeid](/img/ea_soknader_behandling.png 'Søknader')
 
-Lista viser først _Aktive_, det vil si søknader som ikke er avgjort. Velg _Skoleår_ og _Søknadstype_, søk på navn eller klasse, eller klikk en status:
+Listen viser først _Aktive_, det vil si søknader som ikke er avgjort. Velg _Skoleår_ og _Søknadstype_, søk på navn eller klasse, eller klikk en status:
 
 | Status | Søknader som |
 |---|---|
@@ -30,18 +30,18 @@ Lista viser først _Aktive_, det vil si søknader som ikke er avgjort. Velg _Sko
 | Under behandling | en saksbehandler har tatt. Merket _Utkast_ betyr at det er laget et utkast til vedtak. |
 | Venter på søkeren | er sendt tilbake til søkeren. |
 | Venter på foresatt | eleven har sendt, men som en foresatt må bekrefte. Skolen ser ikke innholdet ennå. |
-| Varsel ikke fram | har et vedtak som ikke alle har fått varsel om. Klagefristen har ikke begynt. |
+| Varsel ikke frem | har et vedtak som ikke alle har fått varsel om. Klagefristen har ikke begynt. |
 | Vedtak ikke åpnet | har et vedtak søkeren ikke har lastet ned. |
 | Vedtatt | er avgjort. |
 | Trukket | søkeren har trukket. |
 
-Klikk mappa på raden for å åpne søknaden.
+Klikk mappen på raden for å åpne søknaden.
 
 ## Åpne og ta en søknad {#ta-til-behandling}
 
 ![En ny søknad](/img/ea_soknader_behandling_ny.png 'En ny søknad')
 
-Linja øverst viser hvor søknaden står. Under den står det som må gjøres nå, med knappene du trenger. Til høyre ser du hva som har skjedd, tidligere versjoner av søknaden, og om den er arkivert.
+Linjen øverst viser hvor søknaden står. Under den står det som må gjøres nå, med knappene du trenger. Til høyre ser du hva som har skjedd, tidligere versjoner av søknaden, og om den er arkivert.
 
 Klikk _Ta til behandling_. Du blir saksbehandler, og søkeren ser at søknaden er under behandling. Har en annen tatt søknaden, kan du ta over. Søkeren ser ikke at saksbehandleren er byttet.
 
@@ -85,7 +85,7 @@ Klikk _Fatt og kunngjør vedtak …_. Dialogen viser alt som skjer når vedtaket
 
 ![Dialogen Fatt og kunngjør vedtaket](/img/ea_soknader_vedtak_fatt.png 'Fatt og kunngjør vedtaket')
 
-- **Vedtaket**: Dokumentet lages fra malen. Har skolen skrevet vedtaket selv, velger du _Last opp eget vedtaksdokument (PDF)_. Fila kan være på høyst 15 MB.
+- **Vedtaket**: Dokumentet lages fra malen. Har skolen skrevet vedtaket selv, velger du _Last opp eget vedtaksdokument (PDF)_. Filen kan være på høyst 15 MB.
 - **Registrering på eleven** eller **Eksamen**: Det iSkole fører når vedtaket fattes (se [under](#registrering)).
 - **Varsel**: Hvem som får varsel, og hvordan. Mangler en adresse, bør du legge den inn i _Elev_ før du fatter vedtaket.
 
@@ -114,11 +114,11 @@ Når vedtaket er fattet, får disse varsel:
 - eleven
 - foresatte som kan logge inn i iSkole, når eleven er under 18 år
 
-Varselet sendes på e-post og i appen. Kommer ikke e-posten fram, sendes SMS. Varselet sier at det er kommet et vedtak, og hvordan det kan leses. Har ingen lastet ned vedtaket etter én uke, sendes et nytt varsel.
+Varselet sendes på e-post og i appen. Kommer ikke e-posten frem, sendes SMS. Varselet sier at det er kommet et vedtak, og hvordan det kan leses. Har ingen lastet ned vedtaket etter én uke, sendes et nytt varsel.
 
-Klagefristen begynner når varselet er kommet fram til alle. Da viser søknaden datoen fristen går ut, både for skolen og for søkeren.
+Klagefristen begynner når varselet er kommet frem til alle. Da viser søknaden datoen fristen går ut, både for skolen og for søkeren.
 
-### Når varselet ikke kommer fram {#varsel-ikke-fram}
+### Når varselet ikke kommer frem {#varsel-ikke-fram}
 
 ![Varselet har ikke nådd en av de foresatte](/img/ea_soknader_vedtatt.png 'Vedtatt, men ikke alle er varslet')
 
@@ -127,7 +127,7 @@ Under _Varsel_ ser du hvem som ikke er nådd, hvorfor, og hva som må rettes.
 ![Varselet til hver mottaker](/img/ea_soknader_varsel.png 'Varselet til hver mottaker')
 
 - **Rett adressen og send på nytt**: Rett e-posten eller mobilnummeret i _Elev_, og klikk _Send varselet på nytt …_. De som har fått varselet, får det ikke en gang til.
-- **Underrettet på annen måte**: Har mottakeren fått vedtaket i posten eller på skolen, registrerer du måten og datoen det kom fram. For brev i posten er det dagen brevet kom fram, ikke dagen det ble sendt. Registreringen kan ikke endres etterpå.
+- **Underrettet på annen måte**: Har mottakeren fått vedtaket i posten eller på skolen, registrerer du måten og datoen det kom frem. For brev i posten er det dagen brevet kom frem, ikke dagen det ble sendt. Registreringen kan ikke endres etterpå.
 
 ## Arkiv {#arkiv}
 

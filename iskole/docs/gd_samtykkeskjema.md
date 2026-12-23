@@ -25,7 +25,7 @@ Første kolonne viser piler opp og ned som kan benyttes for å endre spørsmåls
 
 _Legg til_ gir en ny linje øverst i tabellen. Skriv samtykketeksten (inntil 1000 tegn) og aldersgrensen (12–18 år, standard 18), og klikk _Lagre_, eller _Angre_ for å avbryte. Mens en linje redigeres, er de andre knappene sperret.
 
-Søppelbøtta sletter spørsmålet etter at du har bekreftet det. Alle svarene på spørsmålet slettes samtidig. _Sist endret_ viser når teksten eller aldersgrensen sist ble endret.
+Søppelbøtten sletter spørsmålet etter at du har bekreftet det. Alle svarene på spørsmålet slettes samtidig. _Sist endret_ viser når teksten eller aldersgrensen sist ble endret.
 
 Når eleven er innlogget på iSkole vil et eget menyvalg (_Samtykke_) vise hva som er mulig å gi samtykke til.
 Dersom eleven er under angitt aldersgrense er det foreldre/foresatte som får forespørselen. Foreldrene svarer under menyvalget _Samtykke_ i foreldreportalen. Både elever og foreldre kan skrive en merknad til skolen på svaret sitt (se [Samtykke](/docs/elev#samtykke) i veiledningen for elever).

@@ -13,7 +13,7 @@ Faglærer får opp alle sine fag hvor karakter skal inngå, altså fag med fagko
 
 For hvert fag fås en tabell med elevene i faget, hvilken fagkode eleven har i dette faget, prosent udokumentert fravær, eventuelle egenvurderinger og vurderinger. Hvis det er elever med avvikende fagkode hvor noen skal ha karakter for 2. halvår og noen standpunkt, vil karakteren bokføres bare der den hører hjemme. Fraværsprosenten er elevenes totale fravær unntatt §6-8 b-i for aktuell fagkode beregnet mot fagets omfang (årstimetallet). Elever med mer enn 10 % fravær er markert med farge. For dem må du kontrollere at alt fravær over 10 % er dokumentert.
 
-Til høyre i tabellen er det én kolonne per prøve i faget med elevens resultat, og kolonnen _Enkeltvurdering_ med enkeltvurderingene (dato og resultat). Hold pekeren over et resultat for å se hva prøven gjaldt, eller klikk _Vis prøvetekst_ for å få beskrivelsen med i kolonneoverskriftene. Lista _Oversikt prøver_ nederst viser alle prøvene i faget.
+Til høyre i tabellen er det én kolonne per prøve i faget med elevens resultat, og kolonnen _Enkeltvurdering_ med enkeltvurderingene (dato og resultat). Hold pekeren over et resultat for å se hva prøven gjaldt, eller klikk _Vis prøvetekst_ for å få beskrivelsen med i kolonneoverskriftene. Listen _Oversikt prøver_ nederst viser alle prøvene i faget.
 
 ## Føre karakterer {#føre-karakterer}
 Skriv karakteren i kolonnen _1.h.å_ (1. halvår), _2.h.å_ (2. halvår) eller _Stp_ (standpunkt), og klikk _Lagre_. Du kan bruke piltastene for å flytte deg mellom feltene. iSkole avgjør selv om eleven skal ha karakter for 2. halvår eller standpunkt i faget, så feltet vises bare i riktig kolonne.

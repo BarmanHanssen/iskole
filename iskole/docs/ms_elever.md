@@ -16,7 +16,7 @@ Listen viser klasse, navn, mobil, fødselsdato og når eleven og foreldrene sist
 ### Vikar/assistent for mine kontaktelever
 Kontaktlærer kan her legge til vikarer eller assistenter for en spesifisert periode. Disse vil få de samme rettighetene som kontaktlæreren har.
 
-Klikk _Legg til..._, velg periode (_Fra_ og _Til_) og vikar/assistent, og klikk _Lagre_. I perioden finner vikaren elevene under _Kontaktelever_, og får tilgang til dem blant annet i _Elevsamtaler_, _Elevmappe_ og _Permisjon_. Klikk søppelbøtta under _Slett_ for å fjerne en vikar.
+Klikk _Legg til..._, velg periode (_Fra_ og _Til_) og vikar/assistent, og klikk _Lagre_. I perioden finner vikaren elevene under _Kontaktelever_, og får tilgang til dem blant annet i _Elevsamtaler_, _Elevmappe_ og _Permisjon_. Klikk søppelbøtten under _Slett_ for å fjerne en vikar.
 
 ## Søk etter elev
 Faglærere og kontaktlærere vil få frem sine elever, mens administrasjonen, rådgivere osv. vil få frem alle elever ved skolen.
@@ -38,7 +38,7 @@ For hver elev vises gjeldende bilde og det nye bildet. Klikk _Godkjenn_ eller _A
 
 ## Detaljer om eleven {#detaljer-om-eleven}
 
-Når du klikker på en elev, åpnes en visning med flere faner. Øverst kan du bytte til en annen elev i samme liste med nedtrekkslisten _Elev_. Pila til venstre tar deg tilbake til listen.
+Når du klikker på en elev, åpnes en visning med flere faner. Øverst kan du bytte til en annen elev i samme liste med nedtrekkslisten _Elev_. Pilen til venstre tar deg tilbake til listen.
 
 ![Detaljer om eleven](/img/ms_elever_valgt_elev.png 'Detaljer om eleven')
 

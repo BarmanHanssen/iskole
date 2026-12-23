@@ -20,7 +20,7 @@ Dine timer vises med fag og romnr. Dersom du har fått reservert ekstra rom til 
 ![Min timeplan](/img/ms_timeplan_min.png 'Min timeplan med detaljvindu for en time')
 
 ### iCal-synkronisering
-Du kan abonnere på din egen timeplan i en kalenderapp ved hjelp av en iCal-lenke. For å hente lenken, klikk på knappen _iCal synkronisering_ (skyen med pil ned) på _Min timeplan_, og deretter _Kopier lenke_. Lenken gjelder skolen du er logget inn på; jobber du ved flere skoler, henter du én lenke per skole. Kalenderen viser timene dine 30 dager bakover og ett år fram, inkludert vikartimer (merket «Vikar:»), og oppdateres av kalenderappen din med jevne mellomrom.
+Du kan abonnere på din egen timeplan i en kalenderapp ved hjelp av en iCal-lenke. For å hente lenken, klikk på knappen _iCal synkronisering_ (skyen med pil ned) på _Min timeplan_, og deretter _Kopier lenke_. Lenken gjelder skolen du er logget inn på; jobber du ved flere skoler, henter du én lenke per skole. Kalenderen viser timene dine 30 dager bakover og ett år frem, inkludert vikartimer (merket «Vikar:»), og oppdateres av kalenderappen din med jevne mellomrom.
 
 Fremgangsmåten i kalenderappen er den samme som for elever, se [iCal-synkronisering for elever](/docs/elev#ical-synkronisering).
 
@@ -52,7 +52,7 @@ Begrens utvalget ved å skrive navn eller klasse i _Velg elev_. Eventuelt fravæ
 Dersom faglærer har lagt inn ukeplan for valgt uke, vil planen i faget vises her. 
 
 ### Faglærere
-Her vises alle klasse- og gruppefag eleven følger, med faglærer og eventuelle tolærere, for uka du velger.
+Her vises alle klasse- og gruppefag eleven følger, med faglærer og eventuelle tolærere, for uken du velger.
 
 ## Klassetimeplan
 Nedtrekkslisten inneholder skoleårets klasser. Timeplanlagte gruppefag med minst en elev fra valgte klasse kommer også med på utskriften. Klassefag kommer på blå bakgrunn og gruppefag med elever fra klassen vises på grønn bakgrunn. Planlagte prøver vises øverst i dagen (_hele dagen_).

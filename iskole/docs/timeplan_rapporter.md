@@ -6,15 +6,21 @@ sidebar_label: Rapporter
  
 Rapportene som kan tas ut henter data hovedsakelig fra det som er lagt inn via menyvalgene fra _Timeplan_, samt det som er registrert som elevenes valg av gruppefag.
 
-De fleste rapportene kan tas ut både i pdf-format og som regneark. _Blokktimer klasse_ og _Matrise gruppefag_ finnes bare som pdf, og _Elevkollisjoner_ bare som regneark. Regneark er beste valg dersom man ønsker å kunne redigere resultat, eksempelvis sortere innholdet på egen hånd.
+De fleste rapportene kan tas ut både som PDF og som regneark. _Blokktimer klasse_ og _Matrise gruppefag_ finnes bare som PDF, og _Elevkollisjoner_ bare som regneark. Regneark er det beste valget hvis du vil bearbeide resultatet, for eksempel sortere innholdet selv.
 
-Rapportene gjelder skoleåret som er valgt i nedtrekkslisten øverst i skjermbildet. Hver rapport har sin egen fane. Gjør utvalget i fanen, og klikk _Vis rapport_ med pdf- eller regnearkikonet. Rapporten åpnes i en ny fane i nettleseren.
+Rapportene gjelder skoleåret som er valgt i nedtrekkslisten øverst i skjermbildet. Hver rapport har sin egen fane. Gjør utvalget i fanen, og klikk _Vis rapport_ med PDF- eller regnearkikonet. Rapporten åpnes i en ny fane i nettleseren.
 
 ## Blokktimer klasse
-<img width="925" height="303" alt="image" src="https://github.com/user-attachments/assets/7d82617e-95ec-47c1-a3bd-0baa30537b9c" />
+![Fanen Blokktimer klasse](/img/tp_rapporter_blokktimer.png 'Fanen Blokktimer klasse med valg av uke')
 
-Rapporten viser dager og timer hvor noen av klassens elever har undervisning i gruppefag. Velg uke i nedtrekkslisten _Uke_ før du klikker _Vis rapport_. Rapporten gjelder den valgte uken. Datagrunnlaget er hentet fra hva som er lagret som elevens gruppefag (se _Elevadmin.>Fag_) og hva som er timeplanlagt av gruppefag (se _Timeplan>Grupper_). Tallene i parentes viser hvor mange av klassens elever som deltar i hver av timene, eventuelt elever fra andre klasser er ikke medregnet. Rapporten viser ikke om det er et eller flere gruppefag som inngår. Eksempel: Elevene i klassen er delt i matematikk (praktisk/teoretisk). Dersom gruppene undervises parallelt i en time, vil tallet vise summen av elevene, uten henvisning til at det er to gruppers elever som inngår.
-Men på klassens timeplan (se _Mine sider>Timeplan>Klassetimeplan_) vil det fremgå hvilke grupper som inngår i hver av timene.
+Rapporten viser dager og timer hvor noen av klassens elever har undervisning i gruppefag. Velg uke i nedtrekkslisten _Uke_ og klikk _Vis rapport_. Rapporten gjelder den valgte uken.
+
+![Rapporten Blokktimer for klasser](/img/tp_rapporter_blokktimer_rapport.png 'Rapporten Blokktimer for klasser, med en linje per dag for hver klasse')
+
+Rapporten har en linje per dag for hver klasse. Tallet i parentes viser hvor mange av klassens elever som har gruppefag i timen. Elever fra andre klasser er ikke regnet med. Datagrunnlaget er elevenes gruppefag (se _Elevadmin > Fag_) og gruppefagene som er timeplanlagt (se _Timeplan > Grupper_).
+
+Rapporten viser ikke om det er ett eller flere gruppefag som inngår. Eksempel: Elevene i klassen er delt i matematikk (praktisk/teoretisk). Undervises gruppene parallelt i en time, viser tallet summen av elevene, uten at det går frem at det er to grupper.
+Klassens timeplan (se _Mine sider > Timeplan > Klassetimeplan_) viser hvilke grupper som inngår i hver av timene.
 
 ## Matrise gruppefag {#matrise-gruppefag}
 Vi kan her få oversikt over alle gruppefag med elever som har valgt faget. Og hvilke andre gruppefag hver av disse elevene også har valgt. 
@@ -23,7 +29,7 @@ Slik gjør du det:
 
 1. Velg ett eller flere klassetrinn i _Velg klassetrinn_. Klassetrinnet er utdanningsprogram og trinn, for eksempel _ST1_. _Velg alle_ tar med alle klassetrinnene, _Fjern alle_ tømmer utvalget.
 1. Klikk _Forhåndsvisning_. Matrisen vises i skjermbildet.
-1. Klikk _Vis rapport_ for å få matrisen som pdf (_Konfliktmatrise for gruppefag_). Pdf-filen lastes ned.
+1. Klikk _Vis rapport_ for å få matrisen som PDF (_Konfliktmatrise for gruppefag_). PDF-filen lastes ned.
 
 ![Matrise gruppefag](/img/tp_rapporter_matrise.png 'Matrise gruppefag med elevene i ST2: SP2 1')
 
@@ -45,45 +51,50 @@ For de to første må du velge ett eller flere utdanningsprogram i _Velg utdanni
 
 ![Sum undervisning](/img/tp_rapporter_sum_undervisning.png 'Fanen Sum undervisning')
 
-Rapporten for fag summerer timer som er timeplanlagt fra _Grupper_ og _Klasser_ under menyvalget _Timeplan_. Timene telles opp uavhengig av om faget er registrert med eller uten elever eller lærer. 
+Rapporten for fag summerer timene som er timeplanlagt fra _Grupper_ og _Klasser_ under menyvalget _Timeplan_. Timene telles opp uavhengig av om faget har elever eller lærer. Fag uten timeplanlagte timer i tidsrommet kommer ikke med.
 
-![bilde](https://github.com/BarmanHanssen/iskole/assets/80097133/ca2d7b33-21d1-4d72-a794-f4dbd0befcf3)
+![Rapporten for fag](/img/tp_rapporter_sum_fag.png 'Rapporten for fag i Sum undervisning')
 
-Se skjermbildet ovenfor. Her står gruppen ST1:FR1 1 uten elever og uten timeplan. Gruppen er tydeligvis ikke igangsatt, og burde kanskje vært fjernet fra Grunnlagsdata>Grupper?
+I eksempelet står gruppen _ST1: TY1 2_ med 0 elever, men med timer på timeplanen. Det kan tyde på at elevene ikke er lagt inn i gruppen, eller at gruppen ikke er satt i gang og bør fjernes.
 
-**_Omfanget_** er gitt via fagkoden. Fag med fagkode 999999 skal ikke være med på kompetansebevis eller vitnemål og har omfang=0.
-**_Timer_** er sum timeplanlagte klokketimer.
-**_Avlyst/Fradrag_** er korrigeringer faglærer gjør i løpet av skoleåret. 
-**_Sum_** består da av _Timer_ minus (_Avlyst_ + _Fradrag_).
-**_Avvik_** er _Sum_ minus _Omfang_.
+Alle timetallene er i klokketimer.
 
-Dersom noen fag er delt (altså har komponenter), vises en oversikt helt til slutt:
+- **_Elever_** er antall elever i faget.
+- **_Omfang_** er gitt via fagkoden. Fag med fagkode 999999 skal ikke være med på kompetansebevis eller vitnemål og har omfang 0.
+- **_Timeplan_** er sum timeplanlagte klokketimer i tidsrommet.
+- **_Avlyst_** og **_Fradrag_** er korrigeringer faglæreren gjør i løpet av skoleåret.
+- **_Sum_** er _Timeplan_ minus _Avlyst_ og _Fradrag_.
+- **_Avvik_** er _Sum_ minus _Omfang_. Et negativt tall betyr at faget har færre timer enn omfanget tilsier.
 
-![bilde](https://github.com/user-attachments/assets/ef6aef86-366f-496b-b772-c25d33dc08ee)
+Komponentfag står med lysegrønn bakgrunn. De har fagkode 999999 og omfang 0, så hele summen står som avvik. Eieren har hele omfanget, men bare en del av timene. Se derfor eieren og komponentene samlet når du vurderer avviket.
 
-Eieren av faget har offisiell fagkode, og komponentene har fagkode 999999. Se _Grunnlagsdata>Fag_ for nærmere forklaring.
+Dersom noen fag er delt (altså har komponenter), vises en oversikt helt til slutt, etter linjen med totalsummene. Totalsummene er avrundet til hele timer.
+
+![Fag med komponenter](/img/tp_rapporter_sum_komponenter.png 'Slutten av rapporten, med totalsummer og oversikten Fag med komponenter')
+
+Eieren av faget har offisiell fagkode, og komponentene har fagkode 999999. Se [Fag med flere komponenter](/docs/gd_fag#fag-med-flere-komponenter) for nærmere forklaring.
 
 ## Timeplanlagte timer uten rom
-Fanen heter _Timer uten rom_. Rapporten lister alle fag som ikke har blitt tildelt rom i alle timeplanlagte timer i faget, fra og med dagens uke og fram i tid. 
+Fanen heter _Timer uten rom_. Rapporten lister opp fagene som har timeplanlagte timer uten rom, og hvilke uker det gjelder. Bare timer fra og med i dag er med. Uker som er passert, vises ikke.
 
-![image](https://github.com/BarmanHanssen/iskole/assets/80097133/c22ca718-f2a1-4d5e-a504-77b105b451ef)
+![Timeplanlagte timer uten rom](/img/tp_rapporter_uten_rom.png 'Rapporten Timeplanlagte timer uten rom')
 
 ## Timeplanlagte timer uten lærer
-Fanen heter _Timer uten lærer_.
+Fanen heter _Timer uten lærer_. Rapporten lister opp fagene som har timeplanlagte timer uten lærer, og hvilke uker det gjelder. Også her er bare timer fra og med i dag med.
 
-![bilde](https://github.com/user-attachments/assets/6b7a0be4-84ae-45e0-9702-2008717a853b)
+![Timeplanlagte timer uten lærer](/img/tp_rapporter_uten_laerer.png 'Rapporten Timeplanlagte timer uten lærer')
 
-Merk at denne rapporten bare gir mening når den tas ut i inneværende skoleår. I eksemplet ovenfor er vi i skoleåret 2024-25, og utskrift planlegges tatt ut i uke 25. Her vises timer i fag som er timeplanlagt uten lærer fra og med uke 25 og ut skoleåret. Sluttdato er bestemt ut fra siste skoledag i følge skoleruten. (Se _Mine sider>Skolerute_.)
+I eksempelet er rapporten tatt ut i uke 42. Gruppen _ST1: TY1 2_ mangler lærer i alle ukene frem til jul, mens _ST1B NAT_ mangler lærer i tre uker.
+
+Merk at de to rapportene bare gir mening i inneværende skoleår. I et tidligere skoleår er alle timene passert, og rapportene blir tomme.
 
 ## Prøver
 Her fås oversikt over alle prøver som er registrert, forutsatt at publiseringsdatoen ikke setter stopp for visningen.
-Det er faglærer som registrerer prøver i sine fag. Faglærer får oversikt over prøver i sine fag fra _Mine sider>Vurderinger_.  
+Det er faglærer som registrerer prøver i sine fag. Faglærer får oversikt over prøver i sine fag fra _Mine sider > Vurderinger_.
 
 Velg ett eller flere utdanningsprogram i _Velg utdanningsprogram_ (eller _Velg alle_), og velg _Sortering_: _Fagkode, dato_ eller _Dato, fagkode_. Velg deretter rapport.
 
 ![Prøver](/img/tp_rapporter_prover.png 'Fanen Prøver')
-
-Som det fremgår av skjermbildet har man sorteringsalternativ.
 
 #### Heldagsprøver
 Her fås prøver som er lagt inn med varighet på en dag, eller mer.

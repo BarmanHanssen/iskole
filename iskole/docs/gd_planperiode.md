@@ -16,7 +16,7 @@ Skoleåret du arbeider i, velges i nedtrekkslisten øverst til høyre. Valget gj
 Å klikke på et skoleår i tabellen bytter ikke skoleår. Det markerer bare raden, for eksempel før sletting.
 
 ## Opprett nytt skoleår
-Klikk _Legg til..._ når nytt skoleår skal legges inn. Da vises en veiviser i fire steg: _Skoleår_, _Feriedager_, _Kopier_ og _Oppsummering_. Gå fram og tilbake med _Neste_ og _Forrige_, eller avbryt med _Avbryt_ i første steg.
+Klikk _Legg til..._ når nytt skoleår skal legges inn. Da vises en veiviser i fire steg: _Skoleår_, _Feriedager_, _Kopier_ og _Oppsummering_. Gå frem og tilbake med _Neste_ og _Forrige_, eller avbryt med _Avbryt_ i første steg.
 
 ### Skoleår
 Her tastes inn året skoleåret starter (feltet _Nytt skoleår starter høsten_), eksempelvis 2025 for skoleåret 2025-26. _Neste_ kan ikke klikkes før det står et gyldig årstall med fire siffer i feltet. 
@@ -49,7 +49,7 @@ Når du kopierer fra et skoleår, følger dette med:
 - gruppefagene, og gruppene hvis du har huket av for _Kopier grupper_
 - tidskjemaene og timene (se _Timeplan > Timer_)
 - andre ressurser, hvis du har huket av for _Kopier andre ressurser_
-- søkerportalens tilbud og aktive spørsmål, med frister flyttet ett år fram
+- søkerportalens tilbud og aktive spørsmål, med frister flyttet ett år frem
 
 Timeplanen, lærerne i fagene og elevene følger ikke med.
 

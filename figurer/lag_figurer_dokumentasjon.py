@@ -388,7 +388,7 @@ def fig_grupper():
          '<span class="status">%d fag · %d planlagte timer</span>' % (len(B.GRUPPEFAG), antall),
          B.ukevelger(UKE_HOST), '</div>',
          B.legende(*B.GR_LEGENDE),
-         '<div class="hint">%sVelg et fag eller en lærer i lista for å planlegge</div>' % B.ik("hand-pointer", 15, "#94a3b8"),
+         '<div class="hint">%sVelg et fag eller en lærer i listen for å planlegge</div>' % B.ik("hand-pointer", 15, "#94a3b8"),
          gr_matrise(UKE_HOST, rader)]
     return B.side("Grupper", GR_CSS, "".join(d), 1500)
 

@@ -12,7 +12,7 @@ export default {
   projectName: 'iskole',
   i18n: {
     defaultLocale: 'no',
-    locales: ['no', 'en'],
+    locales: ['no'],
   },
   themeConfig: {
     navbar: {

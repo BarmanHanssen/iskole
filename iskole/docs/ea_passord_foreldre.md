@@ -4,7 +4,7 @@ title: Tilgang foreldre
 sidebar_label: Tilgang foreldre
 ---
 
-Fram til eleven er myndig kan foresatte følge opp sine barn i iSkole.
+Frem til eleven er myndig kan foresatte følge opp sine barn i iSkole.
 Herfra sender skolen **informasjonsbrev** til foresatte om tilgangen, og
 har samtidig oversikt over hvem som kan nås og hvem som allerede har fått
 brev.

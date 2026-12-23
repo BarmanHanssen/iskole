@@ -159,13 +159,13 @@ søkerportalen og kan ikke velges.
   nytt. Søknader til grunnskolen sendes av en forelder (se
 [Søke for barn](/docs/sp_foreldre)).
 - _Legg vg1..._, _Legg vg2..._, _Legg vg3..._ og _Legg fagskole..._ åpner en
-  dialog der du velger program fra lista og angir antall plasser (standard 30).
-Lista kan filtreres på programkode og navn, og _Vis kun grunnkoder_ viser bare
+  dialog der du velger program fra listen og angir antall plasser (standard 30).
+Listen kan filtreres på programkode og navn, og _Vis kun grunnkoder_ viser bare
   grunnkodene. Søknadsfristen settes til 1. mars året skoleåret begynner og siste
   inntak til 1. juni året etter. Begge kan endres etterpå.
 - Blyanten åpner linjen for redigering av teksten (_Klassetrinn_), plasser,
   søknadsfrist og siste inntak. Programkoden kan ikke endres.
-- Søppelbøtta sletter tilbudet med en gang, uten å spørre først.
+- Søppelbøtten sletter tilbudet med en gang, uten å spørre først.
 
 ### Programfag til valg
 
@@ -173,7 +173,7 @@ Klikk på et tilbud i tabellen over for å se programfagene søkerne kan velge
 mellom på det. _Legg til fag..._ viser fagene som ligger i en blokk i skolens
 grupper for skoleåret (se blokkid under [Grupper](/docs/gd_grupper)). Klikk
 _Legg til_ ved hvert fag. Dialogen står åpen til du klikker _Lukk_. Søkeren
-velger ett fag i hver blokk. Søppelbøtta fjerner et fag fra lista.
+velger ett fag i hver blokk. Søppelbøtten fjerner et fag fra listen.
 
 ## Brevmaler {#brevmaler}
 
@@ -183,17 +183,17 @@ søknaden får ny status i [Elevadmin › Søkere](/docs/ea_sokere#arbeidsflyt-e
 og flettes med opplysningene om hver søker. Malene gjelder skolen for alle
 skoleår.
 
-![Fanen Brevmaler med lista over skolens maler og knappene Sor](/img/gd_sokerportal_brevmaler.png 'Fanen Brevmaler med lista over skolens maler og knappene Sor')
+![Fanen Brevmaler med listen over skolens maler og knappene Sor](/img/gd_sokerportal_brevmaler.png 'Fanen Brevmaler med listen over skolens maler og knappene Sor')
 
 ### Lage en mal
 
 Skriv brevet i Word, og sett inn flettefelt der opplysninger om søkeren skal
 stå, for eksempel `{Fornavn}`. _Tilgjengelige felt_ viser alle feltene iSkole
 har data for. _Kopier_ kopierer ett felt, og _Eksporter til tekstfil_ laster ned
-hele lista. Feltet må skrives med krøllparenteser og nøyaktig samme store og
-små bokstaver som i lista.
+hele listen. Feltet må skrives med krøllparenteser og nøyaktig samme store og
+små bokstaver som i listen.
 
-Klikk _Ny mal_ og velg docx-fila. Fyll ut _Filnavn_ og _Beskrivelse_, og velg
+Klikk _Ny mal_ og velg docx-filen. Fyll ut _Filnavn_ og _Beskrivelse_, og velg
 under _Gjelder status_:
 
 - én status: malen foreslås automatisk når søknaden settes til den statusen,
@@ -201,22 +201,22 @@ under _Gjelder status_:
 - _(Alle statuser)_: malen kan velges ved alle statusendringer, for eksempel
   som standardvedlegg.
 
-_Felt med data fra iSkole_ viser flettefeltene som ble funnet i fila.
+_Felt med data fra iSkole_ viser flettefeltene som ble funnet i filen.
 Inneholder malen felt iSkole ikke har data for, listes de under _Ugyldige felt_,
 med forslag til retting når feilen er åpenbar (feil store og små bokstaver
 eller et internt feltnavn). Malen kan ikke lagres før feltene er rettet i
-Word-fila og fila er lastet opp på nytt.
+Word-filen og filen er lastet opp på nytt.
 
-### Malene i lista
+### Malene i listen
 
-Lista viser filnavn, beskrivelse, flettefeltene i malen, hvilken status den
+Listen viser filnavn, beskrivelse, flettefeltene i malen, hvilken status den
 gjelder og når den sist ble endret. Knappene på hver mal:
 
 - _Forhåndsvis_ fletter malen med opplysningene om en av skolens søkere og
   åpner brevet som PDF.
 - _Rediger_ endrer beskrivelse og status. Vil du endre selve brevet, laster du
   opp en ny fil. Filnavnet kan ikke endres.
-- _Last ned_ laster ned Word-fila.
+- _Last ned_ laster ned Word-filen.
 - _Slett mal_ sletter malen etter at du har bekreftet det.
 
 _Sortering_ bestemmer rekkefølgen når flere brev velges ved samme
@@ -232,7 +232,7 @@ Her nedtegnes det som forventes at søkeren skal gi av opplysninger for å kunne
 
 Tabellen viser hvert spørsmål med beskrivelse, om det er aktivt og
 obligatorisk, svartype, fase og hvor mange søkere som har svart. Inaktive
-spørsmål vises i rødt. Feltet over tabellen filtrerer lista.
+spørsmål vises i rødt. Feltet over tabellen filtrerer listen.
 
 Klikk _Legg til..._ for et nytt spørsmål, eller velg et spørsmål og klikk
 _Endre..._:
@@ -273,11 +273,11 @@ Her velger skolen hvilke typer dokumenter søkerne kan laste opp, for eksempel
 karakterutskrifter, vitnemål, portrettbilde, passkopi eller dokumentasjon på
 behov for tilrettelegging. For hver type velger skolen om vedlegget er
 obligatorisk, i hvilken fase det etterspørres, og hvilke trinn det gjelder for.
-Lista gjelder skolen for alle skoleår.
+Listen gjelder skolen for alle skoleår.
 
 ![Fanen Vedleggstyper med kolonnene Obligatorisk, Fase og Gjelder for trinn](/img/gd_sokerportal_vedleggstyper.png 'Fanen Vedleggstyper med kolonnene Obligatorisk, Fase og Gjelder for trinn')
 
-Klikk _Legg til..._, velg én eller flere typer og klikk _Lagre_. Lista i
+Klikk _Legg til..._, velg én eller flere typer og klikk _Lagre_. Listen i
 dialogen viser bare typene som ikke allerede er valgt. Velg en type i tabellen
 og klikk _Slett_ for å fjerne den. Den fjernes uten å spørre først.
 
@@ -291,7 +291,7 @@ Velg en type i tabellen og klikk _Endre..._:
   aksepteres.
 - **_Gjelder for trinn_**: Uten valg gjelder vedlegget alle søkere. Velger du
   trinn, vises vedlegget bare for søkere til de trinnene, enten det er
-  obligatorisk eller ikke. Lista viser trinnene i tilbudet for skoleåret som er
+  obligatorisk eller ikke. Listen viser trinnene i tilbudet for skoleåret som er
   valgt øverst på siden. Valget gjelder alle skoleår.
 
 ![Dialogen Endre vedleggstype med Fase og Gjelder for trinn](/img/gd_sokerportal_vedlegg_endre.png 'Dialogen Endre vedleggstype med Fase og Gjelder for trinn')
@@ -308,7 +308,7 @@ Søkeren ser kravene under **Dokumenter du må levere** i søknaden, med én lin
 og egen opplasting for hvert vedlegg (se
 [Søknad › Dokumenter](/docs/sp_soknad#dokumenter)). Vedlegg som ikke er
 obligatoriske, laster søkeren opp under _Andre dokumenter_. I Elevadmin viser
-flisa _Vedlegg_ hvilke obligatoriske vedlegg som mangler (se
+flisen _Vedlegg_ hvilke obligatoriske vedlegg som mangler (se
 [Elevadmin › Søkere](/docs/ea_sokere#vedlegg)).
 
 ### Vitnemål og pass

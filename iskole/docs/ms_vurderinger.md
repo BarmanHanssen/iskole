@@ -14,7 +14,7 @@ Knappen _Fremtidige prøver i mine fag_ viser kommende prøver i alle fagene din
 
 ## Skal nå se på de fem undervalg
 
-Når du har valgt et fag, får du de fem fanene øverst. Pila til venstre for _Velg fag_ tar deg tilbake til fagkortene.
+Når du har valgt et fag, får du de fem fanene øverst. Pilen til venstre for _Velg fag_ tar deg tilbake til fagkortene.
 
 ![Alle elever](/img/ms_vurderinger_alle_elever.png 'Fanen Alle elever')
 
@@ -58,7 +58,7 @@ Ved overskriften _Resultater_ finner du også disse knappene (hold pekeren over 
 - _Kontrollér alle innleveringer_ sender innleveringene på prøven til plagiatkontroll, dersom skolen bruker det. Resultatet for hver innlevering ser du ved å klikke _Vis_ i kolonnen _Innlevering_. Les mer under [Plagiatkontroll](/docs/plagiatkontroll).
 
 :::tip Tips
-Når elevene ser på sine prøveresultater vil vi beregne en gjennomsnittskarakter. Denne beregnes ved å kontrollere om første tegnet i resultatet er et tall, hvis ja og resultatet ikke inneholder %, benytter vi dette tallet i beregningen. Den samme snittkarakteren ser du i kolonnen _Snittkarakter_ i prøvelista.
+Når elevene ser på sine prøveresultater vil vi beregne en gjennomsnittskarakter. Denne beregnes ved å kontrollere om første tegnet i resultatet er et tall, hvis ja og resultatet ikke inneholder %, benytter vi dette tallet i beregningen. Den samme snittkarakteren ser du i kolonnen _Snittkarakter_ i prøvelisten.
 :::
 
 ## _Enkeltelever_

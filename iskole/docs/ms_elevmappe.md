@@ -6,7 +6,7 @@ sidebar_label: Elevmappe
 Nedtrekkslisten _Velg elev_ inneholder kontaktlærerens elever, og man må velge en kontaktelev om gangen.
 Kontaktlærere kan legge inn dokumenter i kontaktelevens elevmappe, med knappen _Last opp fil..._
 
-Når du åpner menyvalget, vises elevene som kort. Klikk på et kort, eller velg eleven i _Velg elev_, for å se dokumentene i elevens mappe. Pila til venstre tar deg tilbake til kortene.
+Når du åpner menyvalget, vises elevene som kort. Klikk på et kort, eller velg eleven i _Velg elev_, for å se dokumentene i elevens mappe. Pilen til venstre tar deg tilbake til kortene.
 
 Kontaktlærer ser sine kontaktelever, og en vikar/assistent for kontaktlæreren ser dem i vikarperioden. Rektor, rektors stedfortreder, rådgiver/helsesykepleier og kontoret ser alle elevene ved skolen, også de som har sluttet. Har skolen slått på deling med faglærere, ser faglærere også elevene de underviser, men bare dokumentene som er delt med dem (se [Som faglærer](#som-faglaerer)).
 
@@ -14,7 +14,7 @@ Under kolonnene _Innsyn elev/foresatt_ fremgår det hva som er synlig for elev o
 
 ![Elevmappe](/img/ms_elevmappe_dokumenter.png 'Dokumentene i elevmappen')
 
-Dokumentlisten viser filnavn, tittel, etiketter, størrelse, når dokumentet ble oppdatert, innsyn for elev og foresatt, om dokumentet er laget av eksterne, om det er kopiert til elevens IOP, og om det er delt med faglærere. Du kan søke på filnavn eller tittel, og krysse av for etiketter for å bare vise dokumenter med disse etikettene. _Delt med faglærere_ over lista viser bare dokumentene som er delt med faglærere.
+Dokumentlisten viser filnavn, tittel, etiketter, størrelse, når dokumentet ble oppdatert, innsyn for elev og foresatt, om dokumentet er laget av eksterne, om det er kopiert til elevens IOP, og om det er delt med faglærere. Du kan søke på filnavn eller tittel, og krysse av for etiketter for å bare vise dokumenter med disse etikettene. _Delt med faglærere_ over listen viser bare dokumentene som er delt med faglærere.
 
 ## Last opp dokument {#last-opp-dokument}
 
@@ -32,7 +32,7 @@ Finnes det allerede en fil med samme navn hos eleven, må du bruke _Erstatt fil_
 Klikk på et dokument i listen for å åpne detaljene i et panel til høyre. Der kan du:
 
 - **Laste ned** dokumentet som PDF eller original, eller forhåndsvise det. Hvilke valg du får, avhenger av filtypen.
-- **Erstatte fila** med en ny versjon av samme filtype (_Erstatt fil_).
+- **Erstatte filen** med en ny versjon av samme filtype (_Erstatt fil_).
 - **Redigere** tittel, resymé, etiketter og om dokumentet er laget av eksterne, eller **slette** dokumentet.
 - **Endre innsyn** for elev og foreldre.
 - **Dele** dokumentet med elevens faglærere, eller oppheve delingen (se [Del med faglærere](#del-med-faglaerere)).
@@ -55,7 +55,7 @@ Faglærerne ser da dokumentet i sin elevmappe, men ikke resten av elevmappen. Pa
    - _Elevens faglærere nå_ viser lærerne i elevens fag, med fag.
    - _Ser hele elevmappen allerede_ viser lærere som har tilgang til hele elevmappen fra før.
    - _Forhåndsvis det faglærerne ser_ viser dokumentet slik faglæreren får det.
-3. Klikk _Del med faglærere_. Panelet viser hvem som delte og når, dokumentet får faglærer-ikonet i lista, og delingen står i aktivitetsloggen.
+3. Klikk _Del med faglærere_. Panelet viser hvem som delte og når, dokumentet får faglærer-ikonet i listen, og delingen står i aktivitetsloggen.
 
 Delingen gjelder alle som underviser eleven, også lærere som kommer til senere, for eksempel neste skoleår. Den står til noen klikker _Opphev deling_ i det samme panelet. Alle som ser hele elevmappen, kan oppheve en deling, uansett hvem som delte. Da ser ikke faglærerne dokumentet lenger, og det står i aktivitetsloggen. Du deler og opphever i gjeldende eller neste skoleår, så du kan dele for nye elever før skolestart.
 
@@ -73,7 +73,7 @@ Faglærere er lærerne i elevens klasse- og gruppefag i gjeldende skoleår. Vika
 
 Når skolen har slått på deling med faglærere, får faglærere menyvalget _Elevmappe_ under Mine sider. Kortene viser elevene du underviser. De er merket _Faglærer_ og viser hvor mange dokumenter som er delt.
 
-- Lista viser bare dokumentene som er delt med faglærere, fra alle skoleår. Du kan søke og filtrere på etiketter.
+- Listen viser bare dokumentene som er delt med faglærere, fra alle skoleår. Du kan søke og filtrere på etiketter.
 - _Forhåndsvis_ og _Last ned_: Word, Excel og PowerPoint kommer som PDF, og bilder kommer uten bildeinformasjon.
 - _Vis slettede_ viser delte dokumenter som senere er slettet.
 
@@ -91,7 +91,7 @@ Avtal gjerne en rutine før dere starter: hva som skal deles (det faglærerne tr
 
 ## Brev i elevmappen {#brev-i-elevmappen}
 
-Formelle brev og varselbrev som er sendt til eleven, vises også i elevmappen, fra alle skoleår ved skolen. Har eleven fått brev, vises _Kilde_ over dokumentlista: _Opplastet_ er dokumentene som er lastet opp i elevmappen, og er valgt som standard. Velg _Varselbrev_ eller _Formelle brev_ for å vise brevene. Du kan velge flere samtidig.
+Formelle brev og varselbrev som er sendt til eleven, vises også i elevmappen, fra alle skoleår ved skolen. Har eleven fått brev, vises _Kilde_ over dokumentlisten: _Opplastet_ er dokumentene som er lastet opp i elevmappen, og er valgt som standard. Velg _Varselbrev_ eller _Formelle brev_ for å vise brevene. Du kan velge flere samtidig.
 
 Klikk på et brev for å se hvem det ble sendt til, når, og om det er åpnet og kvittert. Brevet kan forhåndsvises og lastes ned her, men ikke endres. Sending og trekking av brev gjør du som før under Brev. Faglærere ser ikke brevene.
 

@@ -34,7 +34,7 @@ De samme opplysningene står i kolonnene _Fag (Er gjest i klasse)_ og _Har gjest
 
 Når en gjesteklasse lagres, får alle elevene i klassen faget.
 
-Før en ny gjesteklasse lagres, sjekkes timeplanen fra i dag og framover: Har elevene i gjesteklassen andre timer (klassefag eller gruppefag) samtidig med fagets timer i moderklassen, lagres ingenting, og du får meldingen _ST1B ville fått kollisjon på timeplanen - avbryter lagring!_ (med den aktuelle klassen).
+Før en ny gjesteklasse lagres, sjekkes timeplanen fra i dag og fremover: Har elevene i gjesteklassen andre timer (klassefag eller gruppefag) samtidig med fagets timer i moderklassen, lagres ingenting, og du får meldingen _ST1B ville fått kollisjon på timeplanen - avbryter lagring!_ (med den aktuelle klassen).
 
 Minst én klasse må stå under _Valgte_. Ellers får du meldingen _Det må velges minst en gjesteklasse for å lagre._
 

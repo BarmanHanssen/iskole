@@ -62,7 +62,7 @@ _Uketimer_ i dette vinduet endrer bare tallet i tabellen. Uketimene som allerede
 :::
 
 ### Slette lærer {#slette-lærer}
-Søppelbøtta foran lærerens navn sletter læreren fra faget, etter at du har bekreftet med _Ja_. Er læreren fagansvarlig, blir læreren med flest uketimer ny fagansvarlig.
+Søppelbøtten foran lærerens navn sletter læreren fra faget, etter at du har bekreftet med _Ja_. Er læreren fagansvarlig, blir læreren med flest uketimer ny fagansvarlig.
 
 :::warning
 Når en lærer slettes, fjernes læreren også fra alle fagets timer i hele skoleåret, også ukene som er gått. Timene blir stående i timeplanen. Skal læreren slutte eller ha permisjon, bruk heller [_Bytt lærer for valgte uker_](#bytt-lærer-for-valgte-uker).

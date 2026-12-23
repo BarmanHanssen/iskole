@@ -87,11 +87,11 @@ Klikk _Lagre utkast_ for å lagre en påbegynt melding eller et påbegynt svar. 
 
 ## Sendt {#sendt}
 
-Her vises meldingene du har sendt, ordnet i samtaler på samme måte som i innboksen. Lista kan sorteres på _Nyeste først_, _Færrest mottakere først_ eller _Flest mottakere først_. For hver samtale ser du hvor mange som har lest siste melding (for eksempel _3 av 25 har lest_), og et eget merke dersom varsler har _feilet_ eller er _blokkert_.
+Her vises meldingene du har sendt, ordnet i samtaler på samme måte som i innboksen. Listen kan sorteres på _Nyeste først_, _Færrest mottakere først_ eller _Flest mottakere først_. For hver samtale ser du hvor mange som har lest siste melding (for eksempel _3 av 25 har lest_), og et eget merke dersom varsler har _feilet_ eller er _blokkert_.
 
 Klikk på en melding for å se hvem som har fått den. Øverst står en oppsummering, og du kan filtrere på _Alle_, _Ulest_ og _Avvik_. For hver mottaker vises når meldingen ble lest, og hvilke varsler som er sendt (push, e-post eller e-postkopi). Hold musen over et varsel for å se adressen og statusen.
 
-- _Feilet_ betyr at varselet ikke kom fram.
+- _Feilet_ betyr at varselet ikke kom frem.
 - _Blokkert_ betyr at e-postadressen er sperret for utsending, typisk fordi tidligere e-post til adressen har kommet i retur. Mottakeren har likevel fått meldingen i iSkole.
 - _Venter på registrering_ gjelder foresatte som ennå ikke har tatt i bruk iSkole. Meldingen ligger klar til dem når de logger inn.
 

@@ -4,16 +4,16 @@ title: Til arkivering
 sidebar_label: Til arkivering
 ---
 
-_Til arkivering_ viser vedtak som er ført i karakterføringen, og som skal arkiveres i elevens arkivmappe: ikke vurdert (IV), fritak og godkjenning av tidligere opplæring. iSkole kjenner dem igjen fra merknadene på fagene, og lager vedtaket for deg. Et vedtak forsvinner fra lista når det er arkivert.
+_Til arkivering_ viser vedtak som er ført i karakterføringen, og som skal arkiveres i elevens arkivmappe: ikke vurdert (IV), fritak og godkjenning av tidligere opplæring. iSkole kjenner dem igjen fra merknadene på fagene, og lager vedtaket for deg. Et vedtak forsvinner fra listen når det er arkivert.
 
 Menyvalget vises for deg som kan arkivere i elevarkivet.
 
-## Lista {#lista}
+## Listen {#lista}
 
-Siden har to faner. _Til arkivering_ viser det som venter. _Skal ikke arkiveres_ viser vedtak skolen har tatt ut av lista. Tallet i fanen viser hvor mange det er.
+Siden har to faner. _Til arkivering_ viser det som venter. _Skal ikke arkiveres_ viser vedtak skolen har tatt ut av listen. Tallet i fanen viser hvor mange det er.
 
-- **Filtrer på elev, klasse eller fag** i feltet øverst. Lista filtreres mens du skriver.
-- **Skoleår** velger hvilket skoleår lista gjelder, og viser antallet per år.
+- **Filtrer på elev, klasse eller fag** i feltet øverst. Listen filtreres mens du skriver.
+- **Skoleår** velger hvilket skoleår listen gjelder, og viser antallet per år.
 - **Alle, IV, Fritak og Godkjenning** viser én type vedtak om gangen.
 
 Tabellen viser klasse, elev, fag, vedtak og status:
@@ -56,4 +56,4 @@ Noen vedtak skal ikke arkiveres i iSkole, for eksempel fordi merknaden er ført 
 2. Skriv hvorfor.
 3. Klikk _Skal ikke arkiveres_.
 
-Vedtaket flyttes til fanen _Skal ikke arkiveres_, der grunnen står sammen med hvem som tok det ut, og når. _Hent tilbake_ legger det tilbake i lista.
+Vedtaket flyttes til fanen _Skal ikke arkiveres_, der grunnen står sammen med hvem som tok det ut, og når. _Hent tilbake_ legger det tilbake i listen.

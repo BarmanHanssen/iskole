@@ -67,7 +67,7 @@ vises.
 Hvis man senere vil endre på søknaden klikker man på blyanten i kolonnen _Behandle søknad_ i tabellen _Elever_. Kun IOP-ansvarlige ser denne kolonnen.
 
 ### Slette søknaden {#slette-søknaden}
-Så lenge søknaden har status _Registrert_ eller _Venter på godkjenning_, kan IOP-ansvarlig slette den med søppelbøtta i kolonnen _Behandle søknad_. All IOP-informasjon om eleven slettes. For å bekrefte må du skrive inn elevens etternavn.
+Så lenge søknaden har status _Registrert_ eller _Venter på godkjenning_, kan IOP-ansvarlig slette den med søppelbøtten i kolonnen _Behandle søknad_. All IOP-informasjon om eleven slettes. For å bekrefte må du skrive inn elevens etternavn.
 
 ### Godkjenning fra elev og foreldre
 Når søknaden er ferdig utfylt kan søknaden gjøres tilgjengelig for eleven og foreldrene ved at skolen klikker på knappen _Publiser_ under _Status_ øverst på elevens søknad. Eleven eller foreldrene til umyndige elever må godkjenne at søknad om IOP sendes til fylket/kommunen. Det er ikke mulig å legge elevens søknad til skolens søknad før godkjenningen er gjort.

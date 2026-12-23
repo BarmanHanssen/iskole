@@ -66,7 +66,7 @@ Rektor kan gi noen/alle lærere tilgang til å reservere noen/alle rom. Lærerne
 :::
 
 ## Reserver rom og lærer
-Det er mulig å knytte en eller flere lærere til romreserveringen. Læreren kan ikke ha undervisningsoppdrag som kolliderer med reservasjonen. Hvis lærere skal knyttes til romreservasjonen: Huk av for aktuelle lærere fra nedtrekkslisten _Legg til lærere_, klikk deretter på _Legg til_. Listen viser bare lærere som er ledige på dette tidspunktet. Lærerne som er lagt til, står i tabellen til venstre, og du fjerner en lærer med søppelbøtta foran navnet. Lærere kan bare legges til når du har valgt én time.
+Det er mulig å knytte en eller flere lærere til romreserveringen. Læreren kan ikke ha undervisningsoppdrag som kolliderer med reservasjonen. Hvis lærere skal knyttes til romreservasjonen: Huk av for aktuelle lærere fra nedtrekkslisten _Legg til lærere_, klikk deretter på _Legg til_. Listen viser bare lærere som er ledige på dette tidspunktet. Lærerne som er lagt til, står i tabellen til venstre, og du fjerner en lærer med søppelbøtten foran navnet. Lærere kan bare legges til når du har valgt én time.
 
 ![Legg til lærere](/img/tp_reservering_rom_velg_laerer.png 'Romreservasjon med lærere valgt')
 

@@ -47,7 +47,7 @@ Hvis skolen skal ha nye fag dette skoleåret, legg dem inn via:
 2. Velg menyvalget *Blokk*.
 3. Til venstre i skjermbildet listes alle blokkene opp.
 4. Øverst i listen finner du knappen *Rediger trinn for blokkid*. Klikk på den.
-5. Kryss av for de trinnene (1, 2 og/eller 3) som skal ha mulighet til å velge fag fra den aktuelle blokka.
+5. Kryss av for de trinnene (1, 2 og/eller 3) som skal ha mulighet til å velge fag fra den aktuelle blokken.
 6. Husk å lagre endringene.
 
 :::tip Merk:

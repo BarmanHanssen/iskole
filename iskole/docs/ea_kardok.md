@@ -22,7 +22,7 @@ og kontaktlærer har også ansvar for at fagfraværet blir sluttført fra
 *Mine sider > Fravær*.
 
 Du kommer inn via elevsøket, og kan bytte direkte til neste elev fra
-nedtrekkslisten **Bytt elev** øverst — lista husker utvalget fra søket ditt.
+nedtrekkslisten **Bytt elev** øverst — listen husker utvalget fra søket ditt.
 Innholdet er organisert i faner.
 
 :::info Merk

@@ -20,7 +20,7 @@ For å få alle gruppefagene som alt har gruppenr øverst/nederst i tabellen, kl
 ## Oversikt over gruppefag
 ![Grupper-oversikten med filterfeltet og tabellen over gruppef](/img/gd_grupper_oversikt.png 'Grupper-oversikten med filterfeltet og tabellen over gruppef')
 
-Feltet over tabellen filtrerer på trinn, fag, fagnavn og fagkode. Knappene i kolonnen _Valg_ gjelder gruppefaget på raden: pluss legger til en gruppe, blyanten endrer blokkid og søppelbøtta sletter en gruppe. Blyanten og søppelbøtta er grå til faget har minst én gruppe.
+Feltet over tabellen filtrerer på trinn, fag, fagnavn og fagkode. Knappene i kolonnen _Valg_ gjelder gruppefaget på raden: pluss legger til en gruppe, blyanten endrer blokkid og søppelbøtten sletter en gruppe. Blyanten og søppelbøtten er grå til faget har minst én gruppe.
 
 ## Opprett ny gruppe
 Når ny gruppe skal opprettes, klikk på +-ikonet i kolonnen _Valg_ på gruppefaget. Dialogen _Legg til gruppe i …_ vises. Velg gruppenr og eventuelt blokkid, og trykk _Lagre_. 
@@ -53,7 +53,7 @@ Når blokkid endres her, sjekkes det ikke om en lærer eller en elev da får to 
 :::
 
 ## Slette en gruppe {#slette-en-gruppe}
-Søppelbøtta i kolonnen _Valg_ åpner _Slett gruppe i …_. Velg gruppenr og trykk _Slett_. Gruppen slettes med en gang. Elevene i gruppen mister gruppen, og lærerne og de timeplanlagte timene i gruppen slettes også. Selve gruppefaget blir stående, og slettes eventuelt under [Fag](/docs/gd_fag).
+Søppelbøtten i kolonnen _Valg_ åpner _Slett gruppe i …_. Velg gruppenr og trykk _Slett_. Gruppen slettes med en gang. Elevene i gruppen mister gruppen, og lærerne og de timeplanlagte timene i gruppen slettes også. Selve gruppefaget blir stående, og slettes eventuelt under [Fag](/docs/gd_fag).
 
 Gruppen kan ikke slettes når det er ført fravær på timer i gruppen. Meldingen sier hvor mange timer det gjelder. Slett timene i _Timeplan_ først. Den kan heller ikke slettes når elever i gruppen har karakterer eller er meldt opp til eksamen i faget, eller når gruppen er registrert mot SDIR. Da får du en melding om hva som stopper slettingen.
 

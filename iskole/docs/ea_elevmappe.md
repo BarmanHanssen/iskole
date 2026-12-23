@@ -23,16 +23,16 @@ Dokumentlisten viser filnavn, tittel, etiketter, størrelse, når dokumentet ble
 oppdatert, innsyn for elev og foresatt, om dokumentet er laget av eksterne, om
 det er kopiert til elevens IOP, og om det er delt med faglærere. Du kan søke på
 filnavn eller tittel, og velge etiketter for å bare vise dokumenter med dem.
-_Delt med faglærere_ over lista viser bare dokumentene som er delt med
+_Delt med faglærere_ over listen viser bare dokumentene som er delt med
 faglærere.
 
 Formelle brev og varselbrev som er sendt til eleven, vises også i elevmappen,
 fra alle skoleår ved skolen. Har eleven fått brev, velger du under _Kilde_ om
-lista skal vise _Opplastet_ (standard), _Varselbrev_ eller _Formelle brev_,
+listen skal vise _Opplastet_ (standard), _Varselbrev_ eller _Formelle brev_,
 eller flere av dem. Brevene kan forhåndsvises og lastes ned her, men ikke
 endres.
 
-Knappene over lista:
+Knappene over listen:
 
 - **Last opp fil...** legger et nytt dokument i elevmappen, med tittel, resymé,
   etiketter og innsyn.

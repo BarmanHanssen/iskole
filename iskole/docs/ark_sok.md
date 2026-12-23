@@ -40,8 +40,8 @@ Velg typen under _Dokumenttype_ og la søkefeltet stå tomt. Da får du alle dok
 
 ## Treffene {#treffene}
 
-Hvert treff er ett dokument. Tabellen viser dokumentdato, dokumentet med retning og type, saken det ligger i, og mappa. Merkelappene er de samme som i saken (se [Saken](/docs/ark_elevarkiv#saken)).
+Hvert treff er ett dokument. Tabellen viser dokumentdato, dokumentet med retning og type, saken det ligger i, og mappen. Merkelappene er de samme som i saken (se [Saken](/docs/ark_elevarkiv#saken)).
 
 Klikk på et treff for å åpne saken. Dokumentet du klikket på, er merket _Treff i søket_. _Tilbake til søket_ øverst tar deg tilbake til treffene.
 
-Lista viser de 200 nyeste dokumentene som passer. Får du flere, står det under tabellen. Snevre da inn søket.
+Listen viser de 200 nyeste dokumentene som passer. Får du flere, står det under tabellen. Snevre da inn søket.

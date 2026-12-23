@@ -54,7 +54,7 @@ Under _Endre_ retter du tittel, offentlig tittel, avsender eller mottaker og dok
 
 Skriv _Hvorfor endres dokumentet?_ og klikk _Lagre endringen_. Nevner de gamle verdiene en annen elev, krysser du av for at de lagres sperret.
 
-Fila kan ikke byttes. Er feil fil arkivert, arkiveres riktig fil som et nytt dokument i saken. Arkivansvarlig kan sperre det feilarkiverte dokumentet (se [Sperring](#sperring)).
+Filen kan ikke byttes. Er feil fil arkivert, arkiveres riktig fil som et nytt dokument i saken. Arkivansvarlig kan sperre det feilarkiverte dokumentet (se [Sperring](#sperring)).
 
 _Journalfør dokumentet_ vises for et inngående eller utgående dokument som ikke er journalført. Dokumentet får da journalnummer.
 
@@ -71,7 +71,7 @@ Under _Flytt_ retter du et dokument som er arkivert på feil sted. Velg _Hva er 
 
 Skriv _Hvorfor flyttes dokumentet?_ og klikk _Flytt dokumentet_.
 
-Det lages et nytt dokument med kopi av filene, og det gamle blir stående merket _Utgått (flyttet)_. Dialogen viser hvilket dokument som erstatter hvilket. Lå dokumentet på feil elev, sperres det gamle, så det ikke kan leses i mappa det ikke hører hjemme i.
+Det lages et nytt dokument med kopi av filene, og det gamle blir stående merket _Utgått (flyttet)_. Dialogen viser hvilket dokument som erstatter hvilket. Lå dokumentet på feil elev, sperres det gamle, så det ikke kan leses i mappen det ikke hører hjemme i.
 
 I Skolens saker heter det første valget _Feil sak_, og _Arkivert på feil elev_ finnes ikke.
 

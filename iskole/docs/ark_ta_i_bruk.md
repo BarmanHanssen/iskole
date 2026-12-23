@@ -52,13 +52,13 @@ Ansatte som bare skal arkivere dokumenter fra sin egen oppgave, trenger ingen ro
 De fleste dokumenttypene skal bevares, og trenger ingen frist. For noen få typer bestemmer skolen selv hvor lenge dokumentene skal oppbevares. De typene kan ikke brukes før fristen er satt.
 
 1. Åpne _Arkiv > Arkivadministrasjon_. Fanen _Dokumenttyper_ vises først.
-2. Huk av for _Bare typer der skolen setter fristen_. Lista viser nå typene dette gjelder. I kolonnen _Bevaring_ står det _Skolen fastsetter – frist ikke satt_.
+2. Huk av for _Bare typer der skolen setter fristen_. Listen viser nå typene dette gjelder. I kolonnen _Bevaring_ står det _Skolen fastsetter – frist ikke satt_.
 3. Klikk _Sett frist_ i kolonnen _Frist_. Dialogen viser hva fristen regnes fra, for eksempel skoleårets slutt.
 4. Skriv antall år i _Frist (år)_, og klikk _Lagre_.
 5. Kolonnen _Frist_ viser nå fristen, og kolonnen _Bevaring_ viser når dokumentene kan kasseres.
-6. Gjør det samme for hver type i lista.
+6. Gjør det samme for hver type i listen.
 
-- Uten frist blir dokumenter av typen ikke arkivert. Den som prøver, får beskjed om at skolen ikke har satt kassasjonsfrist, og i elevmappa står typen med _(mangler kassasjonsfrist)_. Det gjelder også typer iSkole arkiverer automatisk.
+- Uten frist blir dokumenter av typen ikke arkivert. Den som prøver, får beskjed om at skolen ikke har satt kassasjonsfrist, og i elevmappen står typen med _(mangler kassasjonsfrist)_. Det gjelder også typer iSkole arkiverer automatisk.
 - Kassasjonsdatoen regnes ut når dokumentet arkiveres. Sett derfor fristen før typen tas i bruk.
 - Vil du endre en frist senere, klikker du _Endre_ ved siden av fristen. Den nye fristen gjelder dokumenter som arkiveres etter endringen.
 
@@ -71,7 +71,7 @@ Hvor lang fristen skal være, er skolens vurdering. iSkole gir ikke råd om det.
 ## Steg 4: Velg hvilke dokumenttyper skolen bruker {#steg-4}
 
 1. Fjern haken for _Bare typer der skolen setter fristen_, så du ser hele registeret.
-2. Gå gjennom lista. Fjern haken under _I bruk_ for typer skolen ikke bruker, for eksempel typer som bare gjelder et annet skoleslag. Da slipper de ansatte å velge mellom typer som ikke er aktuelle.
+2. Gå gjennom listen. Fjern haken under _I bruk_ for typer skolen ikke bruker, for eksempel typer som bare gjelder et annet skoleslag. Da slipper de ansatte å velge mellom typer som ikke er aktuelle.
 3. Mangler det en type, klikker du _Be om ny dokumenttype_ og forklarer hva dokumentene gjelder. Forespørselen går til iSkole brukerstøtte.
 
 Kolonnene i registeret er forklart under [Dokumenttyper](/docs/ark_administrasjon#dokumenttyper).
@@ -80,12 +80,12 @@ Kolonnene i registeret er forklart under [Dokumenttyper](/docs/ark_administrasjo
 
 iSkole lager vedtak om ikke vurdert (IV), fritak og godkjenning fra Word-maler. Hver vedtakstype har en mal fra iSkole. Skolen bør lese malene før de tas i bruk, og kan bytte dem ut med sine egne.
 
-1. Åpne fanen _Vedtaksmaler_ i _Arkivadministrasjon_. Lista har én rad for hvert vedtak, med hjemmelen under navnet. Kolonnen _Lages med_ viser hvilken mal som er i bruk.
+1. Åpne fanen _Vedtaksmaler_ i _Arkivadministrasjon_. Listen har én rad for hvert vedtak, med hjemmelen under navnet. Kolonnen _Lages med_ viser hvilken mal som er i bruk.
 2. Klikk _Prøv_ på raden for en vedtakstype skolen bruker. iSkole lager et prøvevedtak.
 3. Les prøvevedtaket slik eleven og de foresatte vil lese det.
 4. Er skolen fornøyd, gjør du ingenting. Da står det _iSkoles standardmal_ i kolonnen _Lages med_.
 5. Vil skolen ha en annen ordlyd eller et annet oppsett, klikker du på raden for å åpne malen. Klikk _Last ned_ under _iSkoles standardmal_, endre malen i Word, og last den opp med _Last opp ny mal_. Behold feltene som står etter _Malen må ha_. Klikk så _Prøv_ under _Skolens mal_ og les vedtaket på nytt.
-6. Klikk _Alle vedtaksmaler_ for å gå tilbake til lista, og gjør det samme for de andre vedtakstypene skolen bruker.
+6. Klikk _Alle vedtaksmaler_ for å gå tilbake til listen, og gjør det samme for de andre vedtakstypene skolen bruker.
 
 Et vedtak på en søknad kan innvilge, delvis innvilge eller avslå. En mal skolen har skrevet for innvilgelse, passer sjelden for et avslag. På siden for malen står _Mal for hvert utfall_. Klikk _Endre_ for utfallet, og last opp en egen mal eller la iSkoles mal gjelde der.
 
@@ -118,7 +118,7 @@ Se [Last opp et dokument](/docs/ark_elevarkiv#last-opp).
 ## Steg 8: Fortell de ansatte hva som er nytt {#steg-8}
 
 - Alle ser _Arkiv_ i menyen. Uten rolle er startsiden tom.
-- Dokumenter i elevmappa arkiveres med _Arkiver …_ (se [Arkivere fra elevmappa](/docs/ark_fra_elevmappe)).
+- Dokumenter i elevmappen arkiveres med _Arkiver …_ (se [Arkivere fra elevmappen](/docs/ark_fra_elevmappe)).
 - Det som er arkivert, kan ikke slettes eller byttes ut. Feil meldes til arkivansvarlig, som retter dem.
 - Den offentlige tittelen skrives uten navn og andre personopplysninger.
 - Vedlegg må legges ved når dokumentet arkiveres.
@@ -127,7 +127,7 @@ Se [Last opp et dokument](/docs/ark_elevarkiv#last-opp).
 
 Disse oppgavene kommer igjen gjennom skoleåret:
 
-- **Til arkivering**: Gå gjennom lista jevnlig, og alltid etter at standpunktkarakterene er satt (se [Til arkivering](/docs/ark_tilarkivering)).
+- **Til arkivering**: Gå gjennom listen jevnlig, og alltid etter at standpunktkarakterene er satt (se [Til arkivering](/docs/ark_tilarkivering)).
 - **Avslutt saker** som er ferdig behandlet (se [Avslutt saken og åpne den igjen](/docs/ark_forvalte#avslutt-saken)).
 - **Rett feil** når de blir meldt: feil tittel, feil sak, feil elev (se [Rette, flytte og sperre](/docs/ark_forvalte)).
 - **Se over tilgangene** under _Arkivadministrasjon > Tilganger_, og trekk dem som ikke trengs lenger.

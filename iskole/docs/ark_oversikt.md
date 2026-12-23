@@ -13,7 +13,7 @@ Arkivet er under utprøving ved noen skoler. Står det _Arkiv er ikke aktivert v
 ## Slik er arkivet bygd opp {#oppbygging}
 
 - **Arkivdel**: Arkivet har tre deler. Elevarkivet har én mappe per elev. _Inntak_ har én mappe per søknad om skoleplass. _Skolens saker_ har saker som ikke gjelder én elev, for eksempel reglement.
-- **Mappe**: I elevarkivet har hver elev sin mappe. Mappa lages første gang noe arkiveres på eleven, og den blir stående etter at eleven har sluttet.
+- **Mappe**: I elevarkivet har hver elev sin mappe. Mappen lages første gang noe arkiveres på eleven, og den blir stående etter at eleven har sluttet.
 - **Sak**: Dokumenter som hører sammen, ligger i samme sak, for eksempel søknaden, uttalelsen og vedtaket i en permisjonssak. Saken har saksnummer, sakstype, skoleår og saksansvarlig.
 - **Dokument**: Hvert dokument har tittel, dokumenttype, retning, dokumentdato og en fil. Et dokument kan ha vedlegg.
 
@@ -37,7 +37,7 @@ Hvilke menyvalg du ser, kommer an på rollen din (se [Tilgang og roller](/docs/a
 
 ## Slik kommer dokumentene inn {#inn-i-arkivet}
 
-- **Fra elevmappa i Mine sider**: Et dokument som ligger i elevmappa, arkiveres med _Arkiver …_ (se [Arkivere fra elevmappa](/docs/ark_fra_elevmappe)).
+- **Fra elevmappa i Mine sider**: Et dokument som ligger i elevmappen, arkiveres med _Arkiver …_ (se [Arkivere fra elevmappen](/docs/ark_fra_elevmappe)).
 - **Opplasting rett i arkivet**: Skannet papir og andre filer lastes opp til en sak, hos en elev eller i Skolens saker (se [Last opp et dokument](/docs/ark_elevarkiv#last-opp)).
 - **Til arkivering**: iSkole kjenner igjen vedtak som er ført i karakterføringen, og lager vedtaket for deg (se [Til arkivering](/docs/ark_tilarkivering)).
 
@@ -45,7 +45,7 @@ Under _Arkivadministrasjon > Dokumenttyper_ står det for hver dokumenttype om d
 
 ## Det som er arkivert, blir stående {#blir-staende}
 
-- Arkivet tar sin egen kopi av fila. Kopien kan ikke endres eller slettes, heller ikke om dokumentet fjernes fra elevmappa.
+- Arkivet tar sin egen kopi av filen. Kopien kan ikke endres eller slettes, heller ikke om dokumentet fjernes fra elevmappen.
 - En elevmappe, en sak og et arkivert dokument kan ikke slettes.
 - Feil rettes av arkivansvarlig eller en arkivmedarbeider. Rettingen lagres med den gamle verdien, årsaken og hvem som rettet (se [Rette, flytte og sperre](/docs/ark_forvalte)).
 - Arkivet logger arkivering, endringer, lesing av skjermet innhold og nedlastinger.
@@ -55,7 +55,7 @@ Under _Arkivadministrasjon > Dokumenttyper_ står det for hver dokumenttype om d
 
 - **Retning**: _Inngående_ er det skolen har mottatt, _Utgående_ er det skolen har sendt, og _Internt_ er notater og annet som verken er sendt eller mottatt.
 - **Journalført**: Inngående og utgående dokumenter av journalpliktige typer får journalnummer, for eksempel 2026/14. Interne dokumenter journalføres ikke.
-- **Skjermet**: Innholdet er unntatt offentlighet etter hjemmelen som står på dokumenttypen. Sakene i elevarkivet er skjermet. Den som bare har lesetilgang, ser den offentlige tittelen og kan ikke åpne fila.
+- **Skjermet**: Innholdet er unntatt offentlighet etter hjemmelen som står på dokumenttypen. Sakene i elevarkivet er skjermet. Den som bare har lesetilgang, ser den offentlige tittelen og kan ikke åpne filen.
 - **Offentlig tittel**: Tittelen som står i den offentlige journalen. Den skrives uten personopplysninger.
 - **Sperret**: Dokumentet vises bare for arkivansvarlig og rektor. Det brukes når noe er arkivert feil og ikke skal kunne leses.
 - **Bevares og kasseres**: Dokumenttypen sier om dokumentene skal bevares, eller om de kan kasseres en viss tid etter for eksempel skoleårets slutt.

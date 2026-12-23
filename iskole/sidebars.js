@@ -45,7 +45,7 @@ export default {
       type: 'category',
       label: 'Elevadmin',
       items: ['ea_oversikt','ea_sokere','ea_elev','ea_kontaktlaerer','ea_fag','ea_kardok','ea_kar_fam','ea_elevmappe','ea_vitnemaal'
-          ,'ea_kompetansebevis','ea_vigo','ea_skyss','ea_passord_foreldre','ms_foto','ea_samtykker','ea_soknader','ea_brukernavn','ea_oppflytting','ea_rapporter'],
+          ,'ea_kompetansebevis','ea_vigo','ea_skyss','ea_sfo','ea_passord_foreldre','ms_foto','ea_samtykker','ea_soknader','ea_brukernavn','ea_oppflytting','ea_sdir','ea_rapporter'],
     },
     {
       type: 'category',

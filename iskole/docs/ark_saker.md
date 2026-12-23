@@ -21,7 +21,7 @@ En sak kan ikke slettes.
 
 ## Last opp et dokument {#last-opp}
 
-_Last opp_ står over sakslista og inne i en sak. Dialogen er den samme som i elevarkivet (se [Last opp et dokument](/docs/ark_elevarkiv#last-opp)), med disse forskjellene:
+_Last opp_ står over sakslisten og inne i en sak. Dialogen er den samme som i elevarkivet (se [Last opp et dokument](/docs/ark_elevarkiv#last-opp)), med disse forskjellene:
 
 - Dokumenttypene er de som hører til Skolens saker, for eksempel Reglement, Dokumentasjonsplan og Annet.
 - Skoleåret for en ny sak kan stå tomt.

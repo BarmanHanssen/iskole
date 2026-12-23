@@ -14,4 +14,8 @@ _Personal > Oppslagsdata_ viser kodelistene som brukes i personalmodulen. Listen
 | _Tilsettingskoder_ | Kodene du velger blant i feltet _Tilsettingskode_ på den ansatte. |
 | _Fagforening_ | Fagforeningene med kode og navn. |
 
+![Arkfanen Lønnstabell](/img/p_oppslagsdata_lonnstabell.png 'Arkfanen Lønnstabell med trinnene for adjunkt i 2026')
+
+I _Lønnstabell_ står én rad for hvert ansiennitetstrinn. _Lønnsansiennitet_ er antall år, og _Årslønn_ er grunnlønnen på trinnet. Skriv for eksempel _Adjunkt_ eller _2026_ i filterfeltet for å korte ned listen. Klikk på en kolonneoverskrift for å sortere på kolonnen.
+
 Mangler det en kode, eller er lønnstabellen for et nytt år ikke lagt inn, ta kontakt med support@barman-hanssen.no.

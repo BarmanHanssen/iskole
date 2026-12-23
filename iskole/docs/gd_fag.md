@@ -152,7 +152,7 @@ Slik gjør du det:
 
 1. Velg fanen _Utgåtte fagkoder_ og klikk _Kjør kontroll mot UDIR_. iSkole henter oppdaterte opplysninger fra Udir om alle fagkodene skolen bruker i skoleåret, med kompetansemålene. Det kan ta litt tid. Meldingen til slutt viser hvor mange fagkoder som ble oppdatert.
 2. Tabellen viser klasse- og gruppefagene (_Type_ KL og GR) med en fagkode som ikke kan undervises ut det valgte skoleåret (se _Undervist sist_, der H = høst og V = vår). _Type_ KLU og GRU er fag der fagkoden fortsatt gjelder, men Udir har en ny kode som kan tas i bruk. Linjer uten dato i _Gyldig t.o.m._ står i oransje. Under _Eksisterende fagkode_ står fagets fagkode i dag, under _Ny fagkode_ koden fra Udir som erstatter den.
-3. Marker linjene som skal få ny fagkode (hold Ctrl/Cmd eller Shift for å velge flere) og klikk _Sett inn ny fagkode for valgte linjer_. Faget og elevene i faget som har den gamle fagkoden, får den nye. Går det ikke for en linje, beholder faget den gamle koden og blir stående i lista, og meldingen viser hvilke linjer som feilet.
+3. Marker linjene som skal få ny fagkode (hold Ctrl/Cmd eller Shift for å velge flere) og klikk _Sett inn ny fagkode for valgte linjer_. Faget og elevene i faget som har den gamle fagkoden, får den nye. Går det ikke for en linje, beholder faget den gamle koden og blir stående i listen, og meldingen viser hvilke linjer som feilet.
 
 Linjer uten ny fagkode kan ikke oppdateres herfra. Velg da fagkode selv med _Endre..._ i fanen _Klassefag_ eller _Gruppefag_.
 

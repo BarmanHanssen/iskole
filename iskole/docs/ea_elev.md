@@ -82,7 +82,7 @@ persondataene i fire kolonner:
 
 ### Foreldre
 
-Fram til eleven er myndig har foreldre innsyn i data om sine barn. Er
+Frem til eleven er myndig har foreldre innsyn i data om sine barn. Er
 forelderens fødselsnummer registrert, kan forelderen logge inn med
 ID-porten. Data herfra brukes i skolens kommunikasjon med foresatte.
 

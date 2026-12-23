@@ -48,7 +48,7 @@ Fanen viser en liste med én rad for hvert vedtak:
 
 - _Prøv_ lager et prøvevedtak med malen som er i bruk, fylt ut med oppdiktede opplysninger.
 - Klikk på raden for å åpne malen. Resten av dette avsnittet beskriver siden for én mal.
-- _Alle vedtaksmaler_ øverst på siden tar deg tilbake til lista.
+- _Alle vedtaksmaler_ øverst på siden tar deg tilbake til listen.
 
 ### Malen vedtakene lages med {#malen-vedtakene-lages-med}
 
@@ -57,8 +57,8 @@ _iSkoles standardmal_ og _Skolens mal_ står ved siden av hverandre. Malen vedta
 **Legg inn skolens egen mal**:
 
 1. Klikk _Last ned_ under _iSkoles standardmal_ for å få et utgangspunkt.
-2. Endre malen i Word. Behold feltene i krøllparentes. Lista _Feltene du kan bruke i malen_ nederst på siden viser alle feltene.
-3. Klikk _Last opp ny mal_ under _Skolens mal_ og velg fila. Malen må være en Word-fil (.docx).
+2. Endre malen i Word. Behold feltene i krøllparentes. Listen _Feltene du kan bruke i malen_ nederst på siden viser alle feltene.
+3. Klikk _Last opp ny mal_ under _Skolens mal_ og velg filen. Malen må være en Word-fil (.docx).
 4. iSkole kontrollerer feltene. Mangler malen et felt den må ha, kan den ikke lagres. Rett malen i Word og velg den på nytt. Felt malen bør ha, får du beskjed om, men malen kan lagres uten dem.
 5. Har malen felt som skal fylles ut av den som lager vedtaket, gir du hvert felt en ledetekst, og om du vil en hjelpetekst og en standardtekst.
 6. Klikk _Lagre og ta i bruk_.
@@ -82,7 +82,7 @@ Et vedtak på en søknad kan innvilge, delvis innvilge eller avslå. For slike v
 
 ### Feltene du kan bruke i malen {#feltene-i-malen}
 
-Lista nederst på siden viser hvert felt slik det skrives i Word, hva feltet inneholder, og om malen må, bør eller kan ha det. Skriv i _Filtrer på felt_ for å finne et felt. Felt iSkole ikke kjenner, blir felt skolen definerer, og fylles ut av den som lager vedtaket.
+Listen nederst på siden viser hvert felt slik det skrives i Word, hva feltet inneholder, og om malen må, bør eller kan ha det. Skriv i _Filtrer på felt_ for å finne et felt. Felt iSkole ikke kjenner, blir felt skolen definerer, og fylles ut av den som lager vedtaket.
 
 ## Journal {#journal}
 

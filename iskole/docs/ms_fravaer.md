@@ -101,12 +101,12 @@ I eksempelet under har eleven 6,3 timer fravær i KRO1019 (11,25 %) og ligger de
 Beregningen av udokumentert + helsefravær og grunnlaget for udokumentert fravær over 10 % teller begge **alt fravær med unntak av det som er dokumentert iht. §6-8 b-i**. Det er mulig at elever kan få karakter selv om udokumentert + helsefravær overstiger 10 %. Når en elev har over 10 % fravær i et fag, er det viktig å kontrollere at alt fravær som overstiger 10 % er dokumentert. Dersom en elev har udokumentert fravær over 10 %, men leverer dokumentasjon for §6-8 b-i for tidligere fravær, kan dette bringe det udokumenterte fraværet innenfor 10 % igjen.
 
 ## Fagfravær
-Føring av fagfravær starter med at faglærer velger faget det skal føres fravær i, og hvordan uka skal vises. Fravær kan bare føres i de timene som er timeplanlagt i faget. Fagkortet har to valg, og inne i visningen bytter du fritt mellom dem med knappen øverst:
+Føring av fagfravær starter med at faglærer velger faget det skal føres fravær i, og hvordan uken skal vises. Fravær kan bare føres i de timene som er timeplanlagt i faget. Fagkortet har to valg, og inne i visningen bytter du fritt mellom dem med knappen øverst:
 
 - **Komprimert visning**: bare timene i det valgte faget, én rad per elev. Rask å føre i, og den som brukes på mobil.
 - **Fullvisning**: hele timeplanen for alle elevene, med fravær som andre faglærere har ført. Her kan du se om eleven også har vært borte tidligere på dagen, og her registreres avvik i undervisningen.
 
-Verktøylinja er lik i begge: _Angre_ og _Lagre_ øverst, knapperekken med fraværstypene, _Før oppmøte_, _Orden og oppførsel_ og _Fraværsførere_. Tegnforklaringen under elevlisten kan skjules med info-knappen ved fagvelgeren, eller med krysset i selve forklaringen, når du trenger mer plass. Alt du gjør samles som **ulagrede endringer** (stiplet ramme på cella) til du trykker _Lagre_. Knappen viser hvor mange endringer som venter. Forlater du siden med ulagrede endringer, får du et varsel.
+Verktøylinjen er lik i begge: _Angre_ og _Lagre_ øverst, knapperekken med fraværstypene, _Før oppmøte_, _Orden og oppførsel_ og _Fraværsførere_. Tegnforklaringen under elevlisten kan skjules med info-knappen ved fagvelgeren, eller med krysset i selve forklaringen, når du trenger mer plass. Alt du gjør samles som **ulagrede endringer** (stiplet ramme på cellen) til du trykker _Lagre_. Knappen viser hvor mange endringer som venter. Forlater du siden med ulagrede endringer, får du et varsel.
 
 ![Fagfravær](/img/ms_fagfravaer_fagets_timer.gif 'Komprimert visning: velg type, klikk timene, før oppmøte og lagre')
 
@@ -116,18 +116,18 @@ Registreringen fungerer som en pensel: velg fraværstypen i knapperekken (F, S, 
 Knappen **Velg** (hånden) helt til venstre i knapperekken markerer en time uten å male. Da åpnes detaljene for timen i et panel: fraværstype, antall minutter, dokumentasjonstype og merknad. _Tilbakestill denne cellen_ tar bort det du har gjort i denne timen, og _Ferdig_ lukker panelet. Endringene beholdes som ulagret til du trykker _Lagre_.
 
 :::tip Tips
-1. Klikk på elevens navn for å se hele uka til én elev.
-1. Prikken bak navnet viser hvor mange udokumenterte timer eleven har i faget denne uka.
+1. Klikk på elevens navn for å se hele uken til én elev.
+1. Prikken bak navnet viser hvor mange udokumenterte timer eleven har i faget denne uken.
 1. _Angre_ (Ctrl+Z) tar tilbake siste endring.
 :::
 
 ### Komprimert visning på mobil
-På mobil tar elevlisten hele skjermen, og knapperekken ligger nederst. Har faget flere timer i uka enn det er plass til på én linje, kommer det et dagfilter øverst (_Alle_, _Man_, _Tir_ …) med antall timer per dag, og dagens dag er valgt når du åpner. Trykk på en time for å føre valgt type. Med **Velg** åpnes detaljene i en skuff nedenfra; _Ferdig_ lukker skuffen. _Lagre_ ligger i topplinja, og menyen med tre prikker samler resten (blant annet _Orden og oppførsel_ og tegnforklaringen).
+På mobil tar elevlisten hele skjermen, og knapperekken ligger nederst. Har faget flere timer i uken enn det er plass til på én linje, kommer det et dagfilter øverst (_Alle_, _Man_, _Tir_ …) med antall timer per dag, og dagens dag er valgt når du åpner. Trykk på en time for å føre valgt type. Med **Velg** åpnes detaljene i en skuff nedenfra; _Ferdig_ lukker skuffen. _Lagre_ ligger i topplinjen, og menyen med tre prikker samler resten (blant annet _Orden og oppførsel_ og tegnforklaringen).
 
 ![Fagfravær på mobil](/img/ms_fagfravaer_telefon.gif 'Dagfilter, knapperekke nederst og detaljer i skuff')
 
 ### Fullvisning
-Fullvisningen viser alle elevenes timer. Øverst til venstre står et kort med fagkode, fagnavn og antall elever. Timene i det valgte faget har et lite **felt** i cella – det er der du kan føre. Andre fag vises med den fraværskoden som er ført der, men kan ikke endres her; strek betyr at eleven ikke har undervisning. Hold musepekeren over en celle for å se fag, tidspunkt, fraværskode, merknad og lengde.
+Fullvisningen viser alle elevenes timer. Øverst til venstre står et kort med fagkode, fagnavn og antall elever. Timene i det valgte faget har et lite **felt** i cellen – det er der du kan føre. Andre fag vises med den fraværskoden som er ført der, men kan ikke endres her; strek betyr at eleven ikke har undervisning. Hold musepekeren over en celle for å se fag, tidspunkt, fraværskode, merknad og lengde.
 
 Penselen virker på samme måte som i komprimert visning. Slår du penselen av, kan du i stedet klikke i et felt og bruke tastaturet: F, S, M, O eller A setter typen, piltastene flytter deg mellom feltene, ⌫ fjerner, _Enter_ åpner panelet, _Esc_ avbryter og Ctrl+S lagrer. Marker flere felt ved å dra eller skift-klikke, og sett typen på alle med knapperekken eller tasten.
 
@@ -137,7 +137,7 @@ Penselen virker på samme måte som i komprimert visning. Slår du penselen av, 
 Nederst i fullvisningen ligger raden _Avvik_ med én rute per time i faget. Alle timeplanlagte timer regnes i utgangspunktet som avholdt (1). Ble timen ikke avholdt, setter du 2 (timen mistet på grunn av læreplanrelaterte aktiviteter i andre fag) eller 3 (timen mistet av andre grunner). Avvik 2 og 3 sletter fravær som er ført i timen når du lagrer – også fravær som følger av dagfravær – slik at timen ikke teller mot fraværsgrensen.
 
 ### Oppmøte
-Skal du markere for oppmøte (kode M), gjør du det raskest med knappen _Før oppmøte_. Den setter M på alle tomme timer blant fagets avholdte timer **i det du ser**: hele uka, eller bare den valgte dagen når dagfilteret på mobil står på én dag. I fullvisningen kan du også føre oppmøte for én time om gangen fra kolonneoverskriften. Timer som allerede har en registrering, dagfravær eller avvik hoppes over, og meldingen forteller hvor mange. Resultatet er vanlige ulagrede endringer, så du kan se over, angre og lagre som ellers. Vi anbefaler å registrere fraværet først, og deretter føre oppmøte.
+Skal du markere for oppmøte (kode M), gjør du det raskest med knappen _Før oppmøte_. Den setter M på alle tomme timer blant fagets avholdte timer **i det du ser**: hele uken, eller bare den valgte dagen når dagfilteret på mobil står på én dag. I fullvisningen kan du også føre oppmøte for én time om gangen fra kolonneoverskriften. Timer som allerede har en registrering, dagfravær eller avvik hoppes over, og meldingen forteller hvor mange. Resultatet er vanlige ulagrede endringer, så du kan se over, angre og lagre som ellers. Vi anbefaler å registrere fraværet først, og deretter føre oppmøte.
 
 :::info Merk
 Det er kun mulig å masseregistrere oppmøte på avholdte timer. I komprimert visning er andre fags timer ikke lastet, så fravær en annen faglærer har ført i samme time kan ikke sjekkes der – bytt til fullvisning for å se det.
@@ -149,11 +149,11 @@ Dersom det skal føres en anmerkning på en elev, benyttes knappen _Orden og opp
 ### Merknader for dag- og timefravær
 Merknader kan registreres på hver elevs time i faget, for eksempel grunn for fravær eller forsentkomming. Merknaden trenger med andre ord ikke bety brudd på skolens reglement. Merknader for brudd på skolens reglement føres som _Orden- og atferdsvurderinger_.
 
-Merknader i timer tilknyttet valgt fag føres i panelet (bruk **Velg** og klikk på timen). Merknader for dag og andre fag vises i fullvisningen ved å holde musepekeren over cella.
+Merknader i timer tilknyttet valgt fag føres i panelet (bruk **Velg** og klikk på timen). Merknader for dag og andre fag vises i fullvisningen ved å holde musepekeren over cellen.
 
 ### Fraværsførere {#fraværsførere}
 
-Faglærerne i timeplanen har automatisk tilgang til å føre fravær i faget. Skal andre ansatte også kunne føre fravær, trykker du _Fraværsførere_ i verktøylinja (på mobil ligger valget i menyen med tre prikker). Øverst i vinduet står de som har tilgang i dag. Under _Legg til_ finner du pedagogene ved skolen som ikke har tilgang fra før, og du kan søke på navn. _Legg til_ og _Fjern_ lagres med en gang – du trenger ikke trykke _Lagre_. Faglærerne fra timeplanen kan ikke fjernes her. Du kan ikke legge til deg selv, så fjerner du din egen tilgang, må noen andre gi deg den tilbake.
+Faglærerne i timeplanen har automatisk tilgang til å føre fravær i faget. Skal andre ansatte også kunne føre fravær, trykker du _Fraværsførere_ i verktøylinjen (på mobil ligger valget i menyen med tre prikker). Øverst i vinduet står de som har tilgang i dag. Under _Legg til_ finner du pedagogene ved skolen som ikke har tilgang fra før, og du kan søke på navn. _Legg til_ og _Fjern_ lagres med en gang – du trenger ikke trykke _Lagre_. Faglærerne fra timeplanen kan ikke fjernes her. Du kan ikke legge til deg selv, så fjerner du din egen tilgang, må noen andre gi deg den tilbake.
 
 ## Egenmeldinger
 

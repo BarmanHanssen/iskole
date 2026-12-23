@@ -59,7 +59,7 @@ Fanen viser feltene i skjemaet, i rekkefølgen søkeren ser dem. Kolonnen _Oppri
 - **Pilene** flytter feltet opp eller ned.
 - **Blyanten** endrer ledeteksten, hjelpeteksten, om feltet vises, og om søkeren må fylle det ut. Enkelte felt må alltid være med. Da står det i dialogen.
 - **Den buede pilen** gir et felt skolen har endret, iSkoles tekst igjen.
-- **Søppelbøtta** sletter et eget felt. Er feltet brukt i en søknad, kan det ikke slettes. Ta heller bort krysset for _Feltet vises i søknaden_.
+- **Søppelbøtten** sletter et eget felt. Er feltet brukt i en søknad, kan det ikke slettes. Ta heller bort krysset for _Feltet vises i søknaden_.
 
 **Legg til et eget felt**: Klikk _Legg til felt …_, skriv ledeteksten og velg _Svartype_. Svartypen kan ikke endres etterpå.
 
@@ -75,7 +75,7 @@ Fanen viser feltene i skjemaet, i rekkefølgen søkeren ser dem. Kolonnen _Oppri
 
 ## Tilrettelegging {#tilrettelegging}
 
-Fanen finnes bare for særskilt tilrettelagt eksamen. Den viser tilretteleggingen skolen kan gi. Søkeren ser navnet og beskrivelsen, og saksbehandleren velger fra den samme lista i vedtaket.
+Fanen finnes bare for særskilt tilrettelagt eksamen. Den viser tilretteleggingen skolen kan gi. Søkeren ser navnet og beskrivelsen, og saksbehandleren velger fra den samme listen i vedtaket.
 
 ![Skolens liste over tilrettelegging](/img/gd_soknader_tilrettelegging.png 'Tilrettelegging')
 
@@ -90,11 +90,11 @@ Klikk _Legg til tiltak …_, eller blyanten på et tiltak:
 
 Vil du at et tiltak bare skal kunne gis av saksbehandleren, tar du bort krysset for _Tiltaket vises for søkeren_. Et vedtak som er fattet, endres ikke når du endrer eller sletter et tiltak.
 
-Har skolen endret lista, vises knappen _Tilbakestill …_. Den sletter skolens endringer, også tiltak dere har lagt til, og gir iSkoles liste igjen. Lista kan ikke tilbakestilles så lenge søknader som ikke er avgjort, bruker skolens egne tiltak.
+Har skolen endret listen, vises knappen _Tilbakestill …_. Den sletter skolens endringer, også tiltak dere har lagt til, og gir iSkoles liste igjen. Listen kan ikke tilbakestilles så lenge søknader som ikke er avgjort, bruker skolens egne tiltak.
 
 ## Dokumentasjonstyper {#dokumentasjonstyper}
 
-Fanen viser lista søkeren velger fra når en fil legges ved. Lista må ha minst én dokumentasjonstype.
+Fanen viser listen søkeren velger fra når en fil legges ved. Listen må ha minst én dokumentasjonstype.
 
 ![Dokumentasjonstypene søkeren velger mellom](/img/gd_soknader_dokumentasjonstyper.png 'Dokumentasjonstyper')
 
@@ -106,7 +106,7 @@ Vedtaket på søknaden lages fra en Word-mal. iSkole har en mal som kan brukes s
 
 1. Klikk _Last ned iSkoles mal_.
 2. Endre malen i Word. Behold feltene i krøllparentes, som `{Elevnavn}`. Dem fyller iSkole ut når vedtaket lages. _Se alle feltene_ viser hvilke felt dere kan bruke.
-3. Klikk _Last opp skolens mal …_ under _Felles mal_, og velg fila. iSkole kontrollerer feltene. Mangler malen et felt den må ha, kan den ikke lagres. Rett den i Word, og velg den på nytt.
+3. Klikk _Last opp skolens mal …_ under _Felles mal_, og velg filen. iSkole kontrollerer feltene. Mangler malen et felt den må ha, kan den ikke lagres. Rett den i Word, og velg den på nytt.
 4. Har malen felt som iSkole ikke kan fylle ut, gir dere hvert felt en ledetekst. Saksbehandleren fyller dem ut når vedtaket lages.
 5. Klikk _Lagre og ta i bruk_.
 
@@ -144,7 +144,7 @@ Står `{#Innvilget}` og `{/Innvilget}` alene på hver sin linje, forsvinner ogs�
 
 Med `^` i stedet for `#` snus vilkåret. `{^Innvilget}…{/Innvilget}` tar med teksten når søknaden _ikke_ er innvilget i sin helhet, altså ved delvis innvilgelse og ved avslag.
 
-I lista over tiltak for særskilt tilrettelagt eksamen, `{#Tiltakene}…{/Tiltakene}`, har hvert tiltak sitt eget utfall. `{Tiltaksutfall}` er «innvilget» eller «avslått». `{#Tiltakinnvilget}…{/Tiltakinnvilget}` og `{#Tiltakavslatt}…{/Tiltakavslatt}` gjelder bare tiltaket på den linja, og virker bare inne i lista. I iSkoles mal står tiltakene i en tabell, med utfallet i siste kolonne.
+I listen over tiltak for særskilt tilrettelagt eksamen, `{#Tiltakene}…{/Tiltakene}`, har hvert tiltak sitt eget utfall. `{Tiltaksutfall}` er «innvilget» eller «avslått». `{#Tiltakinnvilget}…{/Tiltakinnvilget}` og `{#Tiltakavslatt}…{/Tiltakavslatt}` gjelder bare tiltaket på den linjen, og virker bare inne i listen. I iSkoles mal står tiltakene i en tabell, med utfallet i siste kolonne.
 
 - Skriv feltene nøyaktig som under _Se alle feltene_. Store og små bokstaver må stemme, og `{Avslatt}` skrives uten å. Er noe feil, sier iSkole fra når malen lastes opp, også om en `{#…}` ikke er lukket.
 - Har dere en egen mal for ett utfall, brukes den bare for det utfallet, og vilkårene trengs ikke der. De er nyttige i den felles malen, som skal passe for alle tre.

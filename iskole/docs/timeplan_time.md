@@ -62,10 +62,10 @@ Sist valgte tidskjema huskes i nettleseren for hver skole og hvert skoleår, og 
 Klikk _Legg til tidskjema..._ og gi tidskjemaet et navn, for eksempel _Ungdomstrinnet_ eller _Prøveuke_. Navnet må være unikt i skoleåret. Det nye tidskjemaet er tomt og blir valgt med en gang, så du kan legge inn timene (se [Legge inn, endre og slette timer](#legge-inn-endre-og-slette-timer)).
 
 ### Gi nytt navn
-Velg tidskjemaet og klikk på blyanten. Også _Standard_ kan få et annet navn. Blyanten og søppelbøtta vises bare når skolen har mer enn ett tidskjema.
+Velg tidskjemaet og klikk på blyanten. Også _Standard_ kan få et annet navn. Blyanten og søppelbøtten vises bare når skolen har mer enn ett tidskjema.
 
 ### Slette et tidskjema
-Velg tidskjemaet og klikk på søppelbøtta. Før noe slettes, får du se hva som forsvinner, og må bekrefte med _Ja, slett_.
+Velg tidskjemaet og klikk på søppelbøtten. Før noe slettes, får du se hva som forsvinner, og må bekrefte med _Ja, slett_.
 
 :::caution Dette slettes sammen med tidskjemaet
 - alle timene i tidskjemaet

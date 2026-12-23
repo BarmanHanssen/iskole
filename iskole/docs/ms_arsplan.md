@@ -4,7 +4,7 @@ title: Års-/ukeplan
 sidebar_label: Års-/ukeplan
 ---
 
-Faglæreren får fram en liste over sine fag, vist som kort.
+Faglæreren får frem en liste over sine fag, vist som kort.
 Velg det faget du ønsker å lage års- eller ukeplan for ved å klikke på kortet eller velge det i listen _Velg fag_. Skjermbildet blir da tilsvarende dette:
 
 ![Ukeplaner](/img/ms_arsplan.png 'Ukeplaner')
@@ -20,10 +20,10 @@ Som standard vises kun inneværende og fremtidige uker, dersom du ønsker å se 
 
 Dersom du ønsker å organisere ukeplanen i en tabell kan du bruke menyen _Tabell_ øverst i teksteditoren. I ukeplanen kan du for eksempel legge inn hvilke kapitler som er pensum denne uken og hva de har i lekse. Det du lagrer på hver uke, vil vises på elevens timeplan den aktuelle uken. 
 
-_Vis_ viser hele planen for den markerte uken. Pila foran uken (eller _Utvid alle_) folder ut lange planer i tabellen. _Slett_ fjerner planen for uken.
+_Vis_ viser hele planen for den markerte uken. Pilen foran uken (eller _Utvid alle_) folder ut lange planer i tabellen. _Slett_ fjerner planen for uken.
 
 ### Kopier fra forrige skoleår {#kopier-fra-forrige-skoleår}
-Med _Kopier_ kan du hente ukeplaner fra et fag i forrige skoleår. Marker en uke og klikk _Kopier_. Hadde du det samme faget i fjor, er det valgt i _Velg fag å kopiere fra_. Med _Forskyv ukene_ kan du flytte planene et antall uker frem eller tilbake. Kopier én uke om gangen med pila i tabellen, eller huk av flere uker og klikk _Kopier alle valgte uker_.
+Med _Kopier_ kan du hente ukeplaner fra et fag i forrige skoleår. Marker en uke og klikk _Kopier_. Hadde du det samme faget i fjor, er det valgt i _Velg fag å kopiere fra_. Med _Forskyv ukene_ kan du flytte planene et antall uker frem eller tilbake. Kopier én uke om gangen med pilen i tabellen, eller huk av flere uker og klikk _Kopier alle valgte uker_.
 
 ## Individuelle planer
 Dersom en elev i faget får en individuell plan vil denne erstatte eventuell plan opprettet under "Ukeplaner". Funksjonaliteten er den samme som for _Ukeplaner_. Velg eleven i fanen _Individuelle ukeplaner_ først.

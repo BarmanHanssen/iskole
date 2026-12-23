@@ -164,10 +164,10 @@ holder den seg lukket til du åpner den igjen.
 
 ## Kopiering
 Klikk på kopieringsikonet i verktøylinjen for å kopiere klassens
-timeplan til andre uker. Alle skoledager er forhåndsvalgt (= hele uka);
+timeplan til andre uker. Alle skoledager er forhåndsvalgt (= hele uken);
 fjern dager for å kopiere enkeltdager. Velg mål-uker i listen — bare
  uker med skoledager etter
-uka du kopierer fra tilbys. Kopieringen kontrollerer først
+uken du kopierer fra tilbys. Kopieringen kontrollerer først
 lærer-, rom- og elevkollisjoner i mål-ukene og viser funnene; elevene
 kan tillates («Kopier likevel»), lærer- og romkollisjoner stopper
 kopieringen.
